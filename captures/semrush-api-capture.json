@@ -1,0 +1,69 @@
+{
+  "site": "semrush.com",
+  "captured_at": "2026-12-21T02:11:06Z",
+  "page": "https://www.semrush.com/seo/32433942/?fid=14724081",
+  "project": {
+    "id": 32433942,
+    "name": "KCPL Nepal ranking",
+    "domain": "kapileshworcargo.com.np"
+  },
+  "auth": "Session cookies (browser). Same-origin fetch with credentials: include. No Authorization header or CSRF token observed.",
+  "entries": [
+    {
+      "method": "POST",
+      "path": "/unified-dashboard/api/v1/projects/32433942/settings/country",
+      "status": 204,
+      "reqHeaders": {
+        "content-type": "application/json"
+      },
+      "reqBody": "{\"countryCode\":\"uk\"}",
+      "resBody": null,
+      "notes": "Sets the project country code used by dashboard widgets (UI radio: Worldwide/US/UK/NP)."
+    },
+    {
+      "method": "GET",
+      "path": "/unified-dashboard/api/v1/projects/32433942/info",
+      "status": 200,
+      "resBody": "{\"autoSetup\":{\"confirmationMode\":\"auto\",\"isCountryCodeReady\":true,\"status\":\"completed\"},\"countryCode\":\"us\",\"lastOrganicSnapshotDate\":\"2026-12-19\"}\n"
+    },
+    {
+      "method": "GET",
+      "path": "/unified-dashboard/api/v1/projects/32433942/widgets/semrush-data",
+      "status": 200,
+      "resBody": "{\"dimensionsMetrics\":[{\"month\":1767225600,\"refDomains\":1},{\"month\":1769904000,\"refDomains\":1},{\"month\":1772323200,\"refDomains\":1},{\"month\":1775001600,\"refDomains\":2},{\"month\":1777593600,\"refDomains\":2},{\"month\":1780272000,\"refDomains\":2},{\"month\":1782864000,\"refDomains\":2},{\"month\":1785542400,\"refDomains\":2},{\"month\":1788220800,\"refDomains\":2},{\"month\":1790812800,\"refDomains\":3},{\"month\":1793491200,\"refDomains\":3},{\"month\":1796083200,\"refDomains\":7}],\"selectedDimensions\":[\"organicTraffic\",\"organicKeywords\"]}\n"
+    },
+    {
+      "method": "GET",
+      "path": "/unified-dashboard/api/v1/projects/32433942/widgets/summary",
+      "status": 200,
+      "resBody": "{\"authorityScore\":{\"label\":\"lacksOrganicTraffic\",\"value\":2},\"backlinks\":18,\"mentions\":{\"byLLM\":[{\"llm\":\"chatGpt\"},{\"llm\":\"googleAiOverview\"},{\"llm\":\"googleAiMode\"},{\"llm\":\"gemini\"}]},\"refDomains\":7,\"siteHealth\":{\"errors\":1,\"score\":{\"change\":{\"previous\":0.99},\"current\":0.99},\"status\":\"completed\",\"warnings\":0}}\n"
+    },
+    {
+      "method": "GET",
+      "path": "/unified-dashboard/api/v1/projects/32433942/widgets/competitors",
+      "status": 200,
+      "resBody": "{\"competitors\":[{\"domain\":\"namastecargonepal.com\",\"enrichment\":{\"populationStatus\":\"inProgress\"},\"id\":1957068,\"insight\":{\"populationStatus\":\"inProgress\"},\"metrics\":{\"monthlyAICitations\":2,\"monthlyAIMentions\":0,\"monthlyOrganicKeywords\":63,\"monthlyOrganicTraffic\":31},\"tags\":[\"seoLeader\"]},{\"domain\":\"cargonepal.com.np\",\"enrichment\":{\"populationStatus\":\"inProgress\"},\"id\":1957069,\"insight\":{\"populationStatus\":\"inProgress\"},\"metrics\":{\"monthlyAICitations\":2,\"monthlyAIMentions\":1,\"monthlyOrganicKeywords\":28,\"monthlyOrganicTraffic\":4},\"tags\":[\"aiLeader\"]},{\"domain\":\"primeexpress.com.np\",\"enrichment\":{\"populationStatus\":\"inProgress\"},\"id\":1957070,\"insight\":{\"populationStatus\":\"inProgress\"},\"metrics\":{\"monthlyAICitations\":null,\"monthlyAIMentions\":null,\"monthlyOrganicKeywords\":3,\"monthlyOrganicTraffic\":11},\"tags\":[]}],\"setupRequired\":false,\"target\":{\"brandName\":\"Kapileshwor Cargo Pvt. Ltd.\",\"domain\":\"kapileshworcargo.com.np\",\"metrics\":{\"monthlyAICitations\":null,\"monthlyAIMentions\":null,\"monthlyOrganicKeywords\":null,\"monthlyOrganicTraffic\":null},\"tags\":[]}}\n",
+      "notes": "Trimmed to first 3 competitors for this offline sample; the live API returned 8 competitors and an insight.summary for each. Full response has the same shape."
+    },
+    {
+      "method": "GET",
+      "path": "/unified-dashboard/api/v1/projects/32433942/widgets/site-audit-status",
+      "status": 200,
+      "resBody": "{\"status\":\"completed\"}\n"
+    },
+    {
+      "method": "GET",
+      "path": "/growth-plan/api/v1/plans/by-project/32433942",
+      "status": 200,
+      "resBody": null,
+      "notes": "Growth Actions plan for the project (body not captured)."
+    },
+    {
+      "method": "GET",
+      "path": "/projects/api/me",
+      "status": 200,
+      "resBody": "{\"id\":31868448,\"email\":\"redacted@example.com\",\"locale\":\"\",\"product_group\":\"PRO\",\"has_product\":true,\"is_sub_user\":false,\"is_corp_admin\":false,\"has_used_trial\":true,\"is_downgrade\":false,\"has_trends\":false,\"has_ai_seo\":false}",
+      "notes": "Account identity endpoint; email is personal data. Trimmed from published capture only if desired."
+    }
+  ]
+}
