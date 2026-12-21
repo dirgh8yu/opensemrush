@@ -1,9 +1,6 @@
 # OpenSemrush
 
-An open-source, self-hosted SEO dashboard built from reverse-engineered Semrush
-web API calls. It covers Domain Overview, Organic Research, Keyword Magic,
-Keyword Overview, Backlinks, Site Audit, Position Tracking, AI Visibility,
-Projects, a tool coverage map and an API Explorer in one clean web app.
+An open-source, self-hosted SEO and marketing dashboard built from reverse-engineered Semrush web API calls. It covers Domain Overview, Organic Research, Keyword Magic, Keyword Overview, Backlinks, Site Audit, Position Tracking, AI Visibility, Projects, a 99-service Semrush coverage map, a shared tool workspace and an API Explorer in one clean web app.
 
 OpenSemrush has **two modes**:
 
@@ -59,11 +56,24 @@ python3 server.py --port 9000 --host 127.0.0.1
   tracked AI models and endpoint checks with trial-limit notes.
 - **Projects:** project dashboard widgets, monthly referring domains chart,
   audit status, and competitor metrics.
-- **Tools coverage:** a 24-tool Semrush map with status for each tool: live
-  proxy, captured, trial-blocked or mapped only, with links to available views.
+- **All services:** a 99-service Semrush map across 14 groups: all official
+  toolkits (SEO, AI Visibility, Traffic & Market, Content, Local, Social,
+  Advertising, AI PR), plus reports, platform/data services, Enterprise
+  solutions and free tools. Filter by name or status. Each status is honest:
+  `live` view, `ready` proxy, `captured` demo, `blocked` by plan limit, or
+  `mapped` only.
+- **Tool workspace:** open any service to see its Semrush route, coverage
+  status and next step. Tools with a ready proxy can run live read-only calls
+  from the workspace.
+- **Ready proxy adapters:** Top Pages, Subdomains, Position Changes, SERP
+  Features, Semrush Rank, Compare Domains, Keyword Gap and Backlink Gap.
+  Compare Domains and Keyword Gap use `organic.Summary` and
+  `organic.PositionsOverview`; Backlink Gap uses `backlinks.Overview`; the
+  others call the RPC methods already listed in `docs/API.md`. Ready adapters
+  were not yet tested end-to-end with live credentials.
 - **API Explorer:** documented RPC, Keyword Magic, Site Audit, Position
-  Tracking, AI, Backlinks webapi2 and dashboard endpoints, plus a demo request
-  runner and live curl examples.
+  Tracking, AI, Backlinks webapi2, dashboard, service workspace and new proxy
+  endpoints, plus a demo request runner and live curl examples.
 
 ## Live mode
 
@@ -90,6 +100,9 @@ The UI badge changes to **Live ready**. Available live actions:
 - **Position Tracking → Load live campaign** → `POST /api/positions`.
 - **AI Visibility → Load live AI data** → `POST /api/ai` (the trial account
   returns `Report limits exceeded`, shown as partial errors).
+- **All services → Details → Tool workspace** → run Top Pages, Subdomains,
+  Position Changes, SERP Features, Semrush Rank, Compare Domains, Keyword Gap
+  or Backlink Gap through the ready read-only proxies.
 
 Optional: `SEMRUSH_PROJECT_ID` (default `32433942`) selects the project for
 dashboard widgets and Site Audit.
@@ -139,11 +152,16 @@ python3 scripts/build_demo_data.py
 - **Trial limits:** the captured account is a trial user. Many list and AI
   reports return `Report limits exceeded` (organic positions lists, AI RPC
   methods, Semrush Rank). Those tools are labelled **blocked** in the Tools view.
-- **Mapped only:** Top Pages, Compare Domains, Keyword Gap, Backlink Gap,
-  Keyword Magic 2.0, Keyword Strategy Builder, Content Studio, Referring
-  Domains, Backlink Audit, Traffic & Market, Advertising Research, Local and
-  Social have routes/bundle hints documented, but no live proxy or captured
-  data yet.
+- **Mapped only (76 services):** most tools in Traffic & Market, Content,
+  Local, Social, Advertising, AI PR, Enterprise, free tools and parts of the
+  SEO toolkit have routes, workflows and honest notes, but no live adapter or
+  captured data yet. Their private APIs need separate read-only captures from
+  an account that can access them.
+- **Ready proxies (7 services):** Top Pages, Subdomains, Position Changes,
+  SERP Features, Compare Domains, Keyword Gap and Backlink Gap have read-only
+  adapters in `server.py`, but they were not tested end-to-end with live
+  credentials in this environment. Semrush Rank also has a proxy adapter, but
+  the captured account is trial-blocked.
 - **Keyword Overview:** captured from the live page; its `POST /kwogw/v2/webapi`
   request body was not recovered, so the view is demo-only.
 - **Backlinks webapi2:** endpoints are mapped, but the `init` handshake was not
@@ -151,7 +169,9 @@ python3 scripts/build_demo_data.py
 - Live responses depend on your plan, account, project, database, and date.
   Some methods return empty arrays for small domains. Cookies expire. Batch RPC
   methods are denied by Semrush.
-- "All of Semrush" is a large product suite; this project maps 24 tools and
-  gives 8 working live views, 1 captured live page and 2 trial-blocked views.
+- **Coverage:** 99 mapped services in 14 groups: 12 live views, 7 ready proxy
+  adapters, 2 captured pages, 2 trial-blocked services and 76 mapped-only
+  services. "All of Semrush" is a large product suite; a mapped service is a
+  checklist item, not a finished clone.
 - Use OpenSemrush only with accounts and data you are allowed to access, and
   respect Semrush's terms of service and rate limits.

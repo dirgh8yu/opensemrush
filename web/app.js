@@ -3,7 +3,7 @@
 (() => {
   "use strict";
 
-  const VIEWS = ["overview", "organic", "keyword-magic", "keyword-overview", "backlinks", "audit", "positions", "ai", "projects", "tools", "api"];
+  const VIEWS = ["overview", "organic", "keyword-magic", "keyword-overview", "backlinks", "audit", "positions", "ai", "projects", "tools", "workspace", "api"];
   const state = {
     demo: null,
     data: null,
@@ -20,6 +20,10 @@
     positions: null,
     positionsLive: false,
     aiLive: null,
+    workspace: null,
+    workspaceResult: null,
+    toolsFilter: "",
+    toolsStatus: "all",
   };
 
   const $ = (sel, root = document) => root.querySelector(sel);
@@ -91,7 +95,7 @@
     return names[id] || id;
   };
   const statusTag = (status) => {
-    const map = { live: "good", captured: "info", documented: "info", blocked: "bad", error: "bad", warning: "warn", notice: "warn" };
+    const map = { live: "good", ready: "info", captured: "info", documented: "info", blocked: "bad", error: "bad", warning: "warn", notice: "warn" };
     return `<span class="tag ${map[status] || ""}">${esc(status)}</span>`;
   };
   const sparkline = (values) => {
@@ -764,33 +768,266 @@
   }
 
   // ---- tools coverage --------------------------------------------------
+  function allTools() {
+    return (state.data?.tools || state.demo?.tools || []).flatMap((g) => (g.items || []).map((i) => ({ ...i, group: g.group })));
+  }
+
   function renderTools() {
     const groups = state.data?.tools || [];
     const items = groups.flatMap((g) => g.items || []);
     const count = (status) => items.filter((i) => i.status === status).length;
     statCards($("#tools-stats"), [
-      { label: "Live proxy", value: num(count("live")), sub: "Captured & proxied", accent: true },
-      { label: "Captured", value: num(count("captured")), sub: "Demo data from live page" },
-      { label: "Trial-blocked", value: num(count("blocked")), sub: "Captured error responses" },
-      { label: "Mapped only", value: num(count("mapped")), sub: "Endpoints/route known" },
-      { label: "Total tools", value: num(items.length), sub: "In this map" },
+      { label: "Live views", value: num(count("live")), sub: "Working view and endpoint", accent: true },
+      { label: "Ready proxies", value: num(count("ready")), sub: "Adapter added, not yet live-tested" },
+      { label: "Captured demo", value: num(count("captured")), sub: "Data from a live page" },
+      { label: "Trial-blocked", value: num(count("blocked")), sub: "Plan limit hit in capture" },
+      { label: "Mapped only", value: num(count("mapped")), sub: "Route and workflow known" },
+      { label: "Total services", value: num(items.length), sub: "Official toolkit checklist" },
     ]);
-    $("#tools-groups").innerHTML = groups.length
-      ? groups.map((g) => `
+    const q = state.toolsFilter.trim().toLowerCase();
+    const status = state.toolsStatus;
+    const visible = groups.map((g) => ({
+      ...g,
+      items: (g.items || []).filter((i) => {
+        if (status !== "all" && i.status !== status) return false;
+        if (!q) return true;
+        return [i.name, i.route, i.note, i.id, g.group].join(" ").toLowerCase().includes(q);
+      }),
+    })).filter((g) => g.items.length);
+    $("#tools-groups").innerHTML = visible.length
+      ? visible.map((g) => `
         <article class="card" style="margin-bottom:16px">
-          <div class="card-head"><h2>${esc(g.group)}</h2><span class="muted small">${(g.items || []).length} tools</span></div>
+          <div class="card-head"><h2>${esc(g.group)}</h2><span class="muted small">${(g.items || []).length} services</span></div>
           ${table(
-            [{ label: "Tool" }, { label: "Semrush route" }, { label: "Status" }, { label: "What OpenSemrush has" }, { label: "" }],
-            (g.items || []).map((i) => `<tr>
-              <td><strong>${esc(i.name)}</strong></td>
-              <td class="small">${i.route === "local view" ? '<span class="muted">OpenSemrush view</span>' : `<code>${esc(i.route)}</code>`}</td>
-              <td>${statusTag(i.status)}</td>
-              <td class="small muted">${esc(i.note || "")}</td>
-              <td>${i.view ? `<button type="button" class="btn tiny" data-open-view="${esc(i.view)}">Open</button>` : ""}</td>
-            </tr>`)
+            [{ label: "Service" }, { label: "Semrush route" }, { label: "Status" }, { label: "What OpenSemrush has" }, { label: "" }],
+            (g.items || []).map((i) => {
+              const route = i.route || "";
+              const routeCell = route.startsWith("/") || route.startsWith("http")
+                ? `<a class="link" href="${route.startsWith("http") ? esc(route) : "https://www.semrush.com" + esc(route)}" target="_blank" rel="noopener noreferrer"><code>${esc(route)}</code></a>`
+                : `<span class="small muted">${esc(route || "—")}</span>`;
+              return `<tr>
+                <td><strong>${esc(i.name)}</strong></td>
+                <td class="small">${routeCell}</td>
+                <td>${statusTag(i.status)}</td>
+                <td class="small muted">${esc(i.note || "")}</td>
+                <td class="actions-cell">${i.view ? `<button type="button" class="btn tiny" data-open-view="${esc(i.view)}">Open</button> ` : ""}<button type="button" class="btn tiny" data-open-tool="${esc(i.id)}">Details</button></td>
+              </tr>`;
+            })
           )}
         </article>`).join("")
-      : empty("No tool map loaded.");
+      : empty("No services match this filter.");
+  }
+
+  // ---- tool workspace --------------------------------------------------
+  const WORKSPACE_ENDPOINTS = {
+    overview: { path: "/api/overview", label: "Domain Overview proxy", input: "domain" },
+    ai: { path: "/api/ai", label: "AI Visibility proxy", input: "domain" },
+    pages: { path: "/api/pages", label: "Top Pages proxy", input: "domain" },
+    subdomains: { path: "/api/subdomains", label: "Subdomains proxy", input: "domain" },
+    "position-changes": { path: "/api/position-changes", label: "Position Changes proxy", input: "domain" },
+    serpfeatures: { path: "/api/serpfeatures", label: "SERP Features proxy", input: "domain" },
+    ranks: { path: "/api/ranks", label: "Semrush Rank proxy", input: "domain" },
+    "compare-domains": { path: "/api/compare-domains", label: "Compare Domains proxy", input: "domains" },
+    "keyword-gap": { path: "/api/keyword-gap", label: "Keyword Gap proxy", input: "domains" },
+    "backlink-gap": { path: "/api/backlink-gap", label: "Backlink Gap proxy", input: "domains", usesDb: false },
+  };
+
+  function workspaceDbOptions() {
+    return (state.demo?.databases || []).map((d) => `<option value="${esc(d.code)}" ${d.code === state.db ? "selected" : ""}>${esc(d.label)} (${esc(d.code.toUpperCase())})</option>`).join("");
+  }
+
+  function renderWorkspaceDemo(item) {
+    const card = $("#workspace-demo-card");
+    const el = $("#workspace-demo");
+    if (!item) { card.classList.add("hidden"); return; }
+    card.classList.remove("hidden");
+    if (item.id === "serp-features") {
+      const or = state.demo?.organicResearch || {};
+      const totals = Object.entries(or.serpTotals || {}).filter(([, v]) => Number(v) > 0);
+      const body = totals.length
+        ? table([{ label: "SERP feature" }, { label: "Positions", num: true }], totals.map(([k, v]) => `<tr><td>${esc(k)}</td><td class="num">${num(v)}</td></tr>`))
+        : empty("The bundled US capture has zero SERP feature positions for this domain.");
+      el.innerHTML = body + `<p class="muted small" style="margin-top:12px">Captured from <code>organic.SERPFeaturesTrend</code>. <code>organic.SERPFeatures</code> returned ${num(or.serpFeatures?.totalPositions ?? 0)} total feature positions.</p>`;
+      return;
+    }
+    if (item.view) {
+      el.innerHTML = `<p class="muted">This service has a bundled demo view. Open it to see the captured data.</p><button type="button" class="btn" data-open-current-view>Open full view</button>`;
+      return;
+    }
+    el.innerHTML = `<p class="muted">No bundled capture exists for this service yet. Run it with your own Semrush session after an adapter exists, or capture its read-only calls from your account.</p>`;
+  }
+
+  function renderWorkspaceResult() {
+    const card = $("#workspace-result-card");
+    const el = $("#workspace-result");
+    const meta = $("#workspace-result-meta");
+    const result = state.workspaceResult;
+    if (!result) { card.classList.add("hidden"); el.innerHTML = ""; return; }
+    card.classList.remove("hidden");
+    const ep = WORKSPACE_ENDPOINTS[result.kind];
+    const body = result.body || {};
+    meta.textContent = `POST ${ep?.path || ""}`;
+    const errors = Object.entries(body.errors || {});
+    let html = errors.length
+      ? `<p class="small negative">Partial errors: ${esc(errors.map(([k, v]) => `${k}: ${v}`).join("; "))}</p>`
+      : "";
+    if (result.kind === "compare-domains") {
+      const rows = (body.domains || []).map((d) => {
+        const list = Array.isArray(d.summary) ? d.summary : (d.summary ? [d.summary] : []);
+        const s = list.find((r) => r && r.database === body.database) || list[0] || {};
+        return `<tr><td>${esc(d.domain)}</td><td class="num">${num(s.organicPositions)}</td><td class="num">${num(s.organicTraffic)}</td><td class="num">$${num(s.organicTrafficCost)}</td><td class="num">${num(s.rank)}</td><td class="num">${num(s.adwordsPositions)}</td></tr>`;
+      });
+      html += rows.length
+        ? table([{ label: "Domain" }, { label: "Organic keywords", num: true }, { label: "Organic traffic", num: true }, { label: "Traffic cost", num: true }, { label: "Rank", num: true }, { label: "Ad keywords", num: true }], rows)
+        : empty("No domain summaries returned.");
+    } else if (result.kind === "keyword-gap") {
+      const domains = body.domains || [];
+      const rows = (body.keywords || []).map((k) => `<tr>
+        <td>${esc(k.keyword)}</td><td class="num">${num(k.volume)}</td><td class="num">${num(k.difficulty)}</td>
+        <td class="num">${k.presentCount} / ${domains.length}</td>
+        <td class="small">${(k.missing || []).map((d) => esc(d)).join(", ") || "—"}</td>
+        ${domains.map((d) => `<td class="num">${k.positions?.[d] ? num(k.positions[d].position) : "—"}</td>`).join("")}
+      </tr>`);
+      html += rows.length
+        ? table([{ label: "Keyword" }, { label: "Volume", num: true }, { label: "KD", num: true }, { label: "Present", num: true }, { label: "Missing" }, ...domains.map((d) => ({ label: d, num: true }))], rows, { scroll: true })
+        : empty("No keyword rows were returned. Trial accounts often block these list methods.");
+    } else if (result.kind === "backlink-gap") {
+      const domainRows = (body.domains || []).map((d) => `<tr><td>${esc(d.domain)}</td><td class="num">${num(d.authorityScore)}</td><td class="num">${num(d.backlinks)}</td><td class="num">${num(d.referringDomains)}</td></tr>`);
+      html += domainRows.length
+        ? table([{ label: "Domain" }, { label: "Authority Score", num: true }, { label: "Backlinks", num: true }, { label: "Referring domains", num: true }], domainRows)
+        : empty("No domain backlink summaries returned.");
+      const refs = (body.referringDomains || []).map((r) => `<tr>
+        <td>${esc(r.domain)}</td><td class="num">${r.presentCount} / ${(r.missing || []).length + r.presentCount}</td>
+        <td class="small">${(r.missing || []).map((d) => esc(d)).join(", ") || "—"}</td>
+        <td class="num">${num(r.totalBacklinks)}</td>
+        <td class="small">${(r.present || []).map((d) => `${esc(d)} (${num(r.backlinks?.[d])})`).join(", ") || "—"}</td>
+      </tr>`);
+      html += refs.length
+        ? table([{ label: "Referring domain" }, { label: "Present", num: true }, { label: "Missing" }, { label: "Backlinks", num: true }, { label: "Backlinks by domain" }], refs, { scroll: true })
+        : empty("No referring domain rows were returned.");
+    } else if (result.kind === "serpfeatures") {
+      const trend = Array.isArray(body.trend) ? body.trend : [];
+      const totals = {};
+      trend.forEach((row) => {
+        Object.entries(row || {}).forEach(([key, value]) => {
+          if (key !== "date" && value != null && !Number.isNaN(Number(value))) totals[key] = (totals[key] || 0) + Number(value);
+        });
+      });
+      const active = Object.entries(totals).filter(([, v]) => v > 0);
+      html += active.length
+        ? table([{ label: "SERP feature" }, { label: "Positions summed over trend", num: true }], active.map(([k, v]) => `<tr><td>${esc(k)}</td><td class="num">${num(v)}</td></tr>`))
+        : empty("The live trend returned zero SERP feature positions for this domain.");
+      html += `<p class="muted small" style="margin-top:12px"><code>organic.SERPFeatures</code> total positions: ${num(body.features?.totalPositions ?? 0)}.</p>`;
+    } else {
+      if (body.note) html += `<p class="muted small">${esc(body.note)}</p>`;
+      html += `<pre class="code-out">${esc(JSON.stringify(body, null, 2).slice(0, 8000))}</pre>`;
+    }
+    el.innerHTML = html || empty("The proxy returned no data.");
+  }
+
+  function renderWorkspace() {
+    const item = state.workspace;
+    if (!item) {
+      $("#workspace-title").textContent = "Select a service";
+      $("#workspace-sub").textContent = "Open any Semrush service from All services to see its route, data source and live proxy options.";
+      $("#workspace-status").textContent = "—";
+      $("#workspace-details").innerHTML = empty("No service selected.");
+      $("#workspace-run").innerHTML = empty("Choose a service in All services.");
+      $("#workspace-open-view").classList.add("hidden");
+      $("#workspace-result-card").classList.add("hidden");
+      $("#workspace-demo-card").classList.add("hidden");
+      return;
+    }
+    $("#workspace-group").textContent = item.group || "Tool workspace";
+    $("#workspace-title").textContent = item.name || "Tool workspace";
+    $("#workspace-sub").textContent = "Semrush route, honest coverage status and live proxy controls for this service.";
+    $("#workspace-status").innerHTML = statusTag(item.status);
+    const openView = $("#workspace-open-view");
+    openView.classList.toggle("hidden", !item.view);
+    openView.textContent = "Open full view";
+
+    const route = item.route || "";
+    const routeHtml = route.startsWith("/") || route.startsWith("http")
+      ? `<a class="link" href="${route.startsWith("http") ? esc(route) : "https://www.semrush.com" + esc(route)}" target="_blank" rel="noopener noreferrer">${esc(route)}</a>`
+      : esc(route || "—");
+    const ep = item.adapter ? WORKSPACE_ENDPOINTS[item.adapter] : null;
+    const proxyLabel = ep ? `${ep.label} (${ep.path})` : (item.view ? "Use the full view" : "No live adapter yet");
+    $("#workspace-details").innerHTML = `
+      <div class="mention-list">
+        <div class="mention"><span>Toolkit</span><span>${esc(item.group || "—")}</span></div>
+        <div class="mention"><span>Semrush route</span><span>${routeHtml}</span></div>
+        <div class="mention"><span>Status</span><span>${esc(item.status)}</span></div>
+        <div class="mention"><span>OpenSemrush view</span><span>${item.view ? esc(item.view) : "—"}</span></div>
+        <div class="mention"><span>Live proxy</span><span>${esc(proxyLabel)}</span></div>
+      </div>
+      <p class="muted" style="margin-top:14px">${esc(item.note || "")}</p>`;
+
+    const run = $("#workspace-run");
+    if (!ep) {
+      run.innerHTML = item.view
+        ? `<p class="muted">This service has a full OpenSemrush view. Open it for the richer tables, charts and actions.</p><button type="button" class="btn primary" data-open-current-view>Open full view</button>`
+        : `<p class="muted">No read-only adapter exists for this service yet. The route and workflow are mapped, but its private API calls have not been captured.</p><p class="muted small">Next step: open this service with a logged-in Semrush account you may use and record its read-only requests. Add an adapter in <code>server.py</code>, then connect it here.</p>`;
+    } else {
+      const isList = ep.input === "domains";
+      const dbField = ep.usesDb === false ? "" : `<label class="small muted" for="workspace-db">Database</label><select id="workspace-db">${workspaceDbOptions()}</select>`;
+      const domainField = isList
+        ? `<label class="small muted" for="workspace-domains">Domains (1-5, comma separated)</label><input id="workspace-domains" type="text" value="${esc(state.domain)}" placeholder="site1.com, site2.com" spellcheck="false" />`
+        : `<label class="small muted" for="workspace-domain">Domain</label><input id="workspace-domain" type="text" value="${esc(state.domain)}" spellcheck="false" />`;
+      run.innerHTML = `
+        <div class="workspace-form">${domainField}${dbField}<button type="button" class="btn primary" id="workspace-run-btn" ${state.liveConfigured ? "" : "disabled"}>Run live</button></div>
+        <p class="muted small" style="margin-top:10px">${state.liveConfigured ? `Calls ${esc(ep.label)}. Live results depend on your plan and account limits.` : "Live mode is not configured. Set SEMRUSH_COOKIE and SEMRUSH_API_KEY, then restart the server."}</p>`;
+      const runBtn = $("#workspace-run-btn");
+      if (runBtn) runBtn.addEventListener("click", runWorkspaceLive);
+    }
+    renderWorkspaceResult();
+    renderWorkspaceDemo(item);
+  }
+
+  function openWorkspace(id) {
+    const item = allTools().find((t) => t.id === id) || allTools()[0];
+    if (!item) return;
+    state.workspace = item;
+    state.workspaceResult = null;
+    showView("workspace");
+  }
+
+  async function runWorkspaceLive() {
+    const item = state.workspace;
+    const ep = item && WORKSPACE_ENDPOINTS[item.adapter];
+    if (!ep || !state.liveConfigured) return;
+    const btn = $("#workspace-run-btn");
+    const payload = {};
+    if (ep.input === "domains") {
+      const domains = ($("#workspace-domains")?.value || "").split(/[\s,]+/).map((s) => s.trim().toLowerCase()).filter(Boolean);
+      if (!domains.length || domains.length > 5) { notify("Enter 1 to 5 domains separated by commas.", "warn"); return; }
+      payload.domains = domains;
+      if (ep.usesDb !== false) payload.db = $("#workspace-db")?.value || state.db;
+    } else {
+      const domain = ($("#workspace-domain")?.value || "").trim().toLowerCase();
+      if (!/^[a-z0-9][a-z0-9.-]{0,252}$/.test(domain)) { notify("Enter a valid domain, for example example.com", "warn"); return; }
+      payload.domain = domain;
+      if (ep.usesDb !== false) payload.db = $("#workspace-db")?.value || state.db;
+    }
+    btn.disabled = true;
+    btn.textContent = "Loading…";
+    notify(`Loading ${item.name} from your Semrush session…`);
+    try {
+      const res = await fetch(ep.path, {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const body = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(body.error || `Request failed (${res.status})`);
+      state.workspaceResult = { kind: item.adapter, body };
+      renderWorkspaceResult();
+      notifyErrors(body, item.name);
+    } catch (error) {
+      notify(`${item.name} live request failed: ${error.message}`, "warn");
+    } finally {
+      btn.disabled = !state.liveConfigured;
+      btn.textContent = "Run live";
+    }
   }
 
   // ---- API explorer ----------------------------------------------------
@@ -858,6 +1095,16 @@
     { method: "GET", path: "/positions/api/user/settings/get/?key=<redacted>", note: "User tracking settings." },
     { method: "GET", path: "/projects/api/limits/?key=<redacted>", note: "Project limits: projects, tracking keywords, audit pages." },
   ];
+  const TOOL_PROXY_DOCS = [
+    { method: "POST", path: "/api/pages", note: "Body { domain, db }. Calls organic.PagesOverview and organic.PagesTotal." },
+    { method: "POST", path: "/api/subdomains", note: "Body { domain, db }. Calls organic.SubdomainsOverview, Subdomains and SubdomainsTotal." },
+    { method: "POST", path: "/api/position-changes", note: "Body { domain, db }. Calls organic.PositionChangesOverview, PositionChanges and PositionChangesTotal." },
+    { method: "POST", path: "/api/serpfeatures", note: "Body { domain, db }. Calls organic.SERPFeaturesTrend and SERPFeatures." },
+    { method: "POST", path: "/api/ranks", note: "Body { domain, db }. Calls ranks.Ranks and returns partial errors when the plan blocks it." },
+    { method: "POST", path: "/api/compare-domains", note: "Body { domains: [1-5 domains], db }. Calls organic.Summary for each domain." },
+    { method: "POST", path: "/api/keyword-gap", note: "Body { domains: [1-5 domains], db }. Compares rows returned by organic.PositionsOverview for each domain." },
+    { method: "POST", path: "/api/backlink-gap", note: "Body { domains: [1-5 domains] }. Compares referralDomains returned by backlinks.Overview for each domain." },
+  ];
   const AI_DOCS = [
     { method: "POST", path: "/ai-seo/api/v2/brand/ai_visibility_by_country", note: "AI visibility by country. GET returns 405." },
     { method: "POST", path: "/ai-seo/api/v2/brand/stats_by_llm", note: "Brand stats by LLM." },
@@ -917,6 +1164,14 @@
     "Widgets / semrush-data": () => state.demo.project.semrushData,
     "Widgets / competitors": () => state.demo.project.competitors,
     "Widgets / info": () => state.demo.project.info,
+    "Organic Research / SERP totals": () => state.demo.organicResearch.serpTotals,
+    "Organic Research / permissions": () => state.demo.organicResearch.permissions,
+    "Service map / summary": () => {
+      const items = (state.demo.tools || []).flatMap((g) => g.items || []);
+      const counts = {};
+      items.forEach((i) => { counts[i.status] = (counts[i.status] || 0) + 1; });
+      return { total: items.length, statuses: counts, toolkits: (state.demo.tools || []).map((g) => ({ toolkit: g.group, services: g.items.length })) };
+    },
   };
 
   const docTable = (rows) =>
@@ -939,6 +1194,7 @@
     $("#positions-docs").innerHTML = docTable(POSITIONS_DOCS);
     $("#ai-docs").innerHTML = docTable(AI_DOCS);
     $("#backlinks-docs").innerHTML = docTable(BACKLINKS_DOCS);
+    $("#tool-proxy-docs").innerHTML = docTable(TOOL_PROXY_DOCS);
     const select = $("#try-endpoint");
     if (!select.options.length) {
       select.innerHTML = Object.keys(DEMO_ENDPOINTS).map((k) => `<option value="${esc(k)}">${esc(k)}</option>`).join("");
@@ -987,6 +1243,16 @@
       "curl -s -X POST http://127.0.0.1:8321/api/rpc \\",
       "  -H 'content-type: application/json' \\",
       `  -d '{"namespace":"organic","method":"Trend","args":{"database":"${state.db}","searchItem":"${state.domain}","searchType":"domain","filter":{}}}'`,
+      "",
+      "# 8) Top Pages:",
+      "curl -s -X POST http://127.0.0.1:8321/api/pages \\",
+      "  -H 'content-type: application/json' \\",
+      `  -d '{"domain":"${state.domain}","db":"${state.db}"}'`,
+      "",
+      "# 9) Keyword Gap:",
+      "curl -s -X POST http://127.0.0.1:8321/api/keyword-gap \\",
+      "  -H 'content-type: application/json' \\",
+      `  -d '{"domains":["${state.domain}","example.com"],"db":"${state.db}"}'`,
     ].join("\n");
   }
 
@@ -1137,6 +1403,7 @@
     renderAi();
     renderProjects();
     renderTools();
+    renderWorkspace();
     renderApi();
     liveButtons();
     $("#domain-input").value = state.domain;
@@ -1148,9 +1415,11 @@
 
   function showView(name) {
     if (!VIEWS.includes(name)) return;
+    if (name === "workspace" && !state.workspace) state.workspace = allTools()[0] || null;
     $$(".view").forEach((v) => v.classList.toggle("active", v.id === `view-${name}`));
     $$(".nav-item").forEach((b) => b.classList.toggle("active", b.dataset.view === name));
     if (location.hash !== `#${name}`) history.replaceState(null, "", `#${name}`);
+    if (name === "workspace") renderWorkspace();
     window.scrollTo({ top: 0, behavior: "auto" });
   }
 
@@ -1214,6 +1483,7 @@
       state.kmt.live = false;
       state.audit = state.demo.siteAudit;
       state.positions = state.demo.positionTracking;
+      state.workspace = allTools().find((t) => t.id === "domain-overview") || allTools()[0] || null;
       const dbSelect = $("#db-select");
       dbSelect.innerHTML = (state.demo.databases || []).map((d) => `<option value="${esc(d.code)}">${esc(d.label)} (${esc(d.code.toUpperCase())})</option>`).join("");
       dbSelect.value = state.db;
@@ -1258,8 +1528,24 @@
   $("#positions-live-btn").addEventListener("click", loadLivePositions);
   $("#ai-live-btn").addEventListener("click", loadLiveAi);
   $("#tools-groups").addEventListener("click", (event) => {
-    const btn = event.target.closest("[data-open-view]");
-    if (btn) showView(btn.dataset.openView);
+    const viewBtn = event.target.closest("[data-open-view]");
+    if (viewBtn) { showView(viewBtn.dataset.openView); return; }
+    const toolBtn = event.target.closest("[data-open-tool]");
+    if (toolBtn) openWorkspace(toolBtn.dataset.openTool);
+  });
+  $("#tools-filter").addEventListener("input", (event) => {
+    state.toolsFilter = event.target.value || "";
+    renderTools();
+  });
+  $("#tools-status-select").addEventListener("change", (event) => {
+    state.toolsStatus = event.target.value || "all";
+    renderTools();
+  });
+  $("#workspace-open-view").addEventListener("click", () => {
+    if (state.workspace?.view) showView(state.workspace.view);
+  });
+  $("#view-workspace").addEventListener("click", (event) => {
+    if (event.target.closest("[data-open-current-view]") && state.workspace?.view) showView(state.workspace.view);
   });
   $("#db-select").addEventListener("change", (event) => {
     state.db = event.target.value || "us";

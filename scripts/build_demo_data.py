@@ -430,6 +430,201 @@ def build_organic_research(positions_np: list, competitors_np: list) -> dict:
     }
 
 
+def build_tools_catalog() -> list[dict]:
+    """Complete Semrush service checklist based on the official toolkit pages.
+
+    Status values:
+      live     - working view and verified endpoint
+      ready    - live proxy adapter added, not yet tested with a paid account
+      captured - demo data from a live Semrush page, no live adapter yet
+      blocked  - live request was blocked by the trial report limit
+      mapped   - route and workflow documented in OpenSemrush, no adapter yet
+    """
+
+    def tool(tid, name, route, status, note, view=None, adapter=None):
+        return {
+            "id": tid,
+            "name": name,
+            "route": route,
+            "status": status,
+            "note": note,
+            "view": view,
+            "adapter": adapter,
+        }
+
+    return [
+        {
+            "group": "SEO Toolkit - Competitive research",
+            "items": [
+                tool("domain-overview", "Domain Overview", "/analytics/overview/", "live", "Organic, paid, AI and backlink headline metrics with a 400-point trend.", "overview", "overview"),
+                tool("compare-domains", "Compare Domains", "/analytics/comparedomains/", "ready", "Proxy calls organic.Summary for 1-5 domains and shows them side by side.", None, "compare-domains"),
+                tool("organic-research", "Organic Research (Organic Rankings)", "/analytics/organic/overview", "live", "Daily and monthly organic trends, country summary, positions, competitors, SERP features.", "organic"),
+                tool("top-pages", "Top Pages (SEO)", "/analytics/toppages/", "ready", "Proxy calls organic.PagesOverview and organic.PagesTotal.", None, "pages"),
+                tool("keyword-gap", "Keyword Gap", "/analytics/keywordgap/", "ready", "Proxy compares top keyword rows from organic.PositionsOverview for 1-5 domains.", None, "keyword-gap"),
+                tool("backlink-gap", "Backlink Gap", "/analytics/gap/backlinks/", "ready", "Proxy compares referring domains from backlinks.Overview for 1-5 domains.", None, "backlink-gap"),
+            ],
+        },
+        {
+            "group": "SEO Toolkit - Keyword research",
+            "items": [
+                tool("keyword-overview", "Keyword Overview", "/analytics/keywordoverview/", "captured", "Captured live metrics for 'freight forwarder': volume, KD, CPC, intent, countries, clusters. Gateway body not recovered yet.", "keyword-overview"),
+                tool("keyword-magic", "Keyword Magic Tool", "/analytics/keywordmagic/", "live", "POST /kmtgw/v2/webapi JSON-RPC for all keywords and questions, groups and volume trends.", "keyword-magic", "keywordmagic"),
+                tool("keyword-magic-2", "Keyword Magic Tool 2.0", "/analytics/keyword-explorer/research/", "mapped", "New keyword explorer route. API not captured yet."),
+                tool("keyword-strategy-builder", "Keyword Strategy Builder", "/analytics/keywordmanager/", "mapped", "Keyword clusters appear in the Keyword Overview capture. Builder workflow not captured."),
+                tool("position-tracking", "Position Tracking", "/position-tracking/", "live", "Tracking campaigns, visibility, ranking counters, improved keywords, trend and limits.", "positions", "positions"),
+                tool("organic-traffic-insights", "Organic Traffic Insights", "/analytics/organic-traffic-insights/", "mapped", "Connects organic keywords with Search Console and Analytics data. API not captured."),
+                tool("position-changes", "Position Changes report", "Organic Research -> Position changes", "ready", "Proxy calls organic.PositionChangesOverview, PositionChanges and PositionChangesTotal.", None, "position-changes"),
+                tool("subdomains", "Subdomains report", "Organic Research -> Subdomains", "ready", "Proxy calls organic.SubdomainsOverview, Subdomains and SubdomainsTotal.", None, "subdomains"),
+                tool("serp-features", "SERP Features report", "Organic Research -> SERP features", "ready", "Proxy calls organic.SERPFeaturesTrend and SERPFeatures; US capture contains zero feature positions.", None, "serpfeatures"),
+            ],
+        },
+        {
+            "group": "SEO Toolkit - Link building",
+            "items": [
+                tool("backlinks", "Backlinks Tool", "/analytics/backlinks/overview/", "live", "Authority Score, backlink counts, referring domains, anchors, recent links and top pages.", "backlinks", "overview"),
+                tool("referring-domains", "Referring Domains", "/analytics/refdomains/report/", "mapped", "Report inside Backlinks. Dedicated webapi2 handshake not completed; Backlinks RPC is used instead."),
+                tool("backlink-audit", "Backlink Audit", "/backlink-audit/", "mapped", "Toxic-link audit workflow. API not captured."),
+            ],
+        },
+        {
+            "group": "SEO Toolkit - On-page, technical and extras",
+            "items": [
+                tool("site-audit", "Site Audit", "/siteaudit/", "live", "Site Health, AI Search Health, crawl budget, thematic scores, issues, pages and history.", "audit", "siteaudit"),
+                tool("on-page-seo-checker", "On Page SEO Checker", "Project -> On Page SEO Checker", "mapped", "Page-level SEO ideas and recommendations. API not captured."),
+                tool("sensor", "Sensor", "/sensor/", "mapped", "Google algorithm update impact monitor. API not captured."),
+                tool("seoquake", "SEOquake", "/seoquake/", "mapped", "Browser extension and SEO toolbar. Separate extension codebase."),
+                tool("seo-writing-assistant", "SEO Writing Assistant", "/seo-writing-assistant/", "mapped", "Real-time content scoring and recommendations. API not captured."),
+                tool("topic-research", "Topic Research", "/analytics/topic-research/", "mapped", "Topic cards, subtopics and headline ideas. API not captured."),
+                tool("semrush-rank", "Semrush Rank", "/analytics/ranks/rank/", "blocked", "ranks.Ranks returned 'Report limits exceeded' on the trial account. Proxy adapter is ready for paid accounts.", None, "ranks"),
+            ],
+        },
+        {
+            "group": "AI Visibility Toolkit",
+            "items": [
+                tool("ai-visibility-overview", "Visibility Overview", "/ai-seo/overview/", "blocked", "Captured page shows the brand is absent on AI platforms. organic.Ai* RPC methods hit trial limits.", "ai", "ai"),
+                tool("brand-performance", "Brand Performance", "/ai-seo/brand-performance/", "mapped", "Share of voice, sentiment and brand narratives across AI platforms. Needs brand project."),
+                tool("ai-perception", "Perception report", "/ai-seo/perception/", "mapped", "Sentiment trend over time for the brand. Needs brand project."),
+                tool("ai-narrative-drivers", "Narrative Drivers", "/ai-seo/narrative-drivers/", "mapped", "Top cited domains and questions shaping the brand narrative."),
+                tool("ai-questions", "Questions report", "/ai-seo/questions/", "mapped", "Prompts where the brand and competitors are mentioned."),
+                tool("ai-competitor-research", "Competitor Research", "/ai-seo/competitor-research/", "mapped", "Compare AI visibility against up to four competitors."),
+                tool("prompt-research", "Prompt Research", "/ai-seo/prompt-research/", "mapped", "Prompt database with AI topic volume and intent. POST endpoints documented, body not captured."),
+                tool("prompt-tracking", "Prompt Tracking", "/position-tracking/", "mapped", "AI engines inside Position Tracking. AI engine campaign not captured.", "positions"),
+                tool("ai-traffic-dashboard", "AI Traffic Dashboard", "/analytics/traffic/ai-traffic/", "mapped", "Estimated referral traffic from AI platforms. Clickstream API not captured."),
+                tool("ai-readiness-site-audit", "AI-Readiness Site Audit", "/siteaudit/", "mapped", "AI Search Health 95% is captured in Site Audit; separate AI bot checks are not captured.", "audit"),
+            ],
+        },
+        {
+            "group": "Traffic & Market Toolkit",
+            "items": [
+                tool("traffic-analytics", "Traffic Analytics", "/analytics/traffic/traffic-overview/", "mapped", "Visits, engagement, channels and geo data. Landing route observed; project data endpoint did not return data."),
+                tool("daily-traffic", "Daily Traffic", "/analytics/traffic/daily-trends/", "mapped", "Daily traffic, engagement and channel trends. API not captured."),
+                tool("traffic-distribution", "Traffic Distribution", "/analytics/traffic/traffic-distribution/", "mapped", "Traffic channels and sources. API not captured."),
+                tool("pages-and-categories", "Pages and Categories", "/analytics/traffic/pages-categories/", "mapped", "Pages, subfolders and categories by traffic. API not captured."),
+                tool("traffic-top-pages", "Top Pages (Traffic & Market)", "/analytics/traffic/top-pages/", "mapped", "Clickstream top pages. Distinct from organic Top Pages. API not captured."),
+                tool("regional-trends", "Regional Trends", "/analytics/traffic/regional-trends/", "mapped", "Country and region traffic trends. API not captured."),
+                tool("audience-profile", "Audience Profile", "/analytics/traffic/audience-profile/", "mapped", "Demographics, interests and behavior. API not captured."),
+                tool("audience-overlap", "Audience Overlap", "/analytics/traffic/audience-overlap/", "mapped", "Shared and unique audience reach across domains. API not captured."),
+                tool("market-overview", "Market Overview", "/analytics/traffic/market-overview/", "mapped", "Market share, competitor benchmark and opportunities. API not captured."),
+                tool("competitor-monitoring", "Competitor Monitoring (EyeOn)", "/analytics/traffic/eyeon/", "mapped", "Weekly competitor reports and traffic alerts. API not captured."),
+            ],
+        },
+        {
+            "group": "Content Toolkit",
+            "items": [
+                tool("topic-finder", "Topic Finder", "/content/board/new", "mapped", "Find topic ideas and content angles. API not captured."),
+                tool("seo-brief-generator", "SEO Brief Generator", "/content/board/new?intent=brief", "mapped", "Build SEO content briefs. API not captured."),
+                tool("ai-article-generator", "AI Article Generator", "/content/board/new?intent=generate", "mapped", "Generate full articles with brand voice. API not captured."),
+                tool("content-optimizer", "Content Optimizer", "/content/board/new?intent=optimize", "mapped", "Optimize drafts for SEO and AI search. API not captured."),
+                tool("content-repurposing", "Content Repurposing", "/content/board/new?intent=repurpose", "mapped", "Turn articles into social and email content. API not captured."),
+                tool("my-content", "My Content", "/content/articles/", "mapped", "Central library for created and optimized content. API not captured."),
+                tool("publishing-integrations", "Publishing Integrations", "/content/articles/", "mapped", "Publish to WordPress, Mailchimp and other channels. API not captured."),
+            ],
+        },
+        {
+            "group": "Local Toolkit",
+            "items": [
+                tool("listing-management", "Listing Management", "/local-business/listings/", "mapped", "Business listings across directories. API not captured."),
+                tool("review-management", "Review Management", "/local-business/reviews/", "mapped", "Review generation, responses and competitor review analysis. API not captured."),
+                tool("map-rank-tracker", "Map Rank Tracker", "/local-business/map-rank-tracker/", "mapped", "Local map pack rankings and heatmaps. API not captured."),
+                tool("gbp-optimization", "GBP Optimization", "/local-business/gbp-optimization/", "mapped", "Google Business Profile performance and recommendations. API not captured."),
+                tool("gbp-ai-agent", "GBP AI Agent", "/local-business/gbp-ai-agent/", "mapped", "Automated GBP posts, review replies and photos. API not captured."),
+            ],
+        },
+        {
+            "group": "Social Toolkit",
+            "items": [
+                tool("social-dashboard", "Social Dashboard", "/social-media/dashboard/", "mapped", "Connected account overview and growth metrics. API not captured."),
+                tool("social-poster", "Social Poster", "/social-media/poster/", "mapped", "Calendar planning, scheduling and publishing. API not captured."),
+                tool("social-tracker", "Social Tracker", "/social-media/tracker/", "mapped", "Competitor social strategy tracking. API not captured."),
+                tool("social-content-insights", "Social Content Insights", "/social-media/content-insights/", "mapped", "Best-performing social content analysis. API not captured."),
+                tool("social-analytics", "Social Analytics", "/social-media/analytics/", "mapped", "Social performance dashboards and reports. API not captured."),
+                tool("influencer-analytics", "Influencer Analytics", "/social-media/influencer-analytics/", "mapped", "Influencer discovery and analytics. API not captured."),
+                tool("social-media-monitoring", "Media Monitoring (Social)", "/social-media/media-monitoring/", "mapped", "Brand conversations and social listening. API not captured."),
+            ],
+        },
+        {
+            "group": "Advertising Toolkit",
+            "items": [
+                tool("advertising-research", "Advertising Research", "/advertising/research/", "mapped", "Competitor ad copy, spend, keywords and placements. API not captured."),
+                tool("pla-research", "PLA Research", "/advertising/pla-research/", "mapped", "Product Listing Ads and Shopping data. API not captured."),
+                tool("ads-launch-assistant", "Ads Launch Assistant", "/advertising/ads-launch-assistant/", "mapped", "Plan and launch Google and Meta ad campaigns. API not captured."),
+                tool("adclarity", "AdClarity", "/advertising/adclarity/", "mapped", "Display, video and social ad intelligence. Separate app data source."),
+            ],
+        },
+        {
+            "group": "AI PR Toolkit",
+            "items": [
+                tool("ai-cited-media", "AI-Cited Media", "/pr-toolkit/ai-cited-media/", "mapped", "Find media outlets and subreddits cited by LLMs. API not captured."),
+                tool("media-database", "Media Database & CRM", "/pr-toolkit/media-database/", "mapped", "Journalist profiles, media lists and contacts. API not captured."),
+                tool("pr-email-outreach", "Email Outreach & Analytics", "/pr-toolkit/email-campaigns/", "mapped", "Pitches, press releases, send tracking and follow-ups. API not captured."),
+                tool("pr-media-monitoring", "Media Monitoring (PR)", "/pr-toolkit/media-monitoring/", "mapped", "Coverage alerts, digests and campaign attribution. API not captured."),
+                tool("pr-competitive-analysis", "Competitive Analysis (PR)", "/pr-toolkit/competitive-analysis/", "mapped", "Share of voice, sentiment, reach and backlink comparison. API not captured."),
+            ],
+        },
+        {
+            "group": "Reports, platform and data services",
+            "items": [
+                tool("my-reports", "My Reports", "/my_reports/", "mapped", "Drag-and-drop reports with Semrush, Analytics and Search Console data. API not captured."),
+                tool("projects-dashboard", "Projects Dashboard", "/seo/{id}/", "live", "Project widgets, competitors, monthly referring domains trend and audit status.", "projects"),
+                tool("growth-plan", "Growth Plan", "/seo/{id}/", "mapped", "Growth Actions plan. Endpoint /growth-plan/api/v1/plans/by-project/{id} is mapped in the dashboard proxy.", "projects"),
+                tool("semrush-one", "Semrush One", "/one/", "mapped", "Bundle of SEO Toolkit and AI Visibility Toolkit. Uses the same report surfaces."),
+                tool("agency-partners", "Agency Partners Platform", "/agencies/", "mapped", "Agency directory listing and partner profile. Not a data tool."),
+                tool("teamwork", "Teamwork & User Management", "Account settings -> Team", "mapped", "Users, roles and sharing. Account API not captured."),
+                tool("app-center", "App Center", "/apps/", "mapped", "Third-party apps and integrations. Separate app contracts."),
+                tool("integrations", "Integrations", "/integrations/", "mapped", "Google Analytics, Search Console, Google Ads and other connectors. Account OAuth not captured."),
+                tool("semrush-api", "Semrush API", "/api/", "mapped", "Official API on developer.semrush.com. Separate key and quota from the web session."),
+                tool("semrush-mcp", "Semrush MCP", "/api/introduction/semrush-mcp/", "mapped", "Official MCP server for AI assistants. Separate authentication and client setup."),
+                tool("data-products", "Data Products & Feeds", "https://enterprise.semrush.com/data-products/", "mapped", "Custom data feeds and reports for enterprise accounts."),
+                tool("trending-websites", "Trending Websites", "/trending-websites/global/all", "mapped", "Public global website ranking by traffic movement."),
+                tool("ai-visibility-index", "AI Visibility Index", "https://ai-visibility-index.semrush.com/", "mapped", "Public AI visibility benchmark site."),
+                tool("api-explorer", "OpenSemrush API Explorer", "local view", "live", "OpenSemrush documentation, endpoint reference and demo request runner.", "api"),
+            ],
+        },
+        {
+            "group": "Enterprise solutions",
+            "items": [
+                tool("enterprise-seo", "Enterprise SEO", "https://enterprise.semrush.com/enterprise-seo/", "mapped", "Custom-limits SEO workflows for large teams. Needs enterprise access."),
+                tool("enterprise-aio", "Enterprise AI Optimization", "https://enterprise.semrush.com/solutions/ai-optimization/", "mapped", "Enterprise AI visibility tracking and reporting. Needs enterprise access."),
+                tool("enterprise-site-intelligence", "Enterprise Site Intelligence", "https://enterprise.semrush.com/enterprise-site-intelligence/", "mapped", "Large-scale crawling, AI bot access and compliance monitoring. Needs enterprise access."),
+            ],
+        },
+        {
+            "group": "Free tools",
+            "items": [
+                tool("free-tools-hub", "Free Tools Hub", "/free-tools/", "mapped", "Index of free Semrush tools."),
+                tool("free-seo-checker", "SEO Checker (free)", "/siteaudit/", "live", "Free audit entry point. OpenSemrush shows the full captured Site Audit.", "audit", "siteaudit"),
+                tool("free-ai-visibility-checker", "AI Visibility Checker (free)", "/free-tools/ai-search-visibility-checker/", "mapped", "Free AI visibility snapshot. Not captured."),
+                tool("free-keyword-tool", "Keyword Tool (free)", "/analytics/keywordmagic/", "live", "Free entry point to Keyword Magic. Same data surface as Keyword Magic Tool.", "keyword-magic", "keywordmagic"),
+                tool("free-backlink-checker", "Backlink Checker (free)", "/analytics/backlinks/", "live", "Free entry point to Backlinks. Backlinks RPC capture is bundled.", "backlinks", "overview"),
+                tool("free-website-traffic-checker", "Website Traffic Checker (free)", "/website/", "mapped", "Free traffic snapshot. Traffic & Market API not captured."),
+                tool("free-website-authority-checker", "Website Authority Checker (free)", "/free-tools/website-authority-checker/", "live", "Free Authority Score check. Domain Overview shows the captured score and backlinks.", "overview", "overview"),
+                tool("free-keyword-checker", "Keyword Checker (free)", "/analytics/keywordoverview/", "captured", "Free Keyword Overview snapshot. OpenSemrush has one captured keyword.", "keyword-overview"),
+                tool("free-keyword-volume-checker", "Keyword Volume Checker (free)", "/free-tools/keyword-search-volume-checker/", "mapped", "Free search volume check. API not captured."),
+            ],
+        },
+    ]
+
+
 def main() -> None:
     trend_full = load_rpc("02_organic_OverviewTrend.json") or []
     trend = trim_trend(trend_full, limit=400)
@@ -468,57 +663,7 @@ def main() -> None:
         ],
     }
 
-    tools = [
-        {
-            "group": "Domain & competitive research",
-            "items": [
-                {"name": "Domain Overview", "route": "/analytics/overview/", "view": "overview", "status": "live", "note": "organic.Summary, OverviewTrend, PositionsOverview, CompetitorsOverview, Trend, SERPFeatures, backlinks.Summary/Overview."},
-                {"name": "Organic Research", "route": "/analytics/organic/overview", "view": "organic", "status": "live", "note": "Daily and monthly organic trends, NP keyword positions, SERP feature trend, trial permissions."},
-                {"name": "Top Pages", "route": "/analytics/toppages/", "view": None, "status": "mapped", "note": "Bundle methods organic.PagesOverview / organic.Pages exist; not proxied yet."},
-                {"name": "Compare Domains", "route": "/analytics/comparedomains/", "view": None, "status": "mapped", "note": "Uses organic RPC; not captured."},
-                {"name": "Keyword Gap", "route": "/analytics/keywordgap/", "view": None, "status": "mapped", "note": "Separate gap API; not captured."},
-                {"name": "Backlink Gap", "route": "/analytics/gap/backlinks/", "view": None, "status": "mapped", "note": "Separate gap API; not captured."},
-                {"name": "Semrush Rank", "route": "/analytics/ranks/rank/", "view": None, "status": "blocked", "note": "ranks.Ranks returned 'Report limits exceeded' on trial."},
-            ],
-        },
-        {
-            "group": "Keywords & content",
-            "items": [
-                {"name": "Keyword Overview", "route": "/analytics/keywordoverview/", "view": "keyword-overview", "status": "captured", "note": "Live page captured (volume, KD, CPC, intent, country volumes, clusters). Gateway /kwogw/v2/webapi not proxied yet."},
-                {"name": "Keyword Magic Tool", "route": "/analytics/keywordmagic/", "view": "keyword-magic", "status": "live", "note": "POST /kmtgw/v2/webapi JSON-RPC: ideas.GetKeywordsSummary, ideas.GetGroups, ideas.GetKeywords."},
-                {"name": "Keyword Magic Tool 2.0", "route": "/analytics/keyword-explorer/research/", "view": None, "status": "mapped", "note": "New explorer UI; not captured."},
-                {"name": "Keyword Strategy Builder", "route": "/analytics/keywordmanager/", "view": None, "status": "mapped", "note": "Clusters appear on Keyword Overview capture."},
-                {"name": "Content Studio", "route": "/content-studio/", "view": None, "status": "mapped", "note": "Not captured."},
-            ],
-        },
-        {
-            "group": "Link building",
-            "items": [
-                {"name": "Backlinks", "route": "/analytics/backlinks/overview/", "view": "backlinks", "status": "live", "note": "backlinks.Summary/Overview RPC. webapi2 endpoints mapped in docs/API.md."},
-                {"name": "Referring Domains", "route": "/analytics/refdomains/report/", "view": None, "status": "mapped", "note": "backlinks webapi2: refdomains-ascore, domaingraph/refdomains."},
-                {"name": "Backlink Audit", "route": "/backlink-audit/", "view": None, "status": "mapped", "note": "Not captured."},
-            ],
-        },
-        {
-            "group": "Site & rankings monitoring",
-            "items": [
-                {"name": "Site Audit", "route": "/siteaudit/", "view": "audit", "status": "live", "note": "GET /siteaudit/api/campaigns/{id}/info, history, issues, pages, snapshots."},
-                {"name": "Position Tracking", "route": "/position-tracking/", "view": "positions", "status": "live", "note": "GET /tracking/web-api/reports/campaigns, overview, overview_trend; /positions/api/{project}/targets."},
-                {"name": "Projects dashboard", "route": "/seo/{id}/", "view": "projects", "status": "live", "note": "GET /unified-dashboard/api/v1/projects/{id}/widgets/*."},
-                {"name": "AI Visibility", "route": "/ai-seo/overview/", "view": "ai", "status": "blocked", "note": "Page captured: brand absent on AI platforms. organic.Ai* methods returned 'Report limits exceeded'."},
-            ],
-        },
-        {
-            "group": "Other Semrush tools",
-            "items": [
-                {"name": "Traffic & Market", "route": "/analytics/traffic/", "view": None, "status": "mapped", "note": "Landing page visible; data endpoint /engine-web/.../ProjectService/List observed, no project data returned."},
-                {"name": "Advertising Research", "route": "/advertising/", "view": None, "status": "mapped", "note": "Not captured."},
-                {"name": "Local Toolkit", "route": "/local-business/", "view": None, "status": "mapped", "note": "Not captured."},
-                {"name": "Social Media Toolkit", "route": "/social-media/", "view": None, "status": "mapped", "note": "Not captured."},
-                {"name": "API Explorer", "route": "local view", "view": "api", "status": "live", "note": "OpenSemrush documentation and demo runner for all captured endpoints."},
-            ],
-        },
-    ]
+    tools = build_tools_catalog()
 
     demo = {
         "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),

@@ -238,6 +238,23 @@ a.link:hover { text-decoration: underline; }
 .issue.warning .issue-num { color: var(--warn); }
 .issue.passed .issue-num { color: var(--accent-2); }
 
+/* Service workspace */
+.actions-cell { white-space: nowrap; }
+.inline-form select,
+.workspace-form select {
+  background: var(--panel-2); border: 1px solid var(--line); border-radius: 9px;
+  padding: 8px 10px; outline: 0; color: var(--text);
+}
+.inline-form select:focus,
+.workspace-form select:focus { border-color: rgba(20,184,138,0.6); box-shadow: 0 0 0 3px rgba(20,184,138,0.12); }
+.workspace-form { display: flex; flex-direction: column; gap: 8px; }
+.workspace-form input {
+  width: 100%; background: var(--panel-2); border: 1px solid var(--line);
+  border-radius: 9px; padding: 9px 11px; outline: 0; color: var(--text);
+}
+.workspace-form input:focus { border-color: rgba(20,184,138,0.6); box-shadow: 0 0 0 3px rgba(20,184,138,0.12); }
+.workspace-form .btn { margin-top: 4px; align-self: flex-start; }
+
 /* API explorer */
 .try-row { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
 .try-row select { flex: 1; min-width: 200px; background: var(--panel-2); border: 1px solid var(--line); border-radius: 9px; padding: 9px 10px; outline: 0; }

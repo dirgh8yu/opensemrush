@@ -627,8 +627,242 @@ def build_live_ai(domain: str, db: str) -> dict[str, Any]:
     return result
 
 
+def clean_domain(value: Any) -> str:
+    domain = str(value or "").strip().lower().replace("https://", "").replace("http://", "").split("/")[0]
+    if not DOMAIN_RE.match(domain):
+        raise ProxyError(400, "Enter a valid domain, for example example.com")
+    return domain
+
+
+def clean_db(value: Any, allow_ww: bool = False) -> str:
+    db = str(value or "us").strip().lower()
+    if allow_ww and db == "ww":
+        return db
+    if not DB_RE.match(db):
+        raise ProxyError(400, "Database must be a two-letter country code" + (" or 'ww'" if allow_ww else ""))
+    return db
+
+
+def as_number(value: Any) -> float:
+    try:
+        return float(value)
+    except (TypeError, ValueError):
+        return 0.0
+
+
+def clean_domains(value: Any) -> list[str]:
+    if not isinstance(value, list):
+        raise ProxyError(400, "domains must be a list of 1 to 5 domains")
+    domains: list[str] = []
+    for item in value:
+        domain = clean_domain(item)
+        if domain not in domains:
+            domains.append(domain)
+    if not domains or len(domains) > 5:
+        raise ProxyError(400, "Enter 1 to 5 domains")
+    return domains
+
+
+# ---- Additional SEO report adapters --------------------------------------
+def build_live_pages(domain: str, db: str) -> dict[str, Any]:
+    require_live()
+    base = {"searchItem": domain, "searchType": "domain", "database": db, "dateType": "daily", "dateFormat": "date"}
+    calls = [("overview", "PagesOverview", base), ("total", "PagesTotal", base)]
+    result: dict[str, Any] = {"domain": domain, "database": db, "overview": None, "total": None, "errors": {}}
+    for key, method, args in calls:
+        try:
+            result[key] = rpc_call("organic", method, args)
+        except ProxyError as exc:
+            result["errors"][key] = exc.message
+    return result
+
+
+def build_live_subdomains(domain: str, db: str) -> dict[str, Any]:
+    require_live()
+    base = {"searchItem": domain, "searchType": "domain", "database": db}
+    calls = [
+        ("overview", "SubdomainsOverview", base),
+        ("subdomains", "Subdomains", base),
+        ("total", "SubdomainsTotal", base),
+    ]
+    result: dict[str, Any] = {"domain": domain, "database": db, "overview": None, "subdomains": None, "total": None, "errors": {}}
+    for key, method, args in calls:
+        try:
+            result[key] = rpc_call("organic", method, args)
+        except ProxyError as exc:
+            result["errors"][key] = exc.message
+    return result
+
+
+def build_live_position_changes(domain: str, db: str) -> dict[str, Any]:
+    require_live()
+    base = {
+        "searchItem": domain,
+        "searchType": "domain",
+        "database": db,
+        "dateType": "daily",
+        "dateFormat": "date",
+        "positionsType": "all",
+    }
+    calls = [
+        ("overview", "PositionChangesOverview", base),
+        ("changes", "PositionChanges", {**base, "filter": {}}),
+        ("total", "PositionChangesTotal", {**base, "filter": {}}),
+    ]
+    result: dict[str, Any] = {"domain": domain, "database": db, "overview": None, "changes": None, "total": None, "errors": {}}
+    for key, method, args in calls:
+        try:
+            result[key] = rpc_call("organic", method, args)
+        except ProxyError as exc:
+            result["errors"][key] = exc.message
+    return result
+
+
+def build_live_serpfeatures(domain: str, db: str) -> dict[str, Any]:
+    require_live()
+    base = {"database": db, "dateType": "daily", "searchItem": domain, "searchType": "domain", "filter": {}}
+    calls = [
+        ("trend", "SERPFeaturesTrend", base),
+        ("features", "SERPFeatures", {**base, "positionsType": "all"}),
+    ]
+    result: dict[str, Any] = {"domain": domain, "database": db, "trend": None, "features": None, "errors": {}}
+    for key, method, args in calls:
+        try:
+            result[key] = rpc_call("organic", method, args)
+        except ProxyError as exc:
+            result["errors"][key] = exc.message
+    return result
+
+
+def build_live_ranks(domain: str, db: str) -> dict[str, Any]:
+    require_live()
+    result: dict[str, Any] = {"domain": domain, "database": db, "ranks": None, "errors": {}}
+    try:
+        result["ranks"] = rpc_call("ranks", "Ranks", {"database": db, "searchItem": domain, "searchType": "domain"})
+    except ProxyError as exc:
+        result["errors"]["ranks"] = exc.message
+    return result
+
+
+def build_live_compare_domains(domains: list[str], db: str) -> dict[str, Any]:
+    require_live()
+    result: dict[str, Any] = {"domains": [], "database": db, "errors": {}}
+    for domain in domains:
+        entry: dict[str, Any] = {"domain": domain, "summary": None}
+        base = {"searchItem": domain, "searchType": "domain", "database": db, "dateFormat": "date", "dateType": "daily"}
+        try:
+            entry["summary"] = rpc_call("organic", "Summary", base)
+        except ProxyError as exc:
+            result["errors"][domain] = exc.message
+        result["domains"].append(entry)
+    return result
+
+
+def build_live_keyword_gap(domains: list[str], db: str) -> dict[str, Any]:
+    require_live()
+    result: dict[str, Any] = {
+        "domains": domains,
+        "database": db,
+        "keywords": [],
+        "errors": {},
+        "rowsReturned": {},
+        "note": "Uses the keyword rows returned by organic.PositionsOverview for each domain. Counts describe only those returned rows, not the full Semrush database.",
+    }
+    keyword_map: dict[str, dict[str, Any]] = {}
+    for domain in domains:
+        args = {
+            "searchItem": domain,
+            "searchType": "domain",
+            "database": db,
+            "dateFormat": "date",
+            "dateType": "daily",
+            "positionsType": "all",
+        }
+        try:
+            rows = rpc_call("organic", "PositionsOverview", args)
+        except ProxyError as exc:
+            result["errors"][domain] = exc.message
+            result["rowsReturned"][domain] = 0
+            continue
+        rows = rows if isinstance(rows, list) else []
+        result["rowsReturned"][domain] = len(rows)
+        for row in rows:
+            if not isinstance(row, dict):
+                continue
+            phrase = str(row.get("phrase") or "").strip()
+            if not phrase:
+                continue
+            entry = keyword_map.setdefault(
+                phrase,
+                {
+                    "keyword": phrase,
+                    "volume": row.get("volume"),
+                    "difficulty": row.get("keywordDifficulty", row.get("difficulty")),
+                    "cpc": row.get("cpc"),
+                    "positions": {},
+                },
+            )
+            entry["positions"][domain] = {
+                "position": row.get("position"),
+                "previousPosition": row.get("previousPosition"),
+                "url": row.get("url"),
+            }
+    keywords = list(keyword_map.values())
+    for entry in keywords:
+        entry["presentCount"] = len(entry["positions"])
+        entry["missing"] = [d for d in domains if d not in entry["positions"]]
+    keywords.sort(key=lambda k: (-k["presentCount"], -as_number(k.get("volume")), k["keyword"]))
+    result["keywords"] = keywords[:300]
+    return result
+
+
+def build_live_backlink_gap(domains: list[str]) -> dict[str, Any]:
+    require_live()
+    result: dict[str, Any] = {
+        "domains": [],
+        "referringDomains": [],
+        "errors": {},
+        "note": "Uses referralDomains returned by backlinks.Overview for each domain. Only these rows are compared.",
+    }
+    ref_map: dict[str, dict[str, Any]] = {}
+    for domain in domains:
+        try:
+            raw = rpc_call("backlinks", "Overview", {"searchItem": domain, "searchType": "domain"})
+        except ProxyError as exc:
+            result["errors"][domain] = exc.message
+            result["domains"].append({"domain": domain, "error": exc.message})
+            continue
+        raw = raw if isinstance(raw, dict) else {}
+        result["domains"].append(
+            {
+                "domain": domain,
+                "authorityScore": raw.get("authorityScore"),
+                "backlinks": raw.get("total", raw.get("links")),
+                "referringDomains": raw.get("domains"),
+            }
+        )
+        for ref in raw.get("referralDomains") or []:
+            if not isinstance(ref, dict):
+                continue
+            ref_domain = str(ref.get("domain") or "").strip().lower()
+            if not ref_domain:
+                continue
+            entry = ref_map.setdefault(ref_domain, {"domain": ref_domain, "backlinks": {}, "sources": {}})
+            entry["backlinks"][domain] = ref.get("backlinks")
+            entry["sources"][domain] = ref.get("country")
+    opportunities = list(ref_map.values())
+    for entry in opportunities:
+        entry["present"] = [d for d in domains if d in entry["backlinks"]]
+        entry["missing"] = [d for d in domains if d not in entry["backlinks"]]
+        entry["presentCount"] = len(entry["present"])
+        entry["totalBacklinks"] = sum(as_number(v) for v in entry["backlinks"].values() if v is not None)
+    opportunities.sort(key=lambda r: (r["presentCount"], -r["totalBacklinks"], r["domain"]))
+    result["referringDomains"] = opportunities[:300]
+    return result
+
+
 class Handler(BaseHTTPRequestHandler):
-    server_version = "OpenSemrush/0.2"
+    server_version = "OpenSemrush/0.3"
 
     def log_message(self, fmt: str, *args: Any) -> None:
         # Keep request logs short and never log headers or bodies.
@@ -772,6 +1006,33 @@ class Handler(BaseHTTPRequestHandler):
                 if db != "ww" and not DB_RE.match(db):
                     raise ProxyError(400, "Database must be a two-letter country code or 'ww'")
                 self._json(200, sanitize(build_live_ai(domain, db)))
+                return
+            if route == "/api/pages":
+                self._json(200, sanitize(build_live_pages(clean_domain(body.get("domain")), clean_db(body.get("db")))))
+                return
+            if route == "/api/subdomains":
+                self._json(200, sanitize(build_live_subdomains(clean_domain(body.get("domain")), clean_db(body.get("db")))))
+                return
+            if route == "/api/position-changes":
+                self._json(200, sanitize(build_live_position_changes(clean_domain(body.get("domain")), clean_db(body.get("db")))))
+                return
+            if route == "/api/serpfeatures":
+                self._json(200, sanitize(build_live_serpfeatures(clean_domain(body.get("domain")), clean_db(body.get("db")))))
+                return
+            if route == "/api/ranks":
+                self._json(200, sanitize(build_live_ranks(clean_domain(body.get("domain")), clean_db(body.get("db")))))
+                return
+            if route == "/api/compare-domains":
+                domains = clean_domains(body.get("domains"))
+                self._json(200, sanitize(build_live_compare_domains(domains, clean_db(body.get("db")))))
+                return
+            if route == "/api/keyword-gap":
+                domains = clean_domains(body.get("domains"))
+                self._json(200, sanitize(build_live_keyword_gap(domains, clean_db(body.get("db")))))
+                return
+            if route == "/api/backlink-gap":
+                domains = clean_domains(body.get("domains"))
+                self._json(200, sanitize(build_live_backlink_gap(domains)))
                 return
             self._json(404, {"error": "Not found"})
         except ProxyError as exc:

@@ -6,9 +6,7 @@ Position Tracking campaign `32433942_6017712`).
 All captures are sanitized: no cookies, API keys, account emails, trace ids or
 user ids are stored. Query strings in captures use `key=<redacted>`.
 
-OpenSemrush now covers the Domain Overview RPC surface plus Keyword Magic,
-Keyword Overview (captured page), Site Audit, Position Tracking, AI Visibility
-status, Backlinks, Projects and a tool coverage map.
+OpenSemrush now covers the Domain Overview RPC surface plus Keyword Magic, Keyword Overview (captured page), Site Audit, Position Tracking, AI Visibility status, Backlinks, Projects, a 99-service Semrush coverage map and a shared tool workspace with 7 additional ready proxy adapters.
 
 ## 1. JSON-RPC gateway (`POST /dpa/rpc`)
 
@@ -289,6 +287,23 @@ returns your cookie or API key.
 - `GET /api/project?name=summary` → forwards one whitelisted dashboard widget
   (`me`, `info`, `summary`, `semrush-data`, `competitors`, `site-audit-status`, `growth-plan`)
 
+Additional read-only service workspace proxies (all return HTTP 503 when live
+mode is not configured and HTTP 400 for invalid domain, database or domain
+list input):
+
+- `POST /api/pages` body `{ "domain": "example.com", "db": "us" }` → `organic.PagesOverview`, `organic.PagesTotal`; returns `{ domain, database, overview, total, errors }`.
+- `POST /api/subdomains` body `{ "domain", "db" }` → `organic.SubdomainsOverview`, `organic.Subdomains`, `organic.SubdomainsTotal`.
+- `POST /api/position-changes` body `{ "domain", "db" }` → `organic.PositionChangesOverview`, `organic.PositionChanges`, `organic.PositionChangesTotal`.
+- `POST /api/serpfeatures` body `{ "domain", "db" }` → `organic.SERPFeaturesTrend`, `organic.SERPFeatures`; returns `{ trend, features, errors }`.
+- `POST /api/ranks` body `{ "domain", "db" }` → `ranks.Ranks`; plan blocks are returned inside `errors`.
+- `POST /api/compare-domains` body `{ "domains": ["a.com", "b.com"], "db": "us" }` → one `organic.Summary` call per domain (1 to 5 domains).
+- `POST /api/keyword-gap` body `{ "domains": [...], "db": "us" }` → compares keyword rows returned by `organic.PositionsOverview` per domain and adds `presentCount` and `missing`. Counts cover only returned rows.
+- `POST /api/backlink-gap` body `{ "domains": [...] }` → compares `referralDomains` returned by `backlinks.Overview` per domain and adds `present`, `missing` and `totalBacklinks`. Counts cover only returned rows.
+
+The 7 adapters marked `ready` in the service map (everything above except
+`/api/ranks`, which is trial-blocked) were added after the capture session and
+were not tested end-to-end with live credentials in this environment.
+
 Environment variables:
 
 | Name | Purpose |
@@ -300,7 +315,35 @@ Environment variables:
 
 Live mode is only enabled when both `SEMRUSH_COOKIE` and `SEMRUSH_API_KEY` are set.
 
-## 9. Evidence and scope
+## 9. Full service checklist
+
+`web/demo-data.json` includes a `tools` array with 99 Semrush services in 14
+groups. The checklist was built from the official Semrush pages on 2026-12-21:
+
+- `https://www.semrush.com/llms.txt` (toolkits, Enterprise, APIs, free tools)
+- `https://www.semrush.com/knowledge-base/en/articles/18178724-semrush-toolkits` (tools inside each toolkit)
+- `https://www.semrush.com/knowledge-base/en/articles/18180311-subscriptions-and-toolkits` (My Reports, plans, platform services)
+- `https://www.semrush.com/knowledge-base/en/articles/18184460-semrush-features-for-ai-visibility` (AI Visibility reports)
+- `https://www.semrush.com/kb/1573-ai-pr` (AI PR Toolkit tools)
+
+Groups: SEO Toolkit - Competitive research (6); SEO Toolkit - Keyword
+research (9); SEO Toolkit - Link building (3); SEO Toolkit - On-page, technical
+and extras (7); AI Visibility Toolkit (10); Traffic & Market Toolkit (10);
+Content Toolkit (7); Local Toolkit (5); Social Toolkit (7); Advertising
+Toolkit (4); AI PR Toolkit (5); Reports, platform and data services (14);
+Enterprise solutions (3); Free tools (9).
+
+Status values:
+
+| Status | Count | Meaning |
+|---|---|---|
+| `live` | 12 | Working view backed by a verified endpoint/capture |
+| `ready` | 7 | Read-only proxy adapter added, not yet live-tested |
+| `captured` | 2 | Demo data from a live Semrush page, no live adapter |
+| `blocked` | 2 | Live request hit the trial report limit (AI Visibility, Semrush Rank) |
+| `mapped` | 76 | Route, workflow and status documented; no adapter or capture yet |
+
+## 10. Evidence and scope
 
 - `captures/semrush-dashboard.har` + `evidence/rea-network-capture.json`:
   REA (`inspect-web-network-capture`) record of dashboard traffic.
@@ -309,13 +352,15 @@ Live mode is only enabled when both `SEMRUSH_COOKIE` and `SEMRUSH_API_KEY` are s
 - `captures/webapi/`: sanitized Keyword Magic, Site Audit and Position Tracking
   captures.
 - `scripts/build_demo_data.py`: turns captures into `web/demo-data.json`.
-- `web/demo-data.json` includes a `tools` array with 24 mapped Semrush tools and
-  an honest status for each: live proxy, captured, trial-blocked or mapped only.
+- `web/demo-data.json` includes a `tools` array with 99 mapped Semrush services and an honest status for each: live view, ready proxy, captured, trial-blocked or mapped only.
 
 Limits: this trial account blocks many list and AI reports with
-`Report limits exceeded`, so several tools remain mapped only (Top Pages,
-Compare Domains, Keyword Gap, Backlink Gap, Keyword Magic 2.0, Keyword Strategy
-Builder, Content Studio, Referring Domains, Backlink Audit, Traffic & Market,
-Advertising Research, Local, Social). Do not use this project to bypass plan
-limits. Use it only with accounts and data you are allowed to access, and
-respect Semrush's terms of service and rate limits.
+`Report limits exceeded`. Most services outside the core SEO views are
+`mapped` only: Traffic & Market, Content, Local, Social, Advertising, AI PR,
+Enterprise, free tools and parts of the SEO toolkit still need separate
+read-only captures or paid access. The 7 `ready` adapters use documented RPC
+arguments but some argument shapes were not re-captured from a working plan
+(especially Position Changes), so partial RPC errors are shown in the workspace.
+Do not use this project to bypass plan limits. Use it only with accounts and
+data you are allowed to access, and respect Semrush's terms of service and rate
+limits.

@@ -46,7 +46,10 @@
             <span class="nav-ico">▦</span> Projects
           </button>
           <button class="nav-item" data-view="tools">
-            <span class="nav-ico">☷</span> Tools coverage
+            <span class="nav-ico">☷</span> All services
+          </button>
+          <button class="nav-item" data-view="workspace">
+            <span class="nav-ico">▤</span> Tool workspace
           </button>
           <button class="nav-item" data-view="api">
             <span class="nav-ico">⌘</span> API Explorer
@@ -473,13 +476,61 @@
         <section id="view-tools" class="view">
           <div class="view-head">
             <div>
-              <p class="eyebrow">Tools coverage</p>
-              <h1>Semrush tool map</h1>
-              <p class="muted">Every tool we mapped, with an honest status: live proxy, captured demo data, trial-blocked, or mapped only.</p>
+              <p class="eyebrow">All services</p>
+              <h1>Semrush service map</h1>
+              <p class="muted">Every official Semrush toolkit and service, with an honest status: live view, ready proxy, captured demo, trial-blocked, or mapped only.</p>
             </div>
           </div>
           <div class="stat-grid" id="tools-stats"></div>
+          <div class="toolbar card">
+            <div class="inline-form">
+              <label class="small muted" for="tools-filter">Find a service</label>
+              <input id="tools-filter" type="search" placeholder="Search services" spellcheck="false" />
+              <label class="small muted" for="tools-status-select">Status</label>
+              <select id="tools-status-select">
+                <option value="all">All statuses</option>
+                <option value="live">Live view</option>
+                <option value="ready">Ready proxy</option>
+                <option value="captured">Captured demo</option>
+                <option value="blocked">Trial-blocked</option>
+                <option value="mapped">Mapped only</option>
+              </select>
+            </div>
+          </div>
           <div id="tools-groups"></div>
+        </section>
+
+        <!-- Tool workspace -->
+        <section id="view-workspace" class="view">
+          <div class="view-head">
+            <div>
+              <p class="eyebrow" id="workspace-group">Tool workspace</p>
+              <h1 id="workspace-title">Select a service</h1>
+              <p class="muted" id="workspace-sub">Open any Semrush service from All services to see its route, data source and live proxy options.</p>
+            </div>
+            <div class="head-actions">
+              <span class="chip" id="workspace-status">—</span>
+              <button type="button" class="btn hidden" id="workspace-open-view">Open full view</button>
+            </div>
+          </div>
+          <div class="grid two-one">
+            <article class="card">
+              <div class="card-head"><h2>Service details</h2><span class="muted small">Coverage and data source</span></div>
+              <div id="workspace-details"></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><h2>Run live</h2><span class="muted small">Read-only calls</span></div>
+              <div id="workspace-run"></div>
+            </article>
+          </div>
+          <article class="card hidden" id="workspace-result-card">
+            <div class="card-head"><h2>Live result</h2><span class="muted small" id="workspace-result-meta"></span></div>
+            <div id="workspace-result"></div>
+          </article>
+          <article class="card hidden" id="workspace-demo-card">
+            <div class="card-head"><h2>Bundled capture</h2><span class="muted small">Sanitized demo data</span></div>
+            <div id="workspace-demo"></div>
+          </article>
         </section>
 
         <!-- API Explorer -->
@@ -531,6 +582,12 @@
             <div class="card-head"><h2>Backlinks webapi2 endpoints</h2><span class="chip">GET /analytics/backlinks/webapi2/</span></div>
             <p class="muted small">Mapped from the live Backlinks page. Calls need an <code>init</code> handshake; raw calls returned <code>Validation Error : not initialized</code>, so OpenSemrush uses the RPC methods above for live backlinks.</p>
             <div id="backlinks-docs"></div>
+          </article>
+
+          <article class="card">
+            <div class="card-head"><h2>Service workspace proxy endpoints</h2><span class="chip">POST /api/*</span></div>
+            <p class="muted small">Read-only adapters added for Top Pages, Subdomains, Position Changes, SERP Features, Semrush Rank, Compare Domains, Keyword Gap and Backlink Gap. They use the same cookie and API key as the other live calls.</p>
+            <div id="tool-proxy-docs"></div>
           </article>
 
           <article class="card">
