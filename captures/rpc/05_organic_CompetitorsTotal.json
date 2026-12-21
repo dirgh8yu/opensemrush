@@ -1,0 +1,1 @@
+{"req":{"namespace":"organic","method":"CompetitorsTotal","params":{"request_id":"r5","report":"domain.overview","apikey":"<redacted>","args":{"searchItem":"kapileshworcargo.com.np","searchType":"domain","database":"us","dateFormat":"date","dateType":"daily","filter":{}}}},"res":{"jsonrpc":"2.0","id":5,"result":0}}

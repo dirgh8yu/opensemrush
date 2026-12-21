@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OpenSemrush — open SEO dashboard</title>
+    <meta name="description" content="OpenSemrush: an open-source, self-hosted SEO dashboard built from reverse-engineered Semrush API calls." />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314b88a'/%3E%3Cpath d='M8 21l5-6 4 3 7-9' fill='none' stroke='%2307100f' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <a class="brand" href="#overview" aria-label="OpenSemrush home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="8" fill="#14b88a"/><path d="M8 21l5-6 4 3 7-9" fill="none" stroke="#07100f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span>Open<strong>Semrush</strong></span>
+        </a>
+        <nav class="nav" aria-label="Main navigation">
+          <button class="nav-item active" data-view="overview">
+            <span class="nav-ico">◎</span> Overview
+          </button>
+          <button class="nav-item" data-view="organic">
+            <span class="nav-ico">↗</span> Organic Research
+          </button>
+          <button class="nav-item" data-view="backlinks">
+            <span class="nav-ico">⛓</span> Backlinks
+          </button>
+          <button class="nav-item" data-view="audit">
+            <span class="nav-ico">✓</span> Site Audit
+          </button>
+          <button class="nav-item" data-view="projects">
+            <span class="nav-ico">▦</span> Projects
+          </button>
+          <button class="nav-item" data-view="api">
+            <span class="nav-ico">⌘</span> API Explorer
+          </button>
+        </nav>
+        <div class="sidebar-foot">
+          <div id="mode-badge" class="mode-badge demo">Demo data</div>
+          <p class="muted small">Open source SEO dashboard. Not affiliated with Semrush.</p>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <form id="search-form" class="search" autocomplete="off">
+            <span class="search-ico" aria-hidden="true">⌕</span>
+            <input id="domain-input" name="domain" type="text" placeholder="Enter a domain, e.g. example.com" aria-label="Domain" spellcheck="false" />
+            <select id="db-select" aria-label="Database"></select>
+            <button type="submit" class="btn primary" id="analyze-btn">Analyze</button>
+          </form>
+          <div class="topbar-meta">
+            <span class="pill" id="last-updated">Loading…</span>
+          </div>
+        </header>
+
+        <div id="notice" class="notice hidden" role="status"></div>
+
+        <section id="view-overview" class="view active">
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">Domain Overview</p>
+              <h1 id="overview-title">kapileshworcargo.com.np</h1>
+              <p class="muted" id="overview-sub">Organic traffic, keywords and authority at a glance.</p>
+            </div>
+            <div class="head-actions">
+              <span class="chip" id="overview-db">US database</span>
+            </div>
+          </div>
+
+          <div class="stat-grid" id="overview-stats"></div>
+
+          <div class="grid two-one">
+            <article class="card">
+              <div class="card-head">
+                <div>
+                  <h2>Organic trend</h2>
+                  <p class="muted small">Daily tracked keywords and traffic, last 400 snapshots.</p>
+                </div>
+                <div class="seg" id="trend-toggle" role="group" aria-label="Trend metric">
+                  <button type="button" class="seg-btn active" data-metric="organicPositions">Keywords</button>
+                  <button type="button" class="seg-btn" data-metric="organicTraffic">Traffic</button>
+                  <button type="button" class="seg-btn" data-metric="rank">Rank</button>
+                </div>
+              </div>
+              <div id="trend-chart" class="chart"></div>
+              <div class="chart-foot muted small" id="trend-foot"></div>
+            </article>
+
+            <article class="card">
+              <div class="card-head">
+                <h2>Distribution by country</h2>
+                <span class="muted small">Organic Summary</span>
+              </div>
+              <div id="country-table"></div>
+            </article>
+          </div>
+
+          <div class="grid two-one">
+            <article class="card">
+              <div class="card-head">
+                <h2>Top anchors</h2>
+                <span class="muted small">Backlinks Overview</span>
+              </div>
+              <div id="top-anchors"></div>
+            </article>
+            <article class="card">
+              <div class="card-head">
+                <h2>AI visibility</h2>
+                <span class="muted small">Project mentions</span>
+              </div>
+              <div id="ai-mentions"></div>
+            </article>
+          </div>
+        </section>
+
+        <section id="view-organic" class="view">
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">Organic Research</p>
+              <h1>Organic keywords &amp; competitors</h1>
+              <p class="muted">Country breakdown, positions and competitor snapshot from <code>organic.*</code> RPC methods.</p>
+            </div>
+          </div>
+          <div class="stat-grid" id="organic-stats"></div>
+          <div class="grid two-one">
+            <article class="card">
+              <div class="card-head"><h2>Country summary</h2><span class="muted small">organic.Summary</span></div>
+              <div id="organic-country-table"></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><h2>Organic traffic trend</h2><span class="muted small">organic.OverviewTrend</span></div>
+              <div id="organic-chart" class="chart compact"></div>
+            </article>
+          </div>
+          <div class="grid two">
+            <article class="card">
+              <div class="card-head"><h2>Competitors</h2><span class="muted small">organic.CompetitorsOverview</span></div>
+              <div id="organic-competitors"></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><h2>Keyword positions</h2><span class="muted small">organic.PositionsOverview</span></div>
+              <div id="organic-positions"></div>
+            </article>
+          </div>
+        </section>
+
+        <section id="view-backlinks" class="view">
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">Backlinks</p>
+              <h1>Backlink profile</h1>
+              <p class="muted">Authority, referring domains and anchors from <code>backlinks.Summary</code> and <code>backlinks.Overview</code>.</p>
+            </div>
+          </div>
+          <div class="stat-grid" id="backlinks-stats"></div>
+          <div class="grid two-one">
+            <article class="card">
+              <div class="card-head"><h2>Referring domains</h2><span class="muted small">Top 5 returned</span></div>
+              <div id="ref-domains"></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><h2>Link types</h2></div>
+              <div id="link-split"></div>
+            </article>
+          </div>
+          <div class="grid two">
+            <article class="card">
+              <div class="card-head"><h2>Anchors</h2></div>
+              <div id="bl-anchors"></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><h2>Recent backlinks</h2></div>
+              <div id="bl-recent"></div>
+            </article>
+          </div>
+          <article class="card">
+            <div class="card-head"><h2>Top pages</h2><span class="muted small">Pages with most backlinks</span></div>
+            <div id="bl-pages"></div>
+          </article>
+        </section>
+
+        <section id="view-audit" class="view">
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">Site Audit</p>
+              <h1>Site health</h1>
+              <p class="muted">Latest audit score and issue counts from the project dashboard.</p>
+            </div>
+          </div>
+          <div class="grid two">
+            <article class="card audit-hero">
+              <h2>Site Health</h2>
+              <div id="audit-score" class="score-ring"></div>
+              <p class="muted" id="audit-status-text"></p>
+            </article>
+            <article class="card">
+              <h2>Issues</h2>
+              <div id="audit-issues" class="issue-list"></div>
+              <p class="muted small" id="audit-date"></p>
+            </article>
+          </div>
+        </section>
+
+        <section id="view-projects" class="view">
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">Projects</p>
+              <h1 id="project-title">Project dashboard</h1>
+              <p class="muted" id="project-sub"></p>
+            </div>
+            <span class="chip" id="project-id-chip"></span>
+          </div>
+          <div class="stat-grid" id="project-stats"></div>
+          <div class="grid two-one">
+            <article class="card">
+              <div class="card-head"><h2>Referring domains over time</h2><span class="muted small">widgets/semrush-data</span></div>
+              <div id="project-chart" class="chart compact"></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><h2>Site Audit status</h2></div>
+              <div id="project-audit"></div>
+            </article>
+          </div>
+          <article class="card">
+            <div class="card-head"><h2>Project competitors</h2><span class="muted small">widgets/competitors</span></div>
+            <div id="project-competitors"></div>
+          </article>
+        </section>
+
+        <section id="view-api" class="view">
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">API Explorer</p>
+              <h1>Reverse-engineered endpoints</h1>
+              <p class="muted">What OpenSemrush discovered in Semrush's private web API. Try the public demo data or call your own configured proxy.</p>
+            </div>
+          </div>
+
+          <div class="grid two">
+            <article class="card">
+              <div class="card-head"><h2>Domain Overview RPC</h2><span class="chip">POST /dpa/rpc</span></div>
+              <p class="muted small">JSON-RPC 2.0 over the session cookie. <code>apikey</code> comes from the page config (<code>window.sm2.user.api_key</code>).</p>
+              <div id="rpc-table"></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><h2>Project Dashboard API</h2><span class="chip">Cookie session</span></div>
+              <p class="muted small">GET endpoints under <code>/unified-dashboard/</code>, <code>/projects/</code> and <code>/growth-plan/</code>.</p>
+              <div id="dash-table"></div>
+            </article>
+          </div>
+
+          <article class="card">
+            <div class="card-head"><h2>Try a demo request</h2><span class="muted small">Reads bundled sample data — no network call to Semrush.</span></div>
+            <div class="try-row">
+              <select id="try-endpoint" aria-label="Demo endpoint"></select>
+              <button class="btn primary" id="try-btn">Run</button>
+              <button class="btn" id="try-live-btn">Copy live curl</button>
+            </div>
+            <pre id="try-output" class="code-out" tabindex="0"></pre>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

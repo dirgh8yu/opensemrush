@@ -1,70 +1,120 @@
-# Semrush Projects / SEO Dashboard API (reverse engineered)
+# OpenSemrush
 
-Private, cookie-authenticated HTTP API used by the Semrush SEO Dashboard
-(`https://www.semrush.com/seo/<projectId>/`) for the project
-**KCPL Nepal ranking** (project `32433942`, domain `kapileshworcargo.com.np`).
+An open-source, self-hosted SEO dashboard built from reverse-engineered Semrush
+web API calls. It shows Domain Overview data, Organic Research, Backlinks, Site
+Audit, and Projects in one clean web app.
 
-Captured on 2026-12-21 from a logged-in browser session. The traffic was
-recorded with an in-page fetch/XHR hook in the Freebuff Local browser, stored as
-HAR, and analyzed with **REA** (`rea inspect-web-network-capture`).
-`reverse-api-engineer` was then used to generate a typed Python client from the
-HAR.
+OpenSemrush has **two modes**:
 
-## Endpoints observed
+- **Demo mode (default):** serves sanitized sample data captured from a real
+  Semrush project and domain (`kapileshworcargo.com.np`, project `32433942`).
+  No account, cookie, or API key is needed.
+- **Live mode (optional):** proxies requests to Semrush using **your own**
+  logged-in session cookie and API key. Nothing is stored or sent anywhere else.
 
-| Method | Path | Returns |
-|---|---|---|
-| GET | `/projects/api/me` | Account: id, product group, feature flags |
-| GET | `/unified-dashboard/api/v1/projects/{projectId}/info` | Country code, auto-setup state, last organic snapshot date |
-| GET | `/unified-dashboard/api/v1/projects/{projectId}/widgets/summary` | Authority score, backlinks, ref. domains, site health, AI mention model list |
-| GET | `/unified-dashboard/api/v1/projects/{projectId}/widgets/semrush-data` | Monthly metric series (`dimensionsMetrics`) and selected dimensions |
-| GET | `/unified-dashboard/api/v1/projects/{projectId}/widgets/competitors` | Target and competitor domains with traffic, keyword and AI metrics |
-| GET | `/unified-dashboard/api/v1/projects/{projectId}/widgets/site-audit-status` | Site Audit run status |
-| GET | `/growth-plan/api/v1/plans/by-project/{projectId}` | Growth Actions plan |
-| POST | `/unified-dashboard/api/v1/projects/{projectId}/settings/country` | Sets dashboard country (`{"countryCode":"uk"}`); 204 No Content |
+OpenSemrush is not affiliated with Semrush.
 
-All paths are on `https://www.semrush.com`. Response rate-limit headers observed:
-`x-ratelimit-limit: 200`, `x-ratelimit-remaining`, `x-ratelimit-reset`.
+![OpenSemrush](docs/screenshot.png)
 
-## Authentication
+## Quick start
 
-- Same-origin **session cookies** only. No `Authorization` header, bearer token,
-  or CSRF header was observed on these calls.
-- Requests use `credentials: "include"` from the page origin.
-- Cookies are not stored in this repo. Read the `Cookie` header from a logged-in
-  browser session (for example via DevTools → Network → any
-  `/unified-dashboard/` request → Copy as cURL) and pass it through the
-  environment.
+```bash
+python3 server.py
+# open http://127.0.0.1:8321
+```
 
-## Files
+No dependencies. Python 3.9+ with the standard library is enough.
 
-- `captures/semrush-api-capture.json` — sanitized list of observed calls and
-  sample responses (account email redacted).
-- `captures/semrush-dashboard.har` — HAR 1.2 capture used as input for REA and
-  the client generator.
-- `evidence/rea-network-capture.json` — complete REA Evidence record
-  (`inspect_web_network_capture`) for the HAR. Evidence ID:
-  `ev_f2eeb40e57cef5bab9d10444d8ae85de1418cde984addc2bea006cd063acc1bc`.
-- `semrush_client.py` — typed Python client (standard library only) for the
-  endpoints above. `reverse-api-engineer` was run on the HAR; its generator did
-  not finish before the run was stopped, so the client was written directly
-  from the captured HAR.
+Run on another port or host:
 
-## Use
+```bash
+python3 server.py --port 9000 --host 127.0.0.1
+```
+
+## Features
+
+- **Overview:** organic keywords, traffic, traffic cost, Authority Score,
+  backlinks, referring domains, trend chart, country summary, top anchors, and
+  AI mention models.
+- **Organic Research:** country summary, organic traffic trend, competitor and
+  keyword-position panels.
+- **Backlinks:** summary metrics, referring domains, follow/nofollow split,
+  anchors, recent backlinks, and top pages.
+- **Site Audit:** site health score, audit status, errors and warnings.
+- **Projects:** project dashboard widgets, monthly referring domains chart,
+  audit status, and competitor metrics.
+- **API Explorer:** documented endpoints and a demo request runner.
+
+## Live mode
+
+Live mode needs two values from a browser where you are logged in to Semrush:
+
+1. **Cookie header:** DevTools → Network → any `/unified-dashboard/` request →
+   Copy as cURL → copy the `Cookie` header value.
+2. **API key:** in the Semrush page console run `window.sm2.user.api_key`.
+
+Set them in the environment and restart the server:
 
 ```bash
 export SEMRUSH_COOKIE='...'
-python semrush_client.py --project 32433942 summary
-python semrush_client.py --project 32433942 set-country us
+export SEMRUSH_API_KEY='...'
+python3 server.py
 ```
 
-## Limits and notes
+The UI badge changes to **Live ready**. Enter a domain and press **Analyze** to
+load live Domain Overview data through `POST /api/overview`. Project dashboard
+widgets are proxied by `GET /api/project?name=...`.
 
-- Only the Projects / SEO Dashboard surface was captured. Other Semrush tools
-  (Organic Research, Backlinks, Site Audit reports) use separate endpoints that
-  were not recorded here.
-- The competitor endpoint was trimmed to 3 of 8 competitors in the offline
-  sample; the live API returned more competitors plus `insight.summary` text.
-- Responses change with the logged-in account and project. Cookies expire.
-- Use only with an account and data you are allowed to access, and respect
-  Semrush's terms and rate limits.
+Optional: `SEMRUSH_PROJECT_ID` (default `32433942`) selects the project for
+dashboard widgets.
+
+**Never commit cookies or API keys.** The server only exposes whitelisted
+methods, redacts email addresses in responses, and does not log request headers
+or bodies.
+
+## How it was built
+
+1. Captured traffic from a logged-in Semrush session in a browser: the Projects
+   dashboard via a HAR capture, and Domain Overview via the JSON-RPC endpoint
+   `POST /dpa/rpc`.
+2. Analyzed the HAR with **REA** (`rea inspect-web-network-capture`).
+3. Read the `domain-overview` JavaScript bundles to recover the RPC transport
+   (`jsonrpc: "2.0"`, `method: "<namespace>.<method>"`) and the `apikey` source
+   (`window.sm2.user.api_key`).
+4. Captured request/response pairs for the main Domain Overview methods and
+   stripped all secrets before saving them.
+5. Built this dashboard on top of the documented calls.
+
+Details: [`docs/API.md`](docs/API.md).
+
+## Project layout
+
+```
+server.py                     stdlib HTTP server + live proxy
+web/                          dashboard UI (plain HTML/CSS/JS)
+web/demo-data.json            generated offline demo data
+scripts/build_demo_data.py    builds web/demo-data.json from captures
+semrush_client.py             standalone client for dashboard endpoints
+captures/semrush-api-capture.json
+captures/semrush-dashboard.har
+captures/rpc/*.json           sanitized RPC request/response pairs
+evidence/rea-network-capture.json
+docs/API.md                   endpoint reference
+```
+
+## Rebuild demo data
+
+```bash
+python3 scripts/build_demo_data.py
+```
+
+## Limits
+
+- Domain Overview and the project dashboard are covered. Other Semrush tools
+  (Keyword Magic Tool, Position Tracking, full Site Audit reports, Advertising
+  Research) have separate endpoints that were not captured.
+- Live responses depend on your plan, account, project, database, and date.
+  Some methods return empty arrays for small domains.
+- Cookies expire. Batch RPC methods are denied by Semrush.
+- Use OpenSemrush only with accounts and data you are allowed to access, and
+  respect Semrush's terms of service and rate limits.

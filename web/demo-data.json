@@ -1,0 +1,4837 @@
+{
+  "generatedAt": "2026-12-21T02:27:22Z",
+  "domain": "kapileshworcargo.com.np",
+  "database": "us",
+  "databases": [
+    {
+      "code": "us",
+      "label": "United States"
+    },
+    {
+      "code": "np",
+      "label": "Nepal"
+    },
+    {
+      "code": "au",
+      "label": "Australia"
+    },
+    {
+      "code": "in",
+      "label": "India"
+    },
+    {
+      "code": "uk",
+      "label": "United Kingdom"
+    }
+  ],
+  "project": {
+    "project": {
+      "id": 32433942,
+      "name": "KCPL Nepal ranking",
+      "domain": "kapileshworcargo.com.np"
+    },
+    "page": "https://www.semrush.com/seo/32433942/?fid=14724081",
+    "info": {
+      "autoSetup": {
+        "confirmationMode": "auto",
+        "isCountryCodeReady": true,
+        "status": "completed"
+      },
+      "countryCode": "us",
+      "lastOrganicSnapshotDate": "2026-12-19"
+    },
+    "semrushData": {
+      "dimensionsMetrics": [
+        {
+          "month": 1767225600,
+          "refDomains": 1
+        },
+        {
+          "month": 1769904000,
+          "refDomains": 1
+        },
+        {
+          "month": 1772323200,
+          "refDomains": 1
+        },
+        {
+          "month": 1775001600,
+          "refDomains": 2
+        },
+        {
+          "month": 1777593600,
+          "refDomains": 2
+        },
+        {
+          "month": 1780272000,
+          "refDomains": 2
+        },
+        {
+          "month": 1782864000,
+          "refDomains": 2
+        },
+        {
+          "month": 1785542400,
+          "refDomains": 2
+        },
+        {
+          "month": 1788220800,
+          "refDomains": 2
+        },
+        {
+          "month": 1790812800,
+          "refDomains": 3
+        },
+        {
+          "month": 1793491200,
+          "refDomains": 3
+        },
+        {
+          "month": 1796083200,
+          "refDomains": 7
+        }
+      ],
+      "selectedDimensions": [
+        "organicTraffic",
+        "organicKeywords"
+      ]
+    },
+    "summary": {
+      "authorityScore": {
+        "label": "lacksOrganicTraffic",
+        "value": 2
+      },
+      "backlinks": 18,
+      "mentions": {
+        "byLLM": [
+          {
+            "llm": "chatGpt"
+          },
+          {
+            "llm": "googleAiOverview"
+          },
+          {
+            "llm": "googleAiMode"
+          },
+          {
+            "llm": "gemini"
+          }
+        ]
+      },
+      "refDomains": 7,
+      "siteHealth": {
+        "errors": 1,
+        "score": {
+          "change": {
+            "previous": 0.99
+          },
+          "current": 0.99
+        },
+        "status": "completed",
+        "warnings": 0
+      }
+    },
+    "competitors": {
+      "competitors": [
+        {
+          "domain": "namastecargonepal.com",
+          "enrichment": {
+            "populationStatus": "inProgress"
+          },
+          "id": 1957068,
+          "insight": {
+            "populationStatus": "inProgress"
+          },
+          "metrics": {
+            "monthlyAICitations": 2,
+            "monthlyAIMentions": 0,
+            "monthlyOrganicKeywords": 63,
+            "monthlyOrganicTraffic": 31
+          },
+          "tags": [
+            "seoLeader"
+          ]
+        },
+        {
+          "domain": "cargonepal.com.np",
+          "enrichment": {
+            "populationStatus": "inProgress"
+          },
+          "id": 1957069,
+          "insight": {
+            "populationStatus": "inProgress"
+          },
+          "metrics": {
+            "monthlyAICitations": 2,
+            "monthlyAIMentions": 1,
+            "monthlyOrganicKeywords": 28,
+            "monthlyOrganicTraffic": 4
+          },
+          "tags": [
+            "aiLeader"
+          ]
+        },
+        {
+          "domain": "primeexpress.com.np",
+          "enrichment": {
+            "populationStatus": "inProgress"
+          },
+          "id": 1957070,
+          "insight": {
+            "populationStatus": "inProgress"
+          },
+          "metrics": {
+            "monthlyAICitations": null,
+            "monthlyAIMentions": null,
+            "monthlyOrganicKeywords": 3,
+            "monthlyOrganicTraffic": 11
+          },
+          "tags": []
+        }
+      ],
+      "setupRequired": false,
+      "target": {
+        "brandName": "Kapileshwor Cargo Pvt. Ltd.",
+        "domain": "kapileshworcargo.com.np",
+        "metrics": {
+          "monthlyAICitations": null,
+          "monthlyAIMentions": null,
+          "monthlyOrganicKeywords": null,
+          "monthlyOrganicTraffic": null
+        },
+        "tags": []
+      }
+    },
+    "siteAuditStatus": {
+      "status": "completed"
+    }
+  },
+  "overview": {
+    "organicSummary": [
+      {
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "database": "au",
+        "organicPositions": 1,
+        "organicTraffic": 0,
+        "organicTrafficBranded": 0,
+        "organicTrafficCost": 0,
+        "organicTrafficNonBranded": 0,
+        "positions": 1,
+        "rank": 9453284,
+        "serpFeaturesPositions": 0,
+        "serpFeaturesTraffic": 0,
+        "serpFeaturesTrafficBranded": 0,
+        "serpFeaturesTrafficCost": 0,
+        "serpFeaturesTrafficNonBranded": 0,
+        "traffic": 0,
+        "trafficBranded": 0,
+        "trafficCost": 0,
+        "trafficNonBranded": 0
+      },
+      {
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "database": "np",
+        "organicPositions": 2,
+        "organicTraffic": 0,
+        "organicTrafficBranded": 0,
+        "organicTrafficCost": 0,
+        "organicTrafficNonBranded": 0,
+        "positions": 2,
+        "rank": 383039,
+        "serpFeaturesPositions": 0,
+        "serpFeaturesTraffic": 0,
+        "serpFeaturesTrafficBranded": 0,
+        "serpFeaturesTrafficCost": 0,
+        "serpFeaturesTrafficNonBranded": 0,
+        "traffic": 0,
+        "trafficBranded": 0,
+        "trafficCost": 0,
+        "trafficNonBranded": 0
+      },
+      {
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "database": "in",
+        "organicPositions": 2,
+        "organicTraffic": 0,
+        "organicTrafficBranded": 0,
+        "organicTrafficCost": 0,
+        "organicTrafficNonBranded": 0,
+        "positions": 2,
+        "rank": 7294983,
+        "serpFeaturesPositions": 0,
+        "serpFeaturesTraffic": 0,
+        "serpFeaturesTrafficBranded": 0,
+        "serpFeaturesTrafficCost": 0,
+        "serpFeaturesTrafficNonBranded": 0,
+        "traffic": 0,
+        "trafficBranded": 0,
+        "trafficCost": 0,
+        "trafficNonBranded": 0
+      }
+    ],
+    "trend": [
+      {
+        "date": "20251115",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251116",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251117",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251118",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251119",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251120",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251121",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251122",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251123",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251124",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251125",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251126",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251127",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251128",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251129",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251130",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251201",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251202",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251203",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251204",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251205",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251206",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251207",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251208",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251209",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251210",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251211",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251212",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251213",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251214",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251215",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251216",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251217",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251218",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251219",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251220",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251221",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251222",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251223",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251224",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251225",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251226",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251227",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251228",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251229",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251230",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20251231",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260101",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260102",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260103",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260104",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260105",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260106",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260107",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260108",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260109",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260110",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260111",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260112",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260113",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260114",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260115",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260116",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260117",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260118",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260119",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260120",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260121",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260122",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260123",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260124",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260125",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260126",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260127",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260128",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260129",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260130",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260131",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260201",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260202",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260203",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260204",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260205",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260206",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260207",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260208",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260209",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260210",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260211",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260212",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260213",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260214",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260215",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260216",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260217",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260218",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260219",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260220",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260221",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260222",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260223",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260224",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260225",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260226",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260227",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260228",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260301",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260302",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260303",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260304",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260305",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260306",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260307",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260308",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260309",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260310",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260311",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260312",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260313",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260314",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260315",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260316",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260317",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260318",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260319",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260320",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260321",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260322",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260323",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260324",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260325",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260326",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260327",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260328",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260329",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260330",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260331",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260401",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260402",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260403",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260404",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260405",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260406",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260407",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260408",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260409",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260410",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260411",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260412",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260413",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260414",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260415",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260416",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260417",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260418",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260419",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260420",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260421",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260422",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260423",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260424",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260425",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260426",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260427",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260428",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260429",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260430",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260501",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260502",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260503",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260504",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260505",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260506",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260507",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260508",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260509",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260510",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260511",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260512",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260513",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260514",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260515",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260516",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260517",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260518",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260519",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260520",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260521",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260522",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260523",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260524",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260525",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260526",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260527",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260528",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260529",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260530",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260531",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260601",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260602",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260603",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260604",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260605",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260606",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260607",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260608",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260609",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260610",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260611",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260612",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260613",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260614",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260615",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260616",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260617",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260618",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260619",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260620",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260621",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260622",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260623",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260624",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260625",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260626",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260627",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260628",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260629",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260630",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260701",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260702",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260703",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260704",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260705",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260706",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260707",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260708",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260709",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260710",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260711",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260712",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260713",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260714",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260715",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260716",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260717",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260718",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260719",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260720",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260721",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260722",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260723",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260724",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260725",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260726",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260727",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260728",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260729",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260730",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260731",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260801",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260802",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260803",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260804",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260805",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260806",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260807",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260808",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260809",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260810",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260811",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260812",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260813",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260814",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260815",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260816",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260817",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260818",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260819",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260820",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260821",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260822",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260823",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260824",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260825",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260826",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260827",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260828",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260829",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260830",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260831",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260901",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260902",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260903",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260904",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260905",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260906",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260907",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260908",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260909",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260910",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260911",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260912",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260913",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260914",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260915",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260916",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260917",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260918",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260919",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260920",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260921",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260922",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260923",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260924",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260925",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260926",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260927",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260928",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260929",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20260930",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261001",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261002",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261003",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261004",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261005",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261006",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261007",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261008",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261009",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261010",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261011",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261012",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261013",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261014",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261015",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261016",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261017",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261018",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261019",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261020",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261021",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261022",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261023",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261024",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261025",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261026",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261027",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261028",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261029",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261030",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261031",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261101",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261102",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261103",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261104",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261105",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261106",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261107",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261108",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261109",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261110",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261111",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261112",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261113",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261114",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261115",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261116",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261117",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261118",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261119",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261120",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261121",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261122",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261123",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261124",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261125",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261126",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261127",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261128",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261129",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261130",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261201",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261202",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261203",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261204",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261205",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261206",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261207",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261208",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261209",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261210",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261211",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261212",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261213",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261214",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261215",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261216",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261217",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261218",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      },
+      {
+        "date": "20261219",
+        "organicPositions": 0,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "adwordsPositions": 0,
+        "adwordsTraffic": 0,
+        "adwordsTrafficCost": 0,
+        "aiOverviewPositions": 0,
+        "rank": 0
+      }
+    ],
+    "positions": [],
+    "competitors": []
+  },
+  "backlinks": {
+    "summary": {
+      "authorityScore": 2,
+      "backlinks": 18,
+      "health": 30,
+      "linkPower": 1,
+      "naturalness": 6,
+      "referringDomains": 7,
+      "referringIPs": 0,
+      "searchTraffic": 1
+    },
+    "overview": {
+      "authorityScore": 2,
+      "total": 18,
+      "domains": 7,
+      "ips": 8,
+      "follow": 12,
+      "nofollow": 6,
+      "links": 14,
+      "texts": 17,
+      "images": 1,
+      "forms": 0,
+      "frames": 0,
+      "anchors": [
+        {
+          "anchor": "kapileshwor cargo",
+          "backlinks": 6,
+          "domains": 1
+        },
+        {
+          "anchor": "kapileshwor cargo pvt. ltd. – transport and logistics solutions",
+          "backlinks": 2,
+          "domains": 1
+        },
+        {
+          "anchor": "kapileshworcargo.com.np",
+          "backlinks": 2,
+          "domains": 2
+        },
+        {
+          "anchor": "kapileshworcargo.com.np ↗",
+          "backlinks": 2,
+          "domains": 1
+        },
+        {
+          "anchor": "visit website ↗",
+          "backlinks": 2,
+          "domains": 1
+        }
+      ],
+      "backlinks": [
+        {
+          "anchor": "",
+          "nofollow": false,
+          "sourceTitle": "Expert IT Consulting & Software Development in Melbourne",
+          "sourceURL": "https://yakana.com.au/",
+          "targetURL": "https://kapileshworcargo.com.np/"
+        },
+        {
+          "anchor": "Visit Website ↗",
+          "nofollow": true,
+          "sourceTitle": "Kapileshwor Cargo Pvt. Ltd. — Logistics, Cargo & Transport | dNepali",
+          "sourceURL": "http://dnepali.com/company/kapileshwor-cargo-pvt-ltd",
+          "targetURL": "https://kapileshworcargo.com.np/"
+        },
+        {
+          "anchor": "kapileshworcargo.com.np ↗",
+          "nofollow": true,
+          "sourceTitle": "Kapileshwor Cargo Pvt. Ltd. — Logistics, Cargo & Transport | dNepali",
+          "sourceURL": "http://dnepali.com/company/kapileshwor-cargo-pvt-ltd",
+          "targetURL": "https://kapileshworcargo.com.np/"
+        },
+        {
+          "anchor": "Visit site",
+          "nofollow": false,
+          "sourceTitle": "DevElif | Kapileshwor Cargo Pvt. Ltd.",
+          "sourceURL": "https://develif.com/s/kapileshwor-cargo-pvt-ltd",
+          "targetURL": "https://kapileshworcargo.com.np/"
+        },
+        {
+          "anchor": "kapileshworcargo.com.np",
+          "nofollow": false,
+          "sourceTitle": "DevElif | Kapileshwor Cargo Pvt. Ltd.",
+          "sourceURL": "https://develif.com/s/kapileshwor-cargo-pvt-ltd",
+          "targetURL": "https://kapileshworcargo.com.np/"
+        }
+      ],
+      "pages": [
+        {
+          "backlinks": 4,
+          "domains": 3,
+          "sourceTitle": "Cargo in Nepal: freight forwarding, cargo to Nepal | KCPL",
+          "sourceURL": "https://kapileshworcargo.com.np/"
+        },
+        {
+          "backlinks": 0,
+          "domains": 0,
+          "sourceTitle": "Not Found",
+          "sourceURL": "https://kapileshworcargo.com.np/about"
+        },
+        {
+          "backlinks": 0,
+          "domains": 0,
+          "sourceTitle": "Page not found | Kapileshwor Cargo",
+          "sourceURL": "https://kapileshworcargo.com.np/about-us"
+        },
+        {
+          "backlinks": 0,
+          "domains": 0,
+          "sourceTitle": "",
+          "sourceURL": "https://kapileshworcargo.com.np/about-us/"
+        },
+        {
+          "backlinks": 0,
+          "domains": 0,
+          "sourceTitle": "Overseas Agents and Partners | Kapileshwor Cargo",
+          "sourceURL": "https://kapileshworcargo.com.np/agents"
+        }
+      ],
+      "referralDomains": [
+        {
+          "backlinks": 6,
+          "country": "np",
+          "domain": "khojisansar.com",
+          "ip": "103.235.199.20"
+        },
+        {
+          "backlinks": 4,
+          "country": "",
+          "domain": "dnepali.com",
+          "ip": "172.64.80.1"
+        },
+        {
+          "backlinks": 2,
+          "country": "",
+          "domain": "develif.com",
+          "ip": "172.67.168.98"
+        },
+        {
+          "backlinks": 2,
+          "country": "",
+          "domain": "fulinlabs.com",
+          "ip": "104.21.81.245"
+        },
+        {
+          "backlinks": 2,
+          "country": "fr",
+          "domain": "s33d.fr",
+          "ip": "212.114.28.3"
+        }
+      ]
+    }
+  },
+  "notes": "Offline demo built from sanitized reverse-engineered captures. No cookies, API keys or account emails are included."
+}

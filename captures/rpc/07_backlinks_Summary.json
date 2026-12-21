@@ -1,0 +1,1 @@
+{"req":{"namespace":"backlinks","method":"Summary","params":{"request_id":"r7","report":"domain.overview","apikey":"<redacted>","args":{"searchItem":"kapileshworcargo.com.np","searchType":"domain"}}},"res":{"jsonrpc":"2.0","id":7,"result":{"authorityScore":2,"backlinks":18,"health":30,"linkPower":1,"naturalness":6,"referringDomains":7,"referringIPs":0,"searchTraffic":1}}}
