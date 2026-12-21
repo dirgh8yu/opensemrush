@@ -24,14 +24,29 @@
           <button class="nav-item" data-view="organic">
             <span class="nav-ico">↗</span> Organic Research
           </button>
+          <button class="nav-item" data-view="keyword-magic">
+            <span class="nav-ico">✦</span> Keyword Magic
+          </button>
+          <button class="nav-item" data-view="keyword-overview">
+            <span class="nav-ico">◈</span> Keyword Overview
+          </button>
           <button class="nav-item" data-view="backlinks">
             <span class="nav-ico">⛓</span> Backlinks
           </button>
           <button class="nav-item" data-view="audit">
             <span class="nav-ico">✓</span> Site Audit
           </button>
+          <button class="nav-item" data-view="positions">
+            <span class="nav-ico">▲</span> Position Tracking
+          </button>
+          <button class="nav-item" data-view="ai">
+            <span class="nav-ico">✧</span> AI Visibility
+          </button>
           <button class="nav-item" data-view="projects">
             <span class="nav-ico">▦</span> Projects
+          </button>
+          <button class="nav-item" data-view="tools">
+            <span class="nav-ico">☷</span> Tools coverage
           </button>
           <button class="nav-item" data-view="api">
             <span class="nav-ico">⌘</span> API Explorer
@@ -58,6 +73,7 @@
 
         <div id="notice" class="notice hidden" role="status"></div>
 
+        <!-- Overview -->
         <section id="view-overview" class="view active">
           <div class="view-head">
             <div>
@@ -116,37 +132,150 @@
           </div>
         </section>
 
+        <!-- Organic Research -->
         <section id="view-organic" class="view">
           <div class="view-head">
             <div>
               <p class="eyebrow">Organic Research</p>
               <h1>Organic keywords &amp; competitors</h1>
-              <p class="muted">Country breakdown, positions and competitor snapshot from <code>organic.*</code> RPC methods.</p>
+              <p class="muted">Country breakdown, daily and monthly trends, positions and competitor snapshot from <code>organic.*</code> RPC methods.</p>
+            </div>
+            <div class="head-actions">
+              <span class="chip">NP database: 2 keywords</span>
             </div>
           </div>
           <div class="stat-grid" id="organic-stats"></div>
           <div class="grid two-one">
             <article class="card">
-              <div class="card-head"><h2>Country summary</h2><span class="muted small">organic.Summary</span></div>
-              <div id="organic-country-table"></div>
+              <div class="card-head">
+                <div>
+                  <h2>Organic traffic trend</h2>
+                  <p class="muted small">From <code>organic.Trend</code> (daily 31 days, monthly 179 months).</p>
+                </div>
+                <div class="seg" id="organic-trend-toggle" role="group" aria-label="Trend period">
+                  <button type="button" class="seg-btn active" data-period="daily">Daily</button>
+                  <button type="button" class="seg-btn" data-period="monthly">Monthly</button>
+                </div>
+              </div>
+              <div id="organic-chart" class="chart compact"></div>
+              <div class="chart-foot muted small" id="organic-chart-foot"></div>
             </article>
             <article class="card">
-              <div class="card-head"><h2>Organic traffic trend</h2><span class="muted small">organic.OverviewTrend</span></div>
-              <div id="organic-chart" class="chart compact"></div>
+              <div class="card-head"><h2>Country summary</h2><span class="muted small">organic.Summary</span></div>
+              <div id="organic-country-table"></div>
             </article>
           </div>
           <div class="grid two">
             <article class="card">
-              <div class="card-head"><h2>Competitors</h2><span class="muted small">organic.CompetitorsOverview</span></div>
-              <div id="organic-competitors"></div>
+              <div class="card-head"><h2>Keyword positions — Nepal</h2><span class="muted small">organic.PositionsOverview</span></div>
+              <div id="organic-positions"></div>
             </article>
             <article class="card">
-              <div class="card-head"><h2>Keyword positions</h2><span class="muted small">organic.PositionsOverview</span></div>
-              <div id="organic-positions"></div>
+              <div class="card-head"><h2>Competitors — Nepal</h2><span class="muted small">organic.CompetitorsOverview</span></div>
+              <div id="organic-competitors"></div>
+            </article>
+          </div>
+          <div class="grid two">
+            <article class="card">
+              <div class="card-head"><h2>SERP features</h2><span class="muted small">organic.SERPFeaturesTrend</span></div>
+              <div id="organic-serp"></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><h2>Account permissions</h2><span class="muted small">dpa.UserPermissions</span></div>
+              <div id="organic-permissions"></div>
             </article>
           </div>
         </section>
 
+        <!-- Keyword Magic -->
+        <section id="view-keyword-magic" class="view">
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">Keyword Magic Tool</p>
+              <h1 id="kmt-title">freight forwarder</h1>
+              <p class="muted" id="kmt-sub">Keyword ideas by volume, difficulty and intent from <code>POST /kmtgw/v2/webapi</code>.</p>
+            </div>
+            <div class="head-actions">
+              <span class="chip" id="kmt-source">Demo capture</span>
+            </div>
+          </div>
+
+          <div class="toolbar card">
+            <div class="inline-form">
+              <label class="small muted" for="kmt-keyword-input">Seed keyword</label>
+              <input id="kmt-keyword-input" type="text" value="freight forwarder" spellcheck="false" />
+              <span class="small muted">Database: <span class="flag" id="kmt-db-label">US</span></span>
+              <button type="button" class="btn" id="kmt-live-btn" disabled>Load live</button>
+            </div>
+            <div class="seg" id="kmt-tabs" role="group" aria-label="Keyword Magic tab">
+              <button type="button" class="seg-btn active" data-kmt-tab="all">All keywords</button>
+              <button type="button" class="seg-btn" data-kmt-tab="questions">Questions</button>
+            </div>
+          </div>
+
+          <div class="stat-grid" id="kmt-stats"></div>
+
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <h2 id="kmt-table-title">All keywords</h2>
+                <p class="muted small" id="kmt-table-sub">Top 100 rows sorted by search volume.</p>
+              </div>
+              <span class="muted small">Seed: <strong id="kmt-seed-label">freight forwarder</strong> · <span id="kmt-tab-label">All keywords</span></span>
+            </div>
+            <div id="kmt-table"></div>
+          </article>
+
+          <article class="card" id="kmt-groups-card">
+            <div class="card-head">
+              <h2>Keyword groups</h2>
+              <span class="muted small" id="kmt-groups-count">ideas.GetGroups</span>
+            </div>
+            <div id="kmt-groups"></div>
+          </article>
+        </section>
+
+        <!-- Keyword Overview -->
+        <section id="view-keyword-overview" class="view">
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">Keyword Overview</p>
+              <h1>freight forwarder</h1>
+              <p class="muted">Captured from the signed-in Keyword Overview page (<code>/kwogw/v2/webapi</code> gateway was observed but is not proxied yet).</p>
+            </div>
+            <div class="head-actions">
+              <span class="chip">US database</span>
+              <span class="chip">Desktop</span>
+            </div>
+          </div>
+          <div class="stat-grid" id="ko-stats"></div>
+          <div class="grid two-one">
+            <article class="card">
+              <div class="card-head"><h2>Volume by country</h2><span class="muted small">Keyword Overview</span></div>
+              <div id="ko-countries"></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><h2>Keyword details</h2><span class="muted small">National metrics</span></div>
+              <div id="ko-details"></div>
+            </article>
+          </div>
+          <div class="grid two">
+            <article class="card">
+              <div class="card-head"><h2>Keyword variations</h2><span class="muted small" id="ko-var-meta"></span></div>
+              <div id="ko-variations"></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><h2>Questions</h2><span class="muted small" id="ko-q-meta"></span></div>
+              <div id="ko-questions"></div>
+            </article>
+          </div>
+          <article class="card">
+            <div class="card-head"><h2>Keyword clusters</h2><span class="muted small">Keyword Strategy</span></div>
+            <div id="ko-clusters"></div>
+          </article>
+        </section>
+
+        <!-- Backlinks -->
         <section id="view-backlinks" class="view">
           <div class="view-head">
             <div>
@@ -182,28 +311,138 @@
           </article>
         </section>
 
+        <!-- Site Audit -->
         <section id="view-audit" class="view">
           <div class="view-head">
             <div>
               <p class="eyebrow">Site Audit</p>
-              <h1>Site health</h1>
-              <p class="muted">Latest audit score and issue counts from the project dashboard.</p>
+              <h1 id="audit-title">Site health</h1>
+              <p class="muted" id="audit-subtitle">Full audit report from <code>/siteaudit/api/campaigns/{id}/*</code>.</p>
+            </div>
+            <div class="head-actions">
+              <span class="chip" id="audit-source">Demo capture</span>
+              <button type="button" class="btn" id="audit-live-btn" disabled>Load live audit</button>
             </div>
           </div>
-          <div class="grid two">
+          <div class="stat-grid" id="audit-stats"></div>
+          <div class="grid two-one">
             <article class="card audit-hero">
               <h2>Site Health</h2>
               <div id="audit-score" class="score-ring"></div>
               <p class="muted" id="audit-status-text"></p>
-            </article>
-            <article class="card">
-              <h2>Issues</h2>
               <div id="audit-issues" class="issue-list"></div>
               <p class="muted small" id="audit-date"></p>
+            </article>
+            <article class="card">
+              <div class="card-head"><h2>Thematic reports</h2><span class="muted small">Category scores</span></div>
+              <div id="audit-categories"></div>
+            </article>
+          </div>
+          <div class="grid two">
+            <article class="card">
+              <div class="card-head"><h2>Top issues</h2><span class="muted small">issues/top-impact</span></div>
+              <div id="audit-top-issues"></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><h2>Pages to improve</h2><span class="muted small">pages/top-impact</span></div>
+              <div id="audit-top-pages"></div>
+            </article>
+          </div>
+          <article class="card">
+            <div class="card-head"><h2>Issue details</h2><span class="muted small">Issues with affected pages</span></div>
+            <div id="audit-issue-details"></div>
+          </article>
+          <article class="card">
+            <div class="card-head"><h2>Crawled pages</h2><span class="muted small" id="audit-pages-meta"></span></div>
+            <div id="audit-pages"></div>
+          </article>
+          <div class="grid two">
+            <article class="card">
+              <div class="card-head"><h2>Crawl history</h2><span class="muted small">Last 7 snapshots</span></div>
+              <div id="audit-history"></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><h2>Audit details</h2><span class="muted small">Campaign info</span></div>
+              <div id="audit-details"></div>
             </article>
           </div>
         </section>
 
+        <!-- Position Tracking -->
+        <section id="view-positions" class="view">
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">Position Tracking</p>
+              <h1 id="positions-title">KCPL Nepal ranking</h1>
+              <p class="muted" id="positions-sub">Daily rankings, visibility and competitor movement.</p>
+            </div>
+            <div class="head-actions">
+              <span class="chip" id="positions-source">Demo capture</span>
+              <button type="button" class="btn" id="positions-live-btn" disabled>Load live campaign</button>
+            </div>
+          </div>
+          <div class="stat-grid" id="positions-stats"></div>
+          <div class="grid two-one">
+            <article class="card">
+              <div class="card-head"><h2>Campaign trend</h2><span class="muted small" id="positions-chart-meta">Visibility by day</span></div>
+              <div id="positions-chart" class="chart compact"></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><h2>Ranking distribution</h2><span class="muted small">Campaign counters</span></div>
+              <div id="positions-counters"></div>
+            </article>
+          </div>
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <h2>Improved keywords</h2>
+                <p class="muted small" id="positions-table-sub">Top improved keywords for the latest two campaign dates.</p>
+              </div>
+              <span class="muted small" id="positions-table-meta"></span>
+            </div>
+            <div id="positions-keywords"></div>
+          </article>
+          <article class="card">
+            <div class="card-head"><h2>Campaign details</h2><span class="muted small">Target &amp; limits</span></div>
+            <div id="positions-details"></div>
+          </article>
+        </section>
+
+        <!-- AI Visibility -->
+        <section id="view-ai" class="view">
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">AI Visibility</p>
+              <h1 id="ai-title">AI platform presence</h1>
+              <p class="muted">Captured from <code>/ai-seo/overview/</code>; AI RPC methods were blocked by the trial report limit.</p>
+            </div>
+            <div class="head-actions">
+              <span class="chip" id="ai-source">Demo capture</span>
+              <button type="button" class="btn" id="ai-live-btn" disabled>Load live AI data</button>
+            </div>
+          </div>
+          <div class="stat-grid" id="ai-stats"></div>
+          <div class="grid two-one">
+            <article class="card">
+              <div class="card-head"><h2>Brand visibility</h2><span class="muted small">Visibility Overview</span></div>
+              <div id="ai-hero"></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><h2>Tracked AI models</h2><span class="muted small">Project mentions</span></div>
+              <div id="ai-models"></div>
+            </article>
+          </div>
+          <article class="card">
+            <div class="card-head"><h2>Endpoint checks</h2><span class="muted small">Captured and trial-blocked methods</span></div>
+            <div id="ai-checks"></div>
+          </article>
+          <article class="card" id="ai-live-card">
+            <div class="card-head"><h2>Live RPC results</h2><span class="muted small">organic.Ai* methods</span></div>
+            <div id="ai-live"></div>
+          </article>
+        </section>
+
+        <!-- Projects -->
         <section id="view-projects" class="view">
           <div class="view-head">
             <div>
@@ -230,19 +469,33 @@
           </article>
         </section>
 
+        <!-- Tools coverage -->
+        <section id="view-tools" class="view">
+          <div class="view-head">
+            <div>
+              <p class="eyebrow">Tools coverage</p>
+              <h1>Semrush tool map</h1>
+              <p class="muted">Every tool we mapped, with an honest status: live proxy, captured demo data, trial-blocked, or mapped only.</p>
+            </div>
+          </div>
+          <div class="stat-grid" id="tools-stats"></div>
+          <div id="tools-groups"></div>
+        </section>
+
+        <!-- API Explorer -->
         <section id="view-api" class="view">
           <div class="view-head">
             <div>
               <p class="eyebrow">API Explorer</p>
               <h1>Reverse-engineered endpoints</h1>
-              <p class="muted">What OpenSemrush discovered in Semrush's private web API. Try the public demo data or call your own configured proxy.</p>
+              <p class="muted">What OpenSemrush discovered in Semrush's private web APIs. Try the bundled demo data or call your own configured proxy.</p>
             </div>
           </div>
 
           <div class="grid two">
             <article class="card">
-              <div class="card-head"><h2>Domain Overview RPC</h2><span class="chip">POST /dpa/rpc</span></div>
-              <p class="muted small">JSON-RPC 2.0 over the session cookie. <code>apikey</code> comes from the page config (<code>window.sm2.user.api_key</code>).</p>
+              <div class="card-head"><h2>RPC methods</h2><span class="chip">POST /dpa/rpc</span></div>
+              <p class="muted small">JSON-RPC 2.0 over the session cookie. <code>apikey</code> comes from the page config (<code>window.sm2.user.api_key</code>). Each method sends its own <code>report</code> name.</p>
               <div id="rpc-table"></div>
             </article>
             <article class="card">
@@ -251,6 +504,34 @@
               <div id="dash-table"></div>
             </article>
           </div>
+
+          <div class="grid two">
+            <article class="card">
+              <div class="card-head"><h2>Keyword Magic &amp; keyword APIs</h2><span class="chip">POST /kmtgw/v2/webapi</span></div>
+              <div id="kmt-docs"></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><h2>Site Audit API</h2><span class="chip">?key=&lt;redacted&gt;</span></div>
+              <div id="audit-docs"></div>
+            </article>
+          </div>
+
+          <div class="grid two">
+            <article class="card">
+              <div class="card-head"><h2>Position Tracking API</h2><span class="chip">Cookie + key</span></div>
+              <div id="positions-docs"></div>
+            </article>
+            <article class="card">
+              <div class="card-head"><h2>AI Visibility API</h2><span class="chip">POST + RPC</span></div>
+              <div id="ai-docs"></div>
+            </article>
+          </div>
+
+          <article class="card">
+            <div class="card-head"><h2>Backlinks webapi2 endpoints</h2><span class="chip">GET /analytics/backlinks/webapi2/</span></div>
+            <p class="muted small">Mapped from the live Backlinks page. Calls need an <code>init</code> handshake; raw calls returned <code>Validation Error : not initialized</code>, so OpenSemrush uses the RPC methods above for live backlinks.</p>
+            <div id="backlinks-docs"></div>
+          </article>
 
           <article class="card">
             <div class="card-head"><h2>Try a demo request</h2><span class="muted small">Reads bundled sample data — no network call to Semrush.</span></div>

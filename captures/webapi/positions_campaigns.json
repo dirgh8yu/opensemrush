@@ -1,0 +1,117 @@
+{
+  "endpoint": "GET /tracking/web-api/reports/campaigns?key=<redacted>",
+  "http": 200,
+  "response": {
+    "status": "ok",
+    "data": {
+      "total": 1,
+      "projects": [
+        {
+          "id": 32433942,
+          "campaigns": [
+            {
+              "id": "32433942_6017712",
+              "business_name": "",
+              "status": "ready",
+              "keywords_count": 135,
+              "dates": [
+                "20261220",
+                "20261221"
+              ],
+              "metrics": [
+                {
+                  "date": "20261220",
+                  "share_of_voice": 0.75236,
+                  "visibility": 13.10948
+                },
+                {
+                  "date": "20261221",
+                  "share_of_voice": 0.74586,
+                  "visibility": 13.13085
+                }
+              ],
+              "diff": {
+                "share_of_voice": -0.0065,
+                "visibility": 0.02137
+              },
+              "counters": {
+                "top3": {
+                  "all": 18,
+                  "improved": 0,
+                  "declined": 0,
+                  "unchanged": 18,
+                  "new": 0,
+                  "lost": 0
+                },
+                "top10": {
+                  "all": 38,
+                  "improved": 1,
+                  "declined": 0,
+                  "unchanged": 37,
+                  "new": 0,
+                  "lost": 0
+                },
+                "top20": {
+                  "all": 72,
+                  "improved": 2,
+                  "declined": 1,
+                  "unchanged": 69,
+                  "new": 1,
+                  "lost": 0
+                },
+                "top50": {
+                  "all": 98,
+                  "improved": 11,
+                  "declined": 2,
+                  "unchanged": 85,
+                  "new": 0,
+                  "lost": 0
+                },
+                "top100": {
+                  "all": 100,
+                  "improved": 12,
+                  "declined": 2,
+                  "unchanged": 86,
+                  "new": 0,
+                  "lost": 0
+                },
+                "4_10": {
+                  "all": 20,
+                  "improved": 1,
+                  "declined": 0,
+                  "unchanged": 19,
+                  "new": 0,
+                  "lost": 0
+                },
+                "11_20": {
+                  "all": 34,
+                  "improved": 1,
+                  "declined": 1,
+                  "unchanged": 32,
+                  "new": 1,
+                  "lost": 0
+                },
+                "21_100": {
+                  "all": 28,
+                  "improved": 10,
+                  "declined": 1,
+                  "unchanged": 17,
+                  "new": 0,
+                  "lost": 0
+                },
+                "out": {
+                  "all": 0,
+                  "improved": 0,
+                  "declined": 0,
+                  "unchanged": 0,
+                  "new": 0,
+                  "lost": 0
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

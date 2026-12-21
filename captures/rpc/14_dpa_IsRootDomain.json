@@ -1,0 +1,20 @@
+{
+  "req": {
+    "namespace": "dpa",
+    "method": "IsRootDomain",
+    "params": {
+      "report": "domain.overview",
+      "args": {
+        "searchItem": "kapileshworcargo.com.np"
+      },
+      "apikey": "<redacted>"
+    }
+  },
+  "res": {
+    "jsonrpc": "2.0",
+    "id": 25,
+    "result": {
+      "isRootDomain": false
+    }
+  }
+}

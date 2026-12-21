@@ -1,0 +1,50 @@
+{
+  "endpoint": "POST /kmtgw/v2/webapi",
+  "request": {
+    "id": 5,
+    "jsonrpc": "2.0",
+    "method": "ideas.GetKeywordsSummary",
+    "params": {
+      "mode": 0,
+      "currency": "USD",
+      "database": "us",
+      "filter": {
+        "phrase": [],
+        "competition_level": [],
+        "cpc": [],
+        "difficulty": [],
+        "results": [],
+        "serp_features": [
+          {
+            "inverted": false,
+            "value": []
+          }
+        ],
+        "volume": [],
+        "words_count": [],
+        "phrase_include_logic": 0
+      },
+      "groups": [],
+      "order": {
+        "direction": 1,
+        "field": "volume"
+      },
+      "groups_order": {
+        "direction": 1,
+        "field": "count"
+      },
+      "phrase": "freight forwarder",
+      "questions_only": true
+    }
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 5,
+    "result": {
+      "total": 1260,
+      "total_volume": 13260,
+      "total_keywords_with_difficulty": 39,
+      "total_difficulty": 702
+    }
+  }
+}

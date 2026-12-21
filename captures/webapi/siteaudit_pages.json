@@ -1,0 +1,1431 @@
+{
+  "endpoint": "GET /siteaudit/api/campaigns/32433942/pages?key=<redacted>&limit=20&offset=0",
+  "http": 200,
+  "response": {
+    "limit": 20,
+    "page": 0,
+    "total": 470,
+    "data": [
+      {
+        "id": "6b287eb74cb35bb3fb4a4330",
+        "url": "https://kapileshworcargo.com.np",
+        "errors": 0,
+        "warnings": 0,
+        "notices": 0,
+        "total": 0,
+        "markups": [
+          "twitterCard",
+          "openGraph",
+          "schemaOrgJsonld"
+        ],
+        "markupsTotal": 3,
+        "depth": 1,
+        "issuePriority": 0,
+        "isAuditing": false,
+        "inSitemap": true,
+        "withAmp": false,
+        "hreflangs": 5,
+        "withHreflang": true,
+        "hreflangIssuesCount": 0,
+        "canonicalization": 1,
+        "pageGroup": 1,
+        "pageLoadTime": 7,
+        "jsCssAmount": 16,
+        "jsCssTotalSize": 916296,
+        "jsCssTotalSizeGreaterThan": false,
+        "ga": null,
+        "googleStructuredData": [
+          {
+            "id": "FAQ",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "LOCAL_BUSINESS",
+            "valid": 7,
+            "invalid": 0
+          },
+          {
+            "id": "ORGANIZATION",
+            "valid": 5,
+            "invalid": 0
+          },
+          {
+            "id": "SITE_NAMES",
+            "valid": 1,
+            "invalid": 0
+          }
+        ],
+        "title": "Cargo in Nepal: freight forwarding, cargo to Nepal | KCPL",
+        "metaDescription": "freight forwarding in nepal since 2013, neffa member (gm-134). cargo to nepal and international courier by sea, air and road, customs included.",
+        "blockedStats": {
+          "aiSearch": []
+        },
+        "cmsType": null,
+        "fixes": {
+          "fixableIssues": 0,
+          "fixedIssues": 0
+        },
+        "issues_sum": {},
+        "issues_info": {},
+        "withCanon": true,
+        "statusCode": 200,
+        "iiLinks": 5,
+        "outIntLnsCnt": 138,
+        "outExtLnsCnt": 2,
+        "prScore": 89,
+        "type": null,
+        "new": false
+      },
+      {
+        "id": "6b287eb74cb35bb3fb4a43e0",
+        "url": "https://kapileshworcargo.com.np/",
+        "errors": 0,
+        "warnings": 0,
+        "notices": 0,
+        "total": 0,
+        "markups": [
+          "twitterCard",
+          "openGraph",
+          "schemaOrgJsonld"
+        ],
+        "markupsTotal": 3,
+        "depth": 0,
+        "issuePriority": 0,
+        "isAuditing": false,
+        "inSitemap": false,
+        "withAmp": false,
+        "hreflangs": 5,
+        "withHreflang": true,
+        "hreflangIssuesCount": 0,
+        "canonicalization": 1,
+        "pageGroup": 1,
+        "pageLoadTime": 7,
+        "jsCssAmount": 16,
+        "jsCssTotalSize": 916296,
+        "jsCssTotalSizeGreaterThan": false,
+        "ga": null,
+        "googleStructuredData": [
+          {
+            "id": "FAQ",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "LOCAL_BUSINESS",
+            "valid": 7,
+            "invalid": 0
+          },
+          {
+            "id": "ORGANIZATION",
+            "valid": 5,
+            "invalid": 0
+          },
+          {
+            "id": "SITE_NAMES",
+            "valid": 1,
+            "invalid": 0
+          }
+        ],
+        "title": "Cargo in Nepal: freight forwarding, cargo to Nepal | KCPL",
+        "metaDescription": "freight forwarding in nepal since 2013, neffa member (gm-134). cargo to nepal and international courier by sea, air and road, customs included.",
+        "blockedStats": {
+          "aiSearch": []
+        },
+        "cmsType": null,
+        "fixes": {
+          "fixableIssues": 0,
+          "fixedIssues": 0
+        },
+        "issues_sum": {},
+        "issues_info": {},
+        "withCanon": true,
+        "statusCode": 200,
+        "iiLinks": 299,
+        "outIntLnsCnt": 137,
+        "outExtLnsCnt": 2,
+        "prScore": 100,
+        "type": null,
+        "new": false
+      },
+      {
+        "id": "6b287eb74cb35bb3fb4a436c",
+        "url": "https://kapileshworcargo.com.np/about",
+        "errors": 0,
+        "warnings": 0,
+        "notices": 0,
+        "total": 0,
+        "markups": [
+          "twitterCard",
+          "openGraph",
+          "schemaOrgJsonld"
+        ],
+        "markupsTotal": 3,
+        "depth": 1,
+        "issuePriority": 0,
+        "isAuditing": false,
+        "inSitemap": true,
+        "withAmp": false,
+        "hreflangs": 5,
+        "withHreflang": true,
+        "hreflangIssuesCount": 0,
+        "canonicalization": 1,
+        "pageGroup": 1,
+        "pageLoadTime": 305,
+        "jsCssAmount": 16,
+        "jsCssTotalSize": 912336,
+        "jsCssTotalSizeGreaterThan": false,
+        "ga": null,
+        "googleStructuredData": [
+          {
+            "id": "BREADCRUMB",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "FAQ",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "LOCAL_BUSINESS",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "ORGANIZATION",
+            "valid": 1,
+            "invalid": 0
+          }
+        ],
+        "title": "Logistics company in Nepal: about KCPL | Kapileshwor Cargo",
+        "metaDescription": "kapileshwor cargo pvt. ltd. is a logistics company in nepal, a kathmandu freight forwarder founded in 2013, led by managing director ramesh mishra.",
+        "blockedStats": {
+          "aiSearch": []
+        },
+        "cmsType": null,
+        "fixes": {
+          "fixableIssues": 0,
+          "fixedIssues": 0
+        },
+        "issues_sum": {},
+        "issues_info": {},
+        "withCanon": true,
+        "statusCode": 200,
+        "iiLinks": 297,
+        "outIntLnsCnt": 89,
+        "outExtLnsCnt": 2,
+        "prScore": 99,
+        "type": null,
+        "new": false
+      },
+      {
+        "id": "6b287eb74cb35bb3fb4a42a8",
+        "url": "https://kapileshworcargo.com.np/agents",
+        "errors": 0,
+        "warnings": 0,
+        "notices": 0,
+        "total": 0,
+        "markups": [
+          "twitterCard",
+          "openGraph",
+          "schemaOrgJsonld"
+        ],
+        "markupsTotal": 3,
+        "depth": 1,
+        "issuePriority": 0,
+        "isAuditing": false,
+        "inSitemap": true,
+        "withAmp": false,
+        "hreflangs": 5,
+        "withHreflang": true,
+        "hreflangIssuesCount": 0,
+        "canonicalization": 1,
+        "pageGroup": 1,
+        "pageLoadTime": 319,
+        "jsCssAmount": 16,
+        "jsCssTotalSize": 912336,
+        "jsCssTotalSizeGreaterThan": false,
+        "ga": null,
+        "googleStructuredData": [
+          {
+            "id": "BREADCRUMB",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "FAQ",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "LOCAL_BUSINESS",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "ORGANIZATION",
+            "valid": 1,
+            "invalid": 0
+          }
+        ],
+        "title": "Overseas Agents and Partners | Kapileshwor Cargo",
+        "metaDescription": "how overseas freight agents and partners work with kapileshwor cargo to move cargo into and out of nepal, and what kcpl expects from each counterpart.",
+        "blockedStats": {
+          "aiSearch": []
+        },
+        "cmsType": null,
+        "fixes": {
+          "fixableIssues": 0,
+          "fixedIssues": 0
+        },
+        "issues_sum": {},
+        "issues_info": {},
+        "withCanon": true,
+        "statusCode": 200,
+        "iiLinks": 297,
+        "outIntLnsCnt": 68,
+        "outExtLnsCnt": 5,
+        "prScore": 95,
+        "type": null,
+        "new": false
+      },
+      {
+        "id": "6b287eb74cb35bb3fb4a42d0",
+        "url": "https://kapileshworcargo.com.np/api/gallery/a17f0d26-086f-46b3-a611-6ba72d618cc4/image",
+        "errors": 0,
+        "warnings": 0,
+        "notices": 0,
+        "total": 0,
+        "markups": [],
+        "markupsTotal": 0,
+        "depth": 2,
+        "issuePriority": 0,
+        "isAuditing": false,
+        "inSitemap": false,
+        "withAmp": false,
+        "hreflangs": 0,
+        "withHreflang": false,
+        "hreflangIssuesCount": 0,
+        "canonicalization": 0,
+        "pageGroup": 1,
+        "pageLoadTime": 405,
+        "jsCssAmount": 0,
+        "jsCssTotalSize": 0,
+        "jsCssTotalSizeGreaterThan": false,
+        "ga": null,
+        "googleStructuredData": [],
+        "title": "",
+        "metaDescription": null,
+        "blockedStats": {
+          "aiSearch": []
+        },
+        "cmsType": null,
+        "fixes": {
+          "fixableIssues": 0,
+          "fixedIssues": 0
+        },
+        "issues_sum": {},
+        "issues_info": {},
+        "withCanon": false,
+        "statusCode": 200,
+        "iiLinks": 4,
+        "outIntLnsCnt": 0,
+        "outExtLnsCnt": 0,
+        "prScore": 21,
+        "type": null,
+        "new": false
+      },
+      {
+        "id": "6b287eb74cb35bb3fb4a43c7",
+        "url": "https://kapileshworcargo.com.np/api/gallery/e535a33d-89f8-438a-9baa-5ecd56871f0c/image",
+        "errors": 0,
+        "warnings": 0,
+        "notices": 0,
+        "total": 0,
+        "markups": [],
+        "markupsTotal": 0,
+        "depth": 2,
+        "issuePriority": 0,
+        "isAuditing": false,
+        "inSitemap": false,
+        "withAmp": false,
+        "hreflangs": 0,
+        "withHreflang": false,
+        "hreflangIssuesCount": 0,
+        "canonicalization": 0,
+        "pageGroup": 1,
+        "pageLoadTime": 1413,
+        "jsCssAmount": 0,
+        "jsCssTotalSize": 0,
+        "jsCssTotalSizeGreaterThan": false,
+        "ga": null,
+        "googleStructuredData": [],
+        "title": "",
+        "metaDescription": null,
+        "blockedStats": {
+          "aiSearch": []
+        },
+        "cmsType": null,
+        "fixes": {
+          "fixableIssues": 0,
+          "fixedIssues": 0
+        },
+        "issues_sum": {},
+        "issues_info": {},
+        "withCanon": false,
+        "statusCode": 200,
+        "iiLinks": 4,
+        "outIntLnsCnt": 0,
+        "outExtLnsCnt": 0,
+        "prScore": 21,
+        "type": null,
+        "new": false
+      },
+      {
+        "id": "6b287eb74cb35bb3fb4a42d3",
+        "url": "https://kapileshworcargo.com.np/awards",
+        "errors": 0,
+        "warnings": 0,
+        "notices": 0,
+        "total": 0,
+        "markups": [
+          "twitterCard",
+          "openGraph",
+          "schemaOrgJsonld"
+        ],
+        "markupsTotal": 3,
+        "depth": 1,
+        "issuePriority": 0,
+        "isAuditing": false,
+        "inSitemap": true,
+        "withAmp": false,
+        "hreflangs": 5,
+        "withHreflang": true,
+        "hreflangIssuesCount": 0,
+        "canonicalization": 1,
+        "pageGroup": 1,
+        "pageLoadTime": 308,
+        "jsCssAmount": 16,
+        "jsCssTotalSize": 911211,
+        "jsCssTotalSizeGreaterThan": false,
+        "ga": null,
+        "googleStructuredData": [
+          {
+            "id": "BREADCRUMB",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "LOCAL_BUSINESS",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "ORGANIZATION",
+            "valid": 1,
+            "invalid": 0
+          }
+        ],
+        "title": "Awards and Recognition | Kapileshwor Cargo",
+        "metaDescription": "kapileshwor cargo's export excellence award recognition from the lalitpur chamber of commerce & industry, nepal, covering the years 2022 to 2025.",
+        "blockedStats": {
+          "aiSearch": []
+        },
+        "cmsType": null,
+        "fixes": {
+          "fixableIssues": 0,
+          "fixedIssues": 0
+        },
+        "issues_sum": {},
+        "issues_info": {},
+        "withCanon": true,
+        "statusCode": 200,
+        "iiLinks": 297,
+        "outIntLnsCnt": 63,
+        "outExtLnsCnt": 3,
+        "prScore": 95,
+        "type": null,
+        "new": false
+      },
+      {
+        "id": "6b287eb74cb35bb3fb4a43a9",
+        "url": "https://kapileshworcargo.com.np/blog",
+        "errors": 0,
+        "warnings": 0,
+        "notices": 0,
+        "total": 0,
+        "markups": [
+          "twitterCard",
+          "openGraph",
+          "schemaOrgJsonld"
+        ],
+        "markupsTotal": 3,
+        "depth": 1,
+        "issuePriority": 0,
+        "isAuditing": false,
+        "inSitemap": true,
+        "withAmp": false,
+        "hreflangs": 2,
+        "withHreflang": true,
+        "hreflangIssuesCount": 0,
+        "canonicalization": 1,
+        "pageGroup": 1,
+        "pageLoadTime": 1031,
+        "jsCssAmount": 16,
+        "jsCssTotalSize": 911211,
+        "jsCssTotalSizeGreaterThan": false,
+        "ga": null,
+        "googleStructuredData": [
+          {
+            "id": "BREADCRUMB",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "LOCAL_BUSINESS",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "ORGANIZATION",
+            "valid": 1,
+            "invalid": 0
+          }
+        ],
+        "title": "Blog | Kapileshwor Cargo",
+        "metaDescription": "notes from kcpl's freight desk on moving cargo into and out of nepal: project cargo, indian gateways, birgunj clearance and the papers that release it.",
+        "blockedStats": {
+          "aiSearch": []
+        },
+        "cmsType": null,
+        "fixes": {
+          "fixableIssues": 0,
+          "fixedIssues": 0
+        },
+        "issues_sum": {},
+        "issues_info": {},
+        "withCanon": true,
+        "statusCode": 200,
+        "iiLinks": 462,
+        "outIntLnsCnt": 210,
+        "outExtLnsCnt": 2,
+        "prScore": 100,
+        "type": null,
+        "new": false
+      },
+      {
+        "id": "6b287eb74cb35bb3fb4a42a7",
+        "url": "https://kapileshworcargo.com.np/blog/a-nepal-partner-for-overseas-forwarders",
+        "errors": 0,
+        "warnings": 0,
+        "notices": 0,
+        "total": 0,
+        "markups": [
+          "twitterCard",
+          "openGraph",
+          "schemaOrgJsonld"
+        ],
+        "markupsTotal": 3,
+        "depth": 2,
+        "issuePriority": 0,
+        "isAuditing": false,
+        "inSitemap": true,
+        "withAmp": false,
+        "hreflangs": 2,
+        "withHreflang": true,
+        "hreflangIssuesCount": 0,
+        "canonicalization": 1,
+        "pageGroup": 1,
+        "pageLoadTime": 319,
+        "jsCssAmount": 16,
+        "jsCssTotalSize": 911211,
+        "jsCssTotalSizeGreaterThan": false,
+        "ga": null,
+        "googleStructuredData": [
+          {
+            "id": "ARTICLE",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "BREADCRUMB",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "FAQ",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "LOCAL_BUSINESS",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "ORGANIZATION",
+            "valid": 2,
+            "invalid": 0
+          }
+        ],
+        "title": "For overseas forwarders: what a Nepal partner handles | KCPL",
+        "metaDescription": "overseas forwarders shipping to or from nepal need a partner for the india transit and the nepal side. what that partner handles, and what to agree.",
+        "blockedStats": {
+          "aiSearch": []
+        },
+        "cmsType": null,
+        "fixes": {
+          "fixableIssues": 0,
+          "fixedIssues": 0
+        },
+        "issues_sum": {},
+        "issues_info": {},
+        "withCanon": true,
+        "statusCode": 200,
+        "iiLinks": 7,
+        "outIntLnsCnt": 69,
+        "outExtLnsCnt": 2,
+        "prScore": 9,
+        "type": null,
+        "new": false
+      },
+      {
+        "id": "6b287eb74cb35bb3fb4a4387",
+        "url": "https://kapileshworcargo.com.np/blog/ams-and-isf-for-nepal-exporters",
+        "errors": 0,
+        "warnings": 0,
+        "notices": 0,
+        "total": 0,
+        "markups": [
+          "twitterCard",
+          "openGraph",
+          "schemaOrgJsonld"
+        ],
+        "markupsTotal": 3,
+        "depth": 2,
+        "issuePriority": 0,
+        "isAuditing": false,
+        "inSitemap": true,
+        "withAmp": false,
+        "hreflangs": 2,
+        "withHreflang": true,
+        "hreflangIssuesCount": 0,
+        "canonicalization": 1,
+        "pageGroup": 1,
+        "pageLoadTime": 317,
+        "jsCssAmount": 16,
+        "jsCssTotalSize": 911211,
+        "jsCssTotalSizeGreaterThan": false,
+        "ga": null,
+        "googleStructuredData": [
+          {
+            "id": "ARTICLE",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "BREADCRUMB",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "FAQ",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "LOCAL_BUSINESS",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "ORGANIZATION",
+            "valid": 2,
+            "invalid": 0
+          }
+        ],
+        "title": "AMS and ISF: US filings Nepal exporters are asked for | KCPL",
+        "metaDescription": "us-bound cargo needs data filed with us customs before it loads abroad. what ams and isf are, what a nepal shipper supplies, and why timing matters.",
+        "blockedStats": {
+          "aiSearch": []
+        },
+        "cmsType": null,
+        "fixes": {
+          "fixableIssues": 0,
+          "fixedIssues": 0
+        },
+        "issues_sum": {},
+        "issues_info": {},
+        "withCanon": true,
+        "statusCode": 200,
+        "iiLinks": 11,
+        "outIntLnsCnt": 69,
+        "outExtLnsCnt": 2,
+        "prScore": 10,
+        "type": null,
+        "new": false
+      },
+      {
+        "id": "6b287eb74cb35bb3fb4a4379",
+        "url": "https://kapileshworcargo.com.np/blog/breakbulk-through-kolkata",
+        "errors": 0,
+        "warnings": 0,
+        "notices": 0,
+        "total": 0,
+        "markups": [
+          "twitterCard",
+          "openGraph",
+          "schemaOrgJsonld"
+        ],
+        "markupsTotal": 3,
+        "depth": 2,
+        "issuePriority": 0,
+        "isAuditing": false,
+        "inSitemap": true,
+        "withAmp": false,
+        "hreflangs": 2,
+        "withHreflang": true,
+        "hreflangIssuesCount": 0,
+        "canonicalization": 1,
+        "pageGroup": 1,
+        "pageLoadTime": 331,
+        "jsCssAmount": 16,
+        "jsCssTotalSize": 911211,
+        "jsCssTotalSizeGreaterThan": false,
+        "ga": null,
+        "googleStructuredData": [
+          {
+            "id": "ARTICLE",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "BREADCRUMB",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "FAQ",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "LOCAL_BUSINESS",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "ORGANIZATION",
+            "valid": 2,
+            "invalid": 0
+          }
+        ],
+        "title": "Breakbulk through Kolkata: cargo that won't fit a box | KCPL",
+        "metaDescription": "some project cargo is too big for any container and travels as breakbulk. how it reaches nepal through kolkata, and what the importer prepares.",
+        "blockedStats": {
+          "aiSearch": []
+        },
+        "cmsType": null,
+        "fixes": {
+          "fixableIssues": 0,
+          "fixedIssues": 0
+        },
+        "issues_sum": {},
+        "issues_info": {},
+        "withCanon": true,
+        "statusCode": 200,
+        "iiLinks": 20,
+        "outIntLnsCnt": 71,
+        "outExtLnsCnt": 2,
+        "prScore": 52,
+        "type": null,
+        "new": false
+      },
+      {
+        "id": "6b287eb74cb35bb3fb4a42cd",
+        "url": "https://kapileshworcargo.com.np/blog/briefing-a-freight-forwarder",
+        "errors": 0,
+        "warnings": 0,
+        "notices": 0,
+        "total": 0,
+        "markups": [
+          "twitterCard",
+          "openGraph",
+          "schemaOrgJsonld"
+        ],
+        "markupsTotal": 3,
+        "depth": 2,
+        "issuePriority": 0,
+        "isAuditing": false,
+        "inSitemap": true,
+        "withAmp": false,
+        "hreflangs": 2,
+        "withHreflang": true,
+        "hreflangIssuesCount": 0,
+        "canonicalization": 1,
+        "pageGroup": 1,
+        "pageLoadTime": 322,
+        "jsCssAmount": 16,
+        "jsCssTotalSize": 911211,
+        "jsCssTotalSizeGreaterThan": false,
+        "ga": null,
+        "googleStructuredData": [
+          {
+            "id": "ARTICLE",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "BREADCRUMB",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "FAQ",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "LOCAL_BUSINESS",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "ORGANIZATION",
+            "valid": 2,
+            "invalid": 0
+          }
+        ],
+        "title": "How to brief a freight forwarder | Kapileshwor Cargo",
+        "metaDescription": "a complete freight enquiry gets a reliable quote the first time. the five lines a forwarder needs for air, sea, road and project cargo, from what to when.",
+        "blockedStats": {
+          "aiSearch": []
+        },
+        "cmsType": null,
+        "fixes": {
+          "fixableIssues": 0,
+          "fixedIssues": 0
+        },
+        "issues_sum": {},
+        "issues_info": {},
+        "withCanon": true,
+        "statusCode": 200,
+        "iiLinks": 11,
+        "outIntLnsCnt": 69,
+        "outExtLnsCnt": 2,
+        "prScore": 21,
+        "type": null,
+        "new": false
+      },
+      {
+        "id": "6b287eb74cb35bb3fb4a42f2",
+        "url": "https://kapileshworcargo.com.np/blog/buying-from-an-indian-supplier",
+        "errors": 0,
+        "warnings": 0,
+        "notices": 0,
+        "total": 0,
+        "markups": [
+          "twitterCard",
+          "openGraph",
+          "schemaOrgJsonld"
+        ],
+        "markupsTotal": 3,
+        "depth": 2,
+        "issuePriority": 0,
+        "isAuditing": false,
+        "inSitemap": true,
+        "withAmp": false,
+        "hreflangs": 2,
+        "withHreflang": true,
+        "hreflangIssuesCount": 0,
+        "canonicalization": 1,
+        "pageGroup": 1,
+        "pageLoadTime": 302,
+        "jsCssAmount": 16,
+        "jsCssTotalSize": 911211,
+        "jsCssTotalSizeGreaterThan": false,
+        "ga": null,
+        "googleStructuredData": [
+          {
+            "id": "ARTICLE",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "BREADCRUMB",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "FAQ",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "LOCAL_BUSINESS",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "ORGANIZATION",
+            "valid": 2,
+            "invalid": 0
+          }
+        ],
+        "title": "Buying from an Indian supplier: papers a truck needs | KCPL",
+        "metaDescription": "when an indian supplier ships to nepal by road, the truck needs papers for both countries. what to ask your supplier for so it is not stopped on the way.",
+        "blockedStats": {
+          "aiSearch": []
+        },
+        "cmsType": null,
+        "fixes": {
+          "fixableIssues": 0,
+          "fixedIssues": 0
+        },
+        "issues_sum": {},
+        "issues_info": {},
+        "withCanon": true,
+        "statusCode": 200,
+        "iiLinks": 11,
+        "outIntLnsCnt": 70,
+        "outExtLnsCnt": 2,
+        "prScore": 17,
+        "type": null,
+        "new": false
+      },
+      {
+        "id": "6b287eb74cb35bb3fb4a432d",
+        "url": "https://kapileshworcargo.com.np/blog/can-a-seller-ship-ddp-to-nepal",
+        "errors": 0,
+        "warnings": 0,
+        "notices": 0,
+        "total": 0,
+        "markups": [
+          "twitterCard",
+          "openGraph",
+          "schemaOrgJsonld"
+        ],
+        "markupsTotal": 3,
+        "depth": 2,
+        "issuePriority": 0,
+        "isAuditing": false,
+        "inSitemap": true,
+        "withAmp": false,
+        "hreflangs": 2,
+        "withHreflang": true,
+        "hreflangIssuesCount": 0,
+        "canonicalization": 1,
+        "pageGroup": 1,
+        "pageLoadTime": 335,
+        "jsCssAmount": 16,
+        "jsCssTotalSize": 911211,
+        "jsCssTotalSizeGreaterThan": false,
+        "ga": null,
+        "googleStructuredData": [
+          {
+            "id": "ARTICLE",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "BREADCRUMB",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "FAQ",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "LOCAL_BUSINESS",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "ORGANIZATION",
+            "valid": 2,
+            "invalid": 0
+          }
+        ],
+        "title": "Can a seller ship DDP to Nepal? | Kapileshwor Cargo",
+        "metaDescription": "delivered duty paid looks simple: the seller handles everything. why ddp is hard for a foreign seller to deliver into nepal, and what usually works better.",
+        "blockedStats": {
+          "aiSearch": []
+        },
+        "cmsType": null,
+        "fixes": {
+          "fixableIssues": 0,
+          "fixedIssues": 0
+        },
+        "issues_sum": {},
+        "issues_info": {},
+        "withCanon": true,
+        "statusCode": 200,
+        "iiLinks": 9,
+        "outIntLnsCnt": 75,
+        "outExtLnsCnt": 2,
+        "prScore": 4,
+        "type": null,
+        "new": false
+      },
+      {
+        "id": "6b287eb74cb35bb3fb4a4256",
+        "url": "https://kapileshworcargo.com.np/blog/cargo-insurance-for-nepal-imports",
+        "errors": 0,
+        "warnings": 0,
+        "notices": 0,
+        "total": 0,
+        "markups": [
+          "twitterCard",
+          "openGraph",
+          "schemaOrgJsonld"
+        ],
+        "markupsTotal": 3,
+        "depth": 2,
+        "issuePriority": 0,
+        "isAuditing": false,
+        "inSitemap": true,
+        "withAmp": false,
+        "hreflangs": 2,
+        "withHreflang": true,
+        "hreflangIssuesCount": 0,
+        "canonicalization": 1,
+        "pageGroup": 1,
+        "pageLoadTime": 317,
+        "jsCssAmount": 16,
+        "jsCssTotalSize": 911211,
+        "jsCssTotalSizeGreaterThan": false,
+        "ga": null,
+        "googleStructuredData": [
+          {
+            "id": "ARTICLE",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "BREADCRUMB",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "FAQ",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "LOCAL_BUSINESS",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "ORGANIZATION",
+            "valid": 2,
+            "invalid": 0
+          }
+        ],
+        "title": "Cargo insurance for Nepal imports: what to ask for | KCPL",
+        "metaDescription": "carrier liability rarely covers the full value of lost or damaged goods. what cargo insurance a nepal importer needs, and how to fit it to the route.",
+        "blockedStats": {
+          "aiSearch": []
+        },
+        "cmsType": null,
+        "fixes": {
+          "fixableIssues": 0,
+          "fixedIssues": 0
+        },
+        "issues_sum": {},
+        "issues_info": {},
+        "withCanon": true,
+        "statusCode": 200,
+        "iiLinks": 12,
+        "outIntLnsCnt": 71,
+        "outExtLnsCnt": 2,
+        "prScore": 37,
+        "type": null,
+        "new": false
+      },
+      {
+        "id": "6b287eb74cb35bb3fb4a426b",
+        "url": "https://kapileshworcargo.com.np/blog/cargo-terms-meaning-in-nepali",
+        "errors": 0,
+        "warnings": 0,
+        "notices": 0,
+        "total": 0,
+        "markups": [
+          "twitterCard",
+          "openGraph",
+          "schemaOrgJsonld"
+        ],
+        "markupsTotal": 3,
+        "depth": 2,
+        "issuePriority": 0,
+        "isAuditing": false,
+        "inSitemap": true,
+        "withAmp": false,
+        "hreflangs": 2,
+        "withHreflang": true,
+        "hreflangIssuesCount": 0,
+        "canonicalization": 1,
+        "pageGroup": 1,
+        "pageLoadTime": 338,
+        "jsCssAmount": 16,
+        "jsCssTotalSize": 911211,
+        "jsCssTotalSizeGreaterThan": false,
+        "ga": null,
+        "googleStructuredData": [
+          {
+            "id": "ARTICLE",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "BREADCRUMB",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "FAQ",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "LOCAL_BUSINESS",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "ORGANIZATION",
+            "valid": 2,
+            "invalid": 0
+          }
+        ],
+        "title": "Custom meaning in Nepali: warehouse and cargo terms | KCPL",
+        "metaDescription": "custom meaning in nepali is chalan (habit), but in trade it means bhansar (customs). warehouse meaning in nepali is godam or bhandar. see cargo terms.",
+        "blockedStats": {
+          "aiSearch": []
+        },
+        "cmsType": null,
+        "fixes": {
+          "fixableIssues": 0,
+          "fixedIssues": 0
+        },
+        "issues_sum": {},
+        "issues_info": {},
+        "withCanon": true,
+        "statusCode": 200,
+        "iiLinks": 13,
+        "outIntLnsCnt": 79,
+        "outExtLnsCnt": 2,
+        "prScore": 29,
+        "type": null,
+        "new": false
+      },
+      {
+        "id": "6b287eb74cb35bb3fb4a42aa",
+        "url": "https://kapileshworcargo.com.np/blog/cargo-to-jumla-mugu-humla-and-dolpa",
+        "errors": 0,
+        "warnings": 0,
+        "notices": 0,
+        "total": 0,
+        "markups": [
+          "twitterCard",
+          "openGraph",
+          "schemaOrgJsonld"
+        ],
+        "markupsTotal": 3,
+        "depth": 2,
+        "issuePriority": 0,
+        "isAuditing": false,
+        "inSitemap": true,
+        "withAmp": false,
+        "hreflangs": 2,
+        "withHreflang": true,
+        "hreflangIssuesCount": 0,
+        "canonicalization": 1,
+        "pageGroup": 1,
+        "pageLoadTime": 295,
+        "jsCssAmount": 16,
+        "jsCssTotalSize": 911211,
+        "jsCssTotalSizeGreaterThan": false,
+        "ga": null,
+        "googleStructuredData": [
+          {
+            "id": "ARTICLE",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "BREADCRUMB",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "FAQ",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "LOCAL_BUSINESS",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "ORGANIZATION",
+            "valid": 2,
+            "invalid": 0
+          }
+        ],
+        "title": "Cargo to Jumla, Mugu, Humla and Dolpa | Kapileshwor Cargo",
+        "metaDescription": "how cargo reaches jumla, mugu, humla and dolpa in karnali: the route via nepalgunj, truck limits on the roads, packing and what kcpl cannot guarantee.",
+        "blockedStats": {
+          "aiSearch": []
+        },
+        "cmsType": null,
+        "fixes": {
+          "fixableIssues": 0,
+          "fixedIssues": 0
+        },
+        "issues_sum": {},
+        "issues_info": {},
+        "withCanon": true,
+        "statusCode": 200,
+        "iiLinks": 9,
+        "outIntLnsCnt": 70,
+        "outExtLnsCnt": 2,
+        "prScore": 6,
+        "type": null,
+        "new": false
+      },
+      {
+        "id": "6b287eb74cb35bb3fb4a43fa",
+        "url": "https://kapileshworcargo.com.np/blog/cargo-to-nepal-how-to-ship-from-any-country",
+        "errors": 0,
+        "warnings": 0,
+        "notices": 0,
+        "total": 0,
+        "markups": [
+          "twitterCard",
+          "openGraph",
+          "schemaOrgJsonld"
+        ],
+        "markupsTotal": 3,
+        "depth": 1,
+        "issuePriority": 0,
+        "isAuditing": false,
+        "inSitemap": true,
+        "withAmp": false,
+        "hreflangs": 2,
+        "withHreflang": true,
+        "hreflangIssuesCount": 0,
+        "canonicalization": 1,
+        "pageGroup": 1,
+        "pageLoadTime": 312,
+        "jsCssAmount": 16,
+        "jsCssTotalSize": 911211,
+        "jsCssTotalSizeGreaterThan": false,
+        "ga": null,
+        "googleStructuredData": [
+          {
+            "id": "ARTICLE",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "BREADCRUMB",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "FAQ",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "LOCAL_BUSINESS",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "ORGANIZATION",
+            "valid": 2,
+            "invalid": 0
+          }
+        ],
+        "title": "Cargo to Nepal: how to ship from any country | KCPL",
+        "metaDescription": "cargo to nepal reaches kathmandu by air, through indian ports by rail and road, or across the northern border from china. how to choose and prepare.",
+        "blockedStats": {
+          "aiSearch": []
+        },
+        "cmsType": null,
+        "fixes": {
+          "fixableIssues": 0,
+          "fixedIssues": 0
+        },
+        "issues_sum": {},
+        "issues_info": {},
+        "withCanon": true,
+        "statusCode": 200,
+        "iiLinks": 300,
+        "outIntLnsCnt": 81,
+        "outExtLnsCnt": 2,
+        "prScore": 94,
+        "type": null,
+        "new": false
+      },
+      {
+        "id": "6b287eb74cb35bb3fb4a42fb",
+        "url": "https://kapileshworcargo.com.np/blog/carting-an-air-export-at-kathmandu",
+        "errors": 0,
+        "warnings": 0,
+        "notices": 0,
+        "total": 0,
+        "markups": [
+          "twitterCard",
+          "openGraph",
+          "schemaOrgJsonld"
+        ],
+        "markupsTotal": 3,
+        "depth": 2,
+        "issuePriority": 0,
+        "isAuditing": false,
+        "inSitemap": true,
+        "withAmp": false,
+        "hreflangs": 2,
+        "withHreflang": true,
+        "hreflangIssuesCount": 0,
+        "canonicalization": 1,
+        "pageGroup": 1,
+        "pageLoadTime": 317,
+        "jsCssAmount": 16,
+        "jsCssTotalSize": 911211,
+        "jsCssTotalSizeGreaterThan": false,
+        "ga": null,
+        "googleStructuredData": [
+          {
+            "id": "ARTICLE",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "BREADCRUMB",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "FAQ",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "LOCAL_BUSINESS",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "ORGANIZATION",
+            "valid": 2,
+            "invalid": 0
+          }
+        ],
+        "title": "Carting an air export at Kathmandu | Kapileshwor Cargo",
+        "metaDescription": "before an air export leaves kathmandu it is carted, screened, cleared and accepted. what happens in those hours, and how not to miss the flight.",
+        "blockedStats": {
+          "aiSearch": []
+        },
+        "cmsType": null,
+        "fixes": {
+          "fixableIssues": 0,
+          "fixedIssues": 0
+        },
+        "issues_sum": {},
+        "issues_info": {},
+        "withCanon": true,
+        "statusCode": 200,
+        "iiLinks": 10,
+        "outIntLnsCnt": 68,
+        "outExtLnsCnt": 2,
+        "prScore": 13,
+        "type": null,
+        "new": false
+      },
+      {
+        "id": "6b287eb74cb35bb3fb4a43ff",
+        "url": "https://kapileshworcargo.com.np/blog/case-notes-air-exports-from-kathmandu",
+        "errors": 0,
+        "warnings": 0,
+        "notices": 0,
+        "total": 0,
+        "markups": [
+          "twitterCard",
+          "openGraph",
+          "schemaOrgJsonld"
+        ],
+        "markupsTotal": 3,
+        "depth": 2,
+        "issuePriority": 0,
+        "isAuditing": false,
+        "inSitemap": true,
+        "withAmp": false,
+        "hreflangs": 2,
+        "withHreflang": true,
+        "hreflangIssuesCount": 0,
+        "canonicalization": 1,
+        "pageGroup": 1,
+        "pageLoadTime": 940,
+        "jsCssAmount": 16,
+        "jsCssTotalSize": 911211,
+        "jsCssTotalSizeGreaterThan": false,
+        "ga": null,
+        "googleStructuredData": [
+          {
+            "id": "ARTICLE",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "BREADCRUMB",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "FAQ",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "LOCAL_BUSINESS",
+            "valid": 1,
+            "invalid": 0
+          },
+          {
+            "id": "ORGANIZATION",
+            "valid": 2,
+            "invalid": 0
+          }
+        ],
+        "title": "Air export case notes: Milan, Atlanta, Dallas, London | KCPL",
+        "metaDescription": "four air exports from kathmandu as kcpl recorded them: a milan carpet programme, a rerouted felt lot, a hotel project and a london rug delivery.",
+        "blockedStats": {
+          "aiSearch": []
+        },
+        "cmsType": null,
+        "fixes": {
+          "fixableIssues": 0,
+          "fixedIssues": 0
+        },
+        "issues_sum": {},
+        "issues_info": {},
+        "withCanon": true,
+        "statusCode": 200,
+        "iiLinks": 9,
+        "outIntLnsCnt": 72,
+        "outExtLnsCnt": 2,
+        "prScore": 3,
+        "type": null,
+        "new": false
+      }
+    ]
+  }
+}

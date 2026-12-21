@@ -1,0 +1,38 @@
+{
+  "endpoint": "GET /tracking/web-api/management/campaign/32433942_6017712/limits",
+  "http": 200,
+  "response": {
+    "status": "ok",
+    "data": {
+      "owner_group": "PRO",
+      "subscription_type": "monthly",
+      "options": {
+        "show_listing_management_banner": false,
+        "is_show_buy_keywords_button": true,
+        "is_available_fast_payment": true,
+        "is_loyal_2020": false,
+        "is_trial": true
+      },
+      "limits": {
+        "multi_tracking": false,
+        "max_competitors": 20,
+        "max_keywords": 500,
+        "used_keywords": 135,
+        "max_prompts": 50,
+        "used_prompts": 0,
+        "max_targets": 1,
+        "used_targets": 1,
+        "max_search_gpt_keywords": 0,
+        "used_search_gpt_keywords": 0,
+        "max_google_ai_keywords": 0,
+        "used_google_ai_keywords": 0,
+        "soft_limits_grace_period_end_date": "",
+        "ai_seo_main": 1,
+        "seo_toolkit_tier1": 1,
+        "seo_toolkit_tier2": 0,
+        "seo_toolkit_tier3": 0,
+        "seo_toolkit_api_access": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,1117 @@
+{
+  "endpoint": "GET /siteaudit/api/campaigns/32433942/info?key=<redacted>",
+  "http": 200,
+  "response": {
+    "id": 32433942,
+    "name": "KCPL Nepal ranking",
+    "url": "kapileshworcargo.com.np",
+    "projectDomain": "kapileshworcargo.com.np",
+    "status": "FINISHED",
+    "scheme": "https",
+    "errors": 1,
+    "warnings": 0,
+    "notices": 12,
+    "broken": 0,
+    "brokenDelta": 0,
+    "blocked": 5,
+    "blockedDelta": 0,
+    "redirected": 1,
+    "redirectedDelta": 0,
+    "healthy": 456,
+    "healthyDelta": 50,
+    "haveIssues": 8,
+    "haveIssuesDelta": -50,
+    "excludedBetaChecks": [],
+    "defects": {
+      "4": 5,
+      "111": 1,
+      "223": 7
+    },
+    "markups": {
+      "twitterCard": 464,
+      "schemaOrg": 0,
+      "noMarkups": 2,
+      "hasMarkups": 464,
+      "openGraph": 464,
+      "schemaOrgJsonld": 463,
+      "microfomats": 0
+    },
+    "structuredData": {
+      "groupByPages": {
+        "noItems": 3,
+        "valid": 463,
+        "invalid": 0
+      },
+      "groupByItems": {
+        "valid": 2137,
+        "invalid": 0
+      },
+      "items": [
+        {
+          "type": "LOCAL_BUSINESS",
+          "valid": 481,
+          "invalid": 0
+        },
+        {
+          "type": "ARTICLE",
+          "valid": 168,
+          "invalid": 0
+        },
+        {
+          "type": "BREADCRUMB",
+          "valid": 464,
+          "invalid": 0
+        },
+        {
+          "type": "SITE_NAMES",
+          "valid": 2,
+          "invalid": 0
+        },
+        {
+          "type": "ORGANIZATION",
+          "valid": 638,
+          "invalid": 0
+        },
+        {
+          "type": "FAQ",
+          "valid": 384,
+          "invalid": 0
+        }
+      ]
+    },
+    "depths": {
+      "0": 5,
+      "1": 137,
+      "2": 305,
+      "3": 23
+    },
+    "crawlSubdomains": false,
+    "respectCrawlDelay": false,
+    "internalIncomingLinksGroups": {
+      "2": 28,
+      "6": 205,
+      "7": 86,
+      "8": 85,
+      "9": 62
+    },
+    "internalIncomingLinksGroupsList": [
+      {
+        "id": 0,
+        "leftBorder": 0,
+        "rightBorder": 0,
+        "count": 0
+      },
+      {
+        "id": 1,
+        "leftBorder": 1,
+        "rightBorder": 1,
+        "count": 0
+      },
+      {
+        "id": 2,
+        "leftBorder": 2,
+        "rightBorder": 5,
+        "count": 28
+      },
+      {
+        "id": 6,
+        "leftBorder": 6,
+        "rightBorder": 15,
+        "count": 205
+      },
+      {
+        "id": 7,
+        "leftBorder": 16,
+        "rightBorder": 50,
+        "count": 86
+      },
+      {
+        "id": 8,
+        "leftBorder": 51,
+        "rightBorder": 150,
+        "count": 85
+      },
+      {
+        "id": 9,
+        "leftBorder": 151,
+        "rightBorder": 500,
+        "count": 62
+      },
+      {
+        "id": 10,
+        "leftBorder": 501,
+        "rightBorder": 2147483647,
+        "count": 0
+      }
+    ],
+    "canonical": 464,
+    "withAmp": 0,
+    "scheduleDay": 7,
+    "crawlability": {
+      "budget": {
+        "total": 8,
+        "stats": {
+          "nonCanonicalPages": 1,
+          "permanentRedirects": 1,
+          "redirectChainsAndLoops": 0,
+          "temporaryRedirects": 0,
+          "contentDuplicates": 0,
+          "tooLargePages": 0,
+          "tooSlowPages": 1,
+          "botBlocked": 5,
+          "code4xx": 0,
+          "code5xx": 0
+        }
+      }
+    },
+    "crawlSourceType": 0,
+    "gaStatus": "NOT_CONNECTED",
+    "gaSettings": null,
+    "productGroup": "APP_CENTER_ACCESS",
+    "crawlDelaySettingTypeId": 1,
+    "ignoreRobotsDisallow": false,
+    "campaignsCount": 1,
+    "projectsCount": 1,
+    "jsRendering": "DISABLED",
+    "jsImpactReportDataAvailable": false,
+    "platform": "OTHER",
+    "webBotAuthEnabled": false,
+    "webBotAuthSignatureAgent": null,
+    "webBotAuthSignatureInput": null,
+    "authEnabled": false,
+    "notify": false,
+    "user_agent_type": 7,
+    "last_audit": 1797815991413,
+    "last_failed_audit": 0,
+    "next_audit": 1798346770429,
+    "running_pages_crawled": 0,
+    "running_pages_limit": 0,
+    "pages_crawled": 470,
+    "pages_crawled_delta": 0,
+    "pages_limit": 500,
+    "total_checks": 863830,
+    "errors_delta": -2,
+    "warnings_delta": 0,
+    "notices_delta": -49,
+    "mask_allow": [],
+    "mask_disallow": [],
+    "removedParameters": [],
+    "excluded_checks": [],
+    "current_snapshot": {
+      "isPagesLimitReached": false,
+      "aiSearchScore": {
+        "value": 95,
+        "delta": 3
+      },
+      "thematicScores": {
+        "https": {
+          "value": 100,
+          "delta": 0
+        },
+        "intSeo": {
+          "value": 100,
+          "delta": 0
+        },
+        "crawlability": {
+          "value": 92,
+          "delta": 0
+        },
+        "performance": {
+          "value": 95,
+          "delta": 0
+        },
+        "linking": {
+          "value": 100,
+          "delta": 0
+        },
+        "markups": {
+          "value": 100,
+          "delta": 0
+        }
+      },
+      "errors": [
+        {
+          "id": 1,
+          "count": 0,
+          "delta": 0,
+          "checks": 469,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 2,
+          "count": 0,
+          "delta": 0,
+          "checks": 469,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 3,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 6,
+          "count": 0,
+          "delta": 0,
+          "checks": 212308,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 7,
+          "count": 0,
+          "delta": 0,
+          "checks": 8,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 8,
+          "count": 0,
+          "delta": 0,
+          "checks": 28335,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 9,
+          "count": 0,
+          "delta": 0,
+          "checks": 469,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 10,
+          "count": 0,
+          "delta": 0,
+          "checks": 469,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 11,
+          "count": 0,
+          "delta": 0,
+          "checks": 0,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 13,
+          "count": 0,
+          "delta": 0,
+          "checks": 1794,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 15,
+          "count": 0,
+          "delta": 0,
+          "checks": 212314,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 16,
+          "count": 0,
+          "delta": 0,
+          "checks": 1,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 17,
+          "count": 0,
+          "delta": 0,
+          "checks": 1,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 18,
+          "count": 0,
+          "delta": 0,
+          "checks": 458,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 19,
+          "count": 0,
+          "delta": 0,
+          "checks": 2,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 20,
+          "count": 0,
+          "delta": 0,
+          "checks": 0,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 21,
+          "count": 0,
+          "delta": 0,
+          "checks": 467,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 22,
+          "count": 0,
+          "delta": 0,
+          "checks": 0,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 23,
+          "count": 0,
+          "delta": 0,
+          "checks": 1581,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 24,
+          "count": 0,
+          "delta": 0,
+          "checks": 1581,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 25,
+          "count": 0,
+          "delta": 0,
+          "checks": 1122,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 26,
+          "count": 0,
+          "delta": 0,
+          "checks": 0,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 27,
+          "count": 0,
+          "delta": 0,
+          "checks": 2,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 28,
+          "count": 0,
+          "delta": 0,
+          "checks": 2,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 29,
+          "count": 0,
+          "delta": 0,
+          "checks": 2,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 30,
+          "count": 0,
+          "delta": 0,
+          "checks": 10354,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 32,
+          "count": 0,
+          "delta": 0,
+          "checks": 0,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 33,
+          "count": 0,
+          "delta": 0,
+          "checks": 36061,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 38,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 39,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 40,
+          "count": 0,
+          "delta": 0,
+          "checks": 464,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 41,
+          "count": 0,
+          "delta": 0,
+          "checks": 6759,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 42,
+          "count": 0,
+          "delta": 0,
+          "checks": 2,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 43,
+          "count": 0,
+          "delta": 0,
+          "checks": 1,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 44,
+          "count": 0,
+          "delta": 0,
+          "checks": 30989,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 45,
+          "count": 0,
+          "delta": 0,
+          "checks": 2129,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 46,
+          "count": 0,
+          "delta": 0,
+          "checks": 0,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 111,
+          "count": 1,
+          "delta": -2,
+          "checks": 459,
+          "new_count": 1,
+          "is_new": false
+        }
+      ],
+      "warnings": [
+        {
+          "id": 12,
+          "count": 0,
+          "delta": 0,
+          "checks": 70,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 14,
+          "count": 0,
+          "delta": 0,
+          "checks": 0,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 31,
+          "count": 0,
+          "delta": 0,
+          "checks": 28331,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 101,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 102,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 103,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 105,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 106,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 108,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 109,
+          "count": 0,
+          "delta": 0,
+          "checks": 36061,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 110,
+          "count": 0,
+          "delta": 0,
+          "checks": 897,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 112,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 113,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 114,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 115,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 116,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 117,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 120,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 121,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 122,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 123,
+          "count": 0,
+          "delta": 0,
+          "checks": 28331,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 124,
+          "count": 0,
+          "delta": 0,
+          "checks": 1,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 125,
+          "count": 0,
+          "delta": 0,
+          "checks": 1,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 126,
+          "count": 0,
+          "delta": 0,
+          "checks": 0,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 127,
+          "count": 0,
+          "delta": 0,
+          "checks": 2,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 128,
+          "count": 0,
+          "delta": 0,
+          "checks": 458,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 129,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 130,
+          "count": 0,
+          "delta": 0,
+          "checks": 7656,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 131,
+          "count": 0,
+          "delta": 0,
+          "checks": 6759,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 132,
+          "count": 0,
+          "delta": 0,
+          "checks": 6759,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 133,
+          "count": 0,
+          "delta": 0,
+          "checks": 462,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 134,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 135,
+          "count": 0,
+          "delta": 0,
+          "checks": 6759,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 136,
+          "count": 0,
+          "delta": 0,
+          "checks": 30989,
+          "new_count": 0,
+          "is_new": false
+        }
+      ],
+      "notices": [
+        {
+          "id": 104,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 137,
+          "count": 0,
+          "delta": 0,
+          "checks": 1,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 4,
+          "count": 5,
+          "delta": 0,
+          "checks": 464,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 201,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 202,
+          "count": 0,
+          "delta": 0,
+          "checks": 988,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 203,
+          "count": 0,
+          "delta": 0,
+          "checks": 1,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 204,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 205,
+          "count": 0,
+          "delta": 0,
+          "checks": 2,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 206,
+          "count": 0,
+          "delta": 0,
+          "checks": 0,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 207,
+          "count": 0,
+          "delta": 0,
+          "checks": 458,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 208,
+          "count": 0,
+          "delta": 0,
+          "checks": 0,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 209,
+          "count": 0,
+          "delta": 0,
+          "checks": 0,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 210,
+          "count": 0,
+          "delta": 0,
+          "checks": 0,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 211,
+          "count": 0,
+          "delta": 0,
+          "checks": 0,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 212,
+          "count": 0,
+          "delta": 0,
+          "checks": 462,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 213,
+          "count": 0,
+          "delta": 0,
+          "checks": 461,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 214,
+          "count": 0,
+          "delta": 0,
+          "checks": 36061,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 215,
+          "count": 0,
+          "delta": 0,
+          "checks": 29319,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 216,
+          "count": 0,
+          "delta": 0,
+          "checks": 40500,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 217,
+          "count": 0,
+          "delta": 0,
+          "checks": 40041,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 218,
+          "count": 0,
+          "delta": 0,
+          "checks": 70,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 219,
+          "count": 0,
+          "delta": 0,
+          "checks": 1,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 220,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 221,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 222,
+          "count": 0,
+          "delta": 0,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        },
+        {
+          "id": 223,
+          "count": 7,
+          "delta": -49,
+          "checks": 459,
+          "new_count": 0,
+          "is_new": false
+        }
+      ],
+      "topIssues": [
+        111,
+        4,
+        223
+      ],
+      "topInsights": [
+        111,
+        4,
+        223
+      ],
+      "hidden": {},
+      "fixed": {
+        "4": 0,
+        "9": 5,
+        "25": 9,
+        "45": 457,
+        "111": 21,
+        "112": 647,
+        "204": 5,
+        "205": 1,
+        "223": 64
+      },
+      "statusCodeGroups": {
+        "2": 469,
+        "3": 1
+      },
+      "excludedChecks": [],
+      "settingsChanged": false,
+      "jsRendering": "DISABLED",
+      "blockedPageStats": {
+        "aiSearch": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0
+        }
+      },
+      "snapshot_id": "6b287c4bc36641c4a62c066d",
+      "snapshot_version": 15,
+      "pages_crawled": 470,
+      "pages_limit": 500,
+      "finish_date": 1797815991413,
+      "quality": {
+        "value": 99,
+        "delta": 0
+      },
+      "user_agent_type": 7,
+      "new": {
+        "4": 5,
+        "9": 5,
+        "25": 9,
+        "45": 457,
+        "111": 22,
+        "112": 647,
+        "204": 5,
+        "205": 1,
+        "223": 71
+      }
+    },
+    "is_notify": false,
+    "ampTotal": 0,
+    "hreflangs": {
+      "totalPages": 463,
+      "badPages": 0,
+      "missing": 238
+    },
+    "xdefault": 463,
+    "sitemaps": {
+      "crawledPages": 458,
+      "totalPages": 458,
+      "count": 1,
+      "reprUrl": "https://kapileshworcargo.com.np/sitemap.xml",
+      "status": "HAVE_HEALTHY"
+    },
+    "canonicalization": {
+      "emptyOrWithoutCanonicalLink": 6,
+      "selfCanonical": 463,
+      "canonicalToOtherPage": 1
+    },
+    "uploadUrlsCount": 0,
+    "crawlSourceUrl": "",
+    "precrawlError": null,
+    "is_allowed_stopping": false,
+    "robots": {
+      "status": 1,
+      "link": "https://kapileshworcargo.com.np/robots.txt",
+      "errors": 0,
+      "changes": 0
+    },
+    "data_will_be_removed": 0
+  }
+}

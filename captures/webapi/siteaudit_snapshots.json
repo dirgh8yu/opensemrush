@@ -1,0 +1,64 @@
+{
+  "endpoint": "GET /siteaudit/api/campaigns/32433942/snapshots?key=<redacted>",
+  "http": 200,
+  "response": {
+    "snapshots": [
+      {
+        "snapshot_id": "6b287c4bc36641c4a62c066d",
+        "finish_date": 1797815991413
+      },
+      {
+        "snapshot_id": "6b28730bc36641c4a60f0b0a",
+        "finish_date": 1797814428078
+      },
+      {
+        "snapshot_id": "6b2860ce92f0b378157a1e72",
+        "finish_date": 1797808752776
+      },
+      {
+        "snapshot_id": "6b285c49c36641c4a6f6536f",
+        "finish_date": 1797807567731
+      },
+      {
+        "snapshot_id": "6b27f6fe92f0b37815d7ea97",
+        "finish_date": 1797781678712
+      },
+      {
+        "snapshot_id": "6b27e36292f0b37815b2898f",
+        "finish_date": 1797776660887
+      },
+      {
+        "snapshot_id": "6b27c356c36641c4a6e10130",
+        "finish_date": 1797768549873
+      },
+      {
+        "snapshot_id": "6b27be1e92f0b378156ba73a",
+        "finish_date": 1797767254517
+      },
+      {
+        "snapshot_id": "6b27a75a92f0b378152643d5",
+        "finish_date": 1797761323247
+      },
+      {
+        "snapshot_id": "6b27a13ac36641c4a64b617e",
+        "finish_date": 1797759796828
+      },
+      {
+        "snapshot_id": "6b277bc3c36641c4a66a38f4",
+        "finish_date": 1797750209904
+      },
+      {
+        "snapshot_id": "6b277702c36641c4a63f3893",
+        "finish_date": 1797749021579
+      },
+      {
+        "snapshot_id": "6b27606892f0b378159a8d68",
+        "finish_date": 1797743200365
+      },
+      {
+        "snapshot_id": "6b27238cc36641c4a61ef678",
+        "finish_date": 1797727647899
+      }
+    ]
+  }
+}

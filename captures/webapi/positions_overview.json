@@ -1,0 +1,1880 @@
+{
+  "endpoint": "GET /tracking/web-api/reports/overview?type=organic&campaign_id=32433942_6017712&...",
+  "http": 200,
+  "response": {
+    "status": "ok",
+    "data": {
+      "is_crawled_predictions": true,
+      "dates": [
+        "20261220",
+        "20261221"
+      ],
+      "total": 12,
+      "campaign_gkt_crawled": true,
+      "limit": 100,
+      "offset": 0,
+      "counters": {
+        "serp_features": {
+          "org": {
+            "exists": 12,
+            "does_not_exist": 0,
+            "competitor_ranks": 12,
+            "competitor_does_not_rank": 0
+          },
+          "geo": {
+            "exists": 6,
+            "does_not_exist": 6,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 6
+          },
+          "tea": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "new": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "rel": {
+            "exists": 12,
+            "does_not_exist": 0,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 12
+          },
+          "img": {
+            "exists": 3,
+            "does_not_exist": 9,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 3
+          },
+          "adt": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "shp": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "knw": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "twt": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "app": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "vib": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "amp": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "rev": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "vid": {
+            "exists": 9,
+            "does_not_exist": 3,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 9
+          },
+          "fsn": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "stl": {
+            "exists": 2,
+            "does_not_exist": 10,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 2
+          },
+          "adb": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "kng": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "hot": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "flg": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "job": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "ind": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "car": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "res": {
+            "exists": 12,
+            "does_not_exist": 0,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 12
+          },
+          "aim": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "ais": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "aai": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "aic": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "aio": {
+            "exists": 7,
+            "does_not_exist": 5,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 7
+          },
+          "asr": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "rsp": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "drp": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "ctt": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "mac": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          },
+          "spb": {
+            "exists": 0,
+            "does_not_exist": 12,
+            "competitor_ranks": 0,
+            "competitor_does_not_rank": 0
+          }
+        },
+        "tops": {
+          "top3": {
+            "all": 18,
+            "improved": 0,
+            "declined": 0,
+            "unchanged": 18,
+            "new": 0,
+            "lost": 0
+          },
+          "top10": {
+            "all": 38,
+            "improved": 1,
+            "declined": 0,
+            "unchanged": 37,
+            "new": 0,
+            "lost": 0
+          },
+          "top20": {
+            "all": 72,
+            "improved": 2,
+            "declined": 1,
+            "unchanged": 69,
+            "new": 1,
+            "lost": 0
+          },
+          "top50": {
+            "all": 98,
+            "improved": 11,
+            "declined": 2,
+            "unchanged": 85,
+            "new": 0,
+            "lost": 0
+          },
+          "top100": {
+            "all": 100,
+            "improved": 12,
+            "declined": 2,
+            "unchanged": 86,
+            "new": 0,
+            "lost": 0
+          },
+          "4_10": {
+            "all": 20,
+            "improved": 1,
+            "declined": 0,
+            "unchanged": 19,
+            "new": 0,
+            "lost": 0
+          },
+          "11_20": {
+            "all": 34,
+            "improved": 1,
+            "declined": 1,
+            "unchanged": 32,
+            "new": 1,
+            "lost": 0
+          },
+          "21_100": {
+            "all": 28,
+            "improved": 10,
+            "declined": 1,
+            "unchanged": 17,
+            "new": 0,
+            "lost": 0
+          },
+          "out": {
+            "all": 35,
+            "improved": 0,
+            "declined": 0,
+            "unchanged": 35,
+            "new": 0,
+            "lost": 0
+          }
+        },
+        "volumes": {
+          "0-10": 74,
+          "11-100": 30,
+          "101-1000": 28,
+          "1001-10000": 3,
+          "10000+": 0
+        }
+      },
+      "keywords": [
+        {
+          "gkt_crawled": true,
+          "keyword": "cargo to kathmandu",
+          "crc": 13339100644649214000,
+          "created_at": "20261220",
+          "tags": [],
+          "intents": [
+            "c"
+          ],
+          "cpc": 0,
+          "volume": 10,
+          "keyword_difficulty": 22,
+          "is_crawled": [
+            true,
+            true
+          ],
+          "dates": [
+            "20261220",
+            "20261221"
+          ],
+          "serp_features_on_page": [
+            [
+              "org",
+              "geo",
+              "rel",
+              "img",
+              "res"
+            ],
+            [
+              "org",
+              "geo",
+              "rel",
+              "vid",
+              "res"
+            ]
+          ],
+          "competitors": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "diff": {
+                "position": 16,
+                "visibility": 0.087,
+                "share_of_voice": null,
+                "estimated_traffic": 0.00127,
+                "estimated_traffic_cost": 0
+              },
+              "positions": [
+                {
+                  "date": "20261220",
+                  "position": 35,
+                  "visibility": 0.16484,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0.0024,
+                  "estimated_traffic_cost": 0,
+                  "url": "https://kapileshworcargo.com.np/offices/kathmandu",
+                  "serp_features": [
+                    "org"
+                  ]
+                },
+                {
+                  "date": "20261221",
+                  "position": 19,
+                  "visibility": 0.25183,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0.00367,
+                  "estimated_traffic_cost": 0,
+                  "url": "https://kapileshworcargo.com.np/blog/courier-to-nepal",
+                  "serp_features": [
+                    "org"
+                  ]
+                }
+              ]
+            }
+          ],
+          "predictions": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "positions": [
+                {
+                  "date": "20270321",
+                  "type": "90d",
+                  "is_crawled": true,
+                  "position": 14,
+                  "visibility": 0.29762,
+                  "estimated_traffic": 0.00435,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 5,
+                    "visibility": 0.04579,
+                    "estimated_traffic": 0.00069,
+                    "estimated_traffic_cost": 0
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "180d",
+                  "is_crawled": true,
+                  "position": 14,
+                  "visibility": 0.29762,
+                  "estimated_traffic": 0.00435,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 5,
+                    "visibility": 0.04579,
+                    "estimated_traffic": 0.00069,
+                    "estimated_traffic_cost": 0
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "270d",
+                  "is_crawled": true,
+                  "position": 14,
+                  "visibility": 0.29762,
+                  "estimated_traffic": 0.00435,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 5,
+                    "visibility": 0.04579,
+                    "estimated_traffic": 0.00069,
+                    "estimated_traffic_cost": 0
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gkt_crawled": true,
+          "keyword": "demurrage charges",
+          "crc": 7883578082507897000,
+          "created_at": "20261220",
+          "tags": [],
+          "intents": [
+            "i"
+          ],
+          "cpc": 0,
+          "volume": 20,
+          "keyword_difficulty": 39,
+          "is_crawled": [
+            true,
+            true
+          ],
+          "dates": [
+            "20261220",
+            "20261221"
+          ],
+          "serp_features_on_page": [
+            [
+              "org",
+              "rel",
+              "img",
+              "vid",
+              "stl",
+              "res",
+              "aio"
+            ],
+            [
+              "org",
+              "rel",
+              "img",
+              "vid",
+              "stl",
+              "res",
+              "aio"
+            ]
+          ],
+          "competitors": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "diff": {
+                "position": 2,
+                "visibility": 0.00458,
+                "share_of_voice": null,
+                "estimated_traffic": 0.00013,
+                "estimated_traffic_cost": 0
+              },
+              "positions": [
+                {
+                  "date": "20261220",
+                  "position": 43,
+                  "visibility": 0.13278,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0.00387,
+                  "estimated_traffic_cost": 0,
+                  "url": "https://kapileshworcargo.com.np/blog/demurrage-detention-and-storage",
+                  "serp_features": [
+                    "org"
+                  ]
+                },
+                {
+                  "date": "20261221",
+                  "position": 41,
+                  "visibility": 0.13736,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0.004,
+                  "estimated_traffic_cost": 0,
+                  "url": "https://kapileshworcargo.com.np/blog/demurrage-detention-and-storage",
+                  "serp_features": [
+                    "org"
+                  ]
+                }
+              ]
+            }
+          ],
+          "predictions": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "positions": [
+                {
+                  "date": "20270321",
+                  "type": "90d",
+                  "is_crawled": true,
+                  "position": 29,
+                  "visibility": 0.19231,
+                  "estimated_traffic": 0.00563,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 12,
+                    "visibility": 0.05495,
+                    "estimated_traffic": 0.00163,
+                    "estimated_traffic_cost": 0
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "180d",
+                  "is_crawled": true,
+                  "position": 29,
+                  "visibility": 0.19231,
+                  "estimated_traffic": 0.00563,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 12,
+                    "visibility": 0.05495,
+                    "estimated_traffic": 0.00163,
+                    "estimated_traffic_cost": 0
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "270d",
+                  "is_crawled": true,
+                  "position": 29,
+                  "visibility": 0.19231,
+                  "estimated_traffic": 0.00563,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 12,
+                    "visibility": 0.05495,
+                    "estimated_traffic": 0.00163,
+                    "estimated_traffic_cost": 0
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gkt_crawled": true,
+          "keyword": "nepal to uk cargo",
+          "crc": 14947286966364977000,
+          "created_at": "20261220",
+          "tags": [],
+          "intents": [
+            "i"
+          ],
+          "cpc": 0,
+          "volume": 0,
+          "keyword_difficulty": 8,
+          "is_crawled": [
+            true,
+            true
+          ],
+          "dates": [
+            "20261220",
+            "20261221"
+          ],
+          "serp_features_on_page": [
+            [
+              "org",
+              "rel",
+              "vid",
+              "res",
+              "aio"
+            ],
+            [
+              "org",
+              "rel",
+              "vid",
+              "res",
+              "aio"
+            ]
+          ],
+          "competitors": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "diff": {
+                "position": 2,
+                "visibility": 0.00916,
+                "share_of_voice": null,
+                "estimated_traffic": 0,
+                "estimated_traffic_cost": 0
+              },
+              "positions": [
+                {
+                  "date": "20261220",
+                  "position": 29,
+                  "visibility": 0.19231,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0,
+                  "estimated_traffic_cost": 0,
+                  "url": "https://kapileshworcargo.com.np/lanes/nepal-to-uk",
+                  "serp_features": [
+                    "org"
+                  ]
+                },
+                {
+                  "date": "20261221",
+                  "position": 27,
+                  "visibility": 0.20147,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0,
+                  "estimated_traffic_cost": 0,
+                  "url": "https://kapileshworcargo.com.np/lanes/nepal-to-uk",
+                  "serp_features": [
+                    "org"
+                  ]
+                }
+              ]
+            }
+          ],
+          "predictions": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "positions": [
+                {
+                  "date": "20270321",
+                  "type": "90d",
+                  "is_crawled": true,
+                  "position": 19,
+                  "visibility": 0.25183,
+                  "estimated_traffic": 0,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 8,
+                    "visibility": 0.05037,
+                    "estimated_traffic": 0,
+                    "estimated_traffic_cost": 0
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "180d",
+                  "is_crawled": true,
+                  "position": 19,
+                  "visibility": 0.25183,
+                  "estimated_traffic": 0,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 8,
+                    "visibility": 0.05037,
+                    "estimated_traffic": 0,
+                    "estimated_traffic_cost": 0
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "270d",
+                  "is_crawled": true,
+                  "position": 19,
+                  "visibility": 0.25183,
+                  "estimated_traffic": 0,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 8,
+                    "visibility": 0.05037,
+                    "estimated_traffic": 0,
+                    "estimated_traffic_cost": 0
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gkt_crawled": true,
+          "keyword": "shipping to nepal",
+          "crc": 3573639222298780700,
+          "created_at": "20261220",
+          "tags": [],
+          "intents": [
+            "i"
+          ],
+          "cpc": 0.16,
+          "volume": 30,
+          "keyword_difficulty": 0,
+          "is_crawled": [
+            true,
+            true
+          ],
+          "dates": [
+            "20261220",
+            "20261221"
+          ],
+          "serp_features_on_page": [
+            [
+              "org",
+              "geo",
+              "rel",
+              "img",
+              "vid",
+              "res",
+              "aio"
+            ],
+            [
+              "org",
+              "geo",
+              "rel",
+              "vid",
+              "res",
+              "aio"
+            ]
+          ],
+          "competitors": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "diff": {
+                "position": 2,
+                "visibility": 0.00458,
+                "share_of_voice": null,
+                "estimated_traffic": 0.0002,
+                "estimated_traffic_cost": 3e-05
+              },
+              "positions": [
+                {
+                  "date": "20261220",
+                  "position": 47,
+                  "visibility": 0.12363,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0.0054,
+                  "estimated_traffic_cost": 0.00086,
+                  "url": "https://kapileshworcargo.com.np/blog/courier-to-nepal",
+                  "serp_features": [
+                    "org"
+                  ]
+                },
+                {
+                  "date": "20261221",
+                  "position": 45,
+                  "visibility": 0.12821,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0.0056,
+                  "estimated_traffic_cost": 0.0009,
+                  "url": "https://kapileshworcargo.com.np/blog/courier-to-nepal",
+                  "serp_features": [
+                    "org"
+                  ]
+                }
+              ]
+            }
+          ],
+          "predictions": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "positions": [
+                {
+                  "date": "20270321",
+                  "type": "90d",
+                  "is_crawled": true,
+                  "position": 31,
+                  "visibility": 0.18315,
+                  "estimated_traffic": 0.00804,
+                  "estimated_traffic_cost": 0.00129,
+                  "diff": {
+                    "position": 14,
+                    "visibility": 0.05495,
+                    "estimated_traffic": 0.00244,
+                    "estimated_traffic_cost": 0.00039
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "180d",
+                  "is_crawled": true,
+                  "position": 31,
+                  "visibility": 0.18315,
+                  "estimated_traffic": 0.00804,
+                  "estimated_traffic_cost": 0.00129,
+                  "diff": {
+                    "position": 14,
+                    "visibility": 0.05495,
+                    "estimated_traffic": 0.00244,
+                    "estimated_traffic_cost": 0.00039
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "270d",
+                  "is_crawled": true,
+                  "position": 31,
+                  "visibility": 0.18315,
+                  "estimated_traffic": 0.00804,
+                  "estimated_traffic_cost": 0.00129,
+                  "diff": {
+                    "position": 14,
+                    "visibility": 0.05495,
+                    "estimated_traffic": 0.00244,
+                    "estimated_traffic_cost": 0.00039
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gkt_crawled": true,
+          "keyword": "cargo and courier in nepal",
+          "crc": 15173061345890433000,
+          "created_at": "20261220",
+          "tags": [],
+          "intents": [
+            "c"
+          ],
+          "cpc": 0,
+          "volume": 10,
+          "keyword_difficulty": 30,
+          "is_crawled": [
+            true,
+            true
+          ],
+          "dates": [
+            "20261220",
+            "20261221"
+          ],
+          "serp_features_on_page": [
+            [
+              "org",
+              "geo",
+              "rel",
+              "img",
+              "stl",
+              "res"
+            ],
+            [
+              "org",
+              "geo",
+              "rel",
+              "stl",
+              "res"
+            ]
+          ],
+          "competitors": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "diff": {
+                "position": 1,
+                "visibility": 0.00458,
+                "share_of_voice": null,
+                "estimated_traffic": 7e-05,
+                "estimated_traffic_cost": 0
+              },
+              "positions": [
+                {
+                  "date": "20261220",
+                  "position": 30,
+                  "visibility": 0.18773,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0.00273,
+                  "estimated_traffic_cost": 0,
+                  "url": "https://kapileshworcargo.com.np/blog/courier-to-nepal",
+                  "serp_features": [
+                    "org"
+                  ]
+                },
+                {
+                  "date": "20261221",
+                  "position": 29,
+                  "visibility": 0.19231,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0.0028,
+                  "estimated_traffic_cost": 0,
+                  "url": "https://kapileshworcargo.com.np/blog/courier-to-nepal",
+                  "serp_features": [
+                    "org"
+                  ]
+                }
+              ]
+            }
+          ],
+          "predictions": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "positions": [
+                {
+                  "date": "20270321",
+                  "type": "90d",
+                  "is_crawled": true,
+                  "position": 21,
+                  "visibility": 0.22894,
+                  "estimated_traffic": 0.00335,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 8,
+                    "visibility": 0.03663,
+                    "estimated_traffic": 0.00055,
+                    "estimated_traffic_cost": 0
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "180d",
+                  "is_crawled": true,
+                  "position": 21,
+                  "visibility": 0.22894,
+                  "estimated_traffic": 0.00335,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 8,
+                    "visibility": 0.03663,
+                    "estimated_traffic": 0.00055,
+                    "estimated_traffic_cost": 0
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "270d",
+                  "is_crawled": true,
+                  "position": 21,
+                  "visibility": 0.22894,
+                  "estimated_traffic": 0.00335,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 8,
+                    "visibility": 0.03663,
+                    "estimated_traffic": 0.00055,
+                    "estimated_traffic_cost": 0
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gkt_crawled": true,
+          "keyword": "cargo services near me",
+          "crc": 7717675719177045000,
+          "created_at": "20261220",
+          "tags": [],
+          "intents": [
+            "c"
+          ],
+          "cpc": 0.3,
+          "volume": 170,
+          "keyword_difficulty": 10,
+          "is_crawled": [
+            true,
+            true
+          ],
+          "dates": [
+            "20261220",
+            "20261221"
+          ],
+          "serp_features_on_page": [
+            [
+              "org",
+              "geo",
+              "rel",
+              "res"
+            ],
+            [
+              "org",
+              "geo",
+              "rel",
+              "res"
+            ]
+          ],
+          "competitors": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "diff": {
+                "position": 1,
+                "visibility": 0.00458,
+                "share_of_voice": null,
+                "estimated_traffic": 0.00113,
+                "estimated_traffic_cost": 0.00034
+              },
+              "positions": [
+                {
+                  "date": "20261220",
+                  "position": 40,
+                  "visibility": 0.14194,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0.03513,
+                  "estimated_traffic_cost": 0.01054,
+                  "url": "https://kapileshworcargo.com.np/offices/kathmandu",
+                  "serp_features": [
+                    "org"
+                  ]
+                },
+                {
+                  "date": "20261221",
+                  "position": 39,
+                  "visibility": 0.14652,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0.03627,
+                  "estimated_traffic_cost": 0.01088,
+                  "url": "https://kapileshworcargo.com.np/offices/kathmandu",
+                  "serp_features": [
+                    "org"
+                  ]
+                }
+              ]
+            }
+          ],
+          "predictions": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "positions": [
+                {
+                  "date": "20270321",
+                  "type": "90d",
+                  "is_crawled": true,
+                  "position": 27,
+                  "visibility": 0.20147,
+                  "estimated_traffic": 0.05012,
+                  "estimated_traffic_cost": 0.01503,
+                  "diff": {
+                    "position": 12,
+                    "visibility": 0.05495,
+                    "estimated_traffic": 0.01385,
+                    "estimated_traffic_cost": 0.00415
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "180d",
+                  "is_crawled": true,
+                  "position": 27,
+                  "visibility": 0.20147,
+                  "estimated_traffic": 0.05012,
+                  "estimated_traffic_cost": 0.01503,
+                  "diff": {
+                    "position": 12,
+                    "visibility": 0.05495,
+                    "estimated_traffic": 0.01385,
+                    "estimated_traffic_cost": 0.00415
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "270d",
+                  "is_crawled": true,
+                  "position": 27,
+                  "visibility": 0.20147,
+                  "estimated_traffic": 0.05012,
+                  "estimated_traffic_cost": 0.01503,
+                  "diff": {
+                    "position": 12,
+                    "visibility": 0.05495,
+                    "estimated_traffic": 0.01385,
+                    "estimated_traffic_cost": 0.00415
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gkt_crawled": true,
+          "keyword": "cargo to nepal from canada",
+          "crc": 12993560708264280000,
+          "created_at": "20261220",
+          "tags": [],
+          "intents": [
+            "i"
+          ],
+          "cpc": 0,
+          "volume": 0,
+          "keyword_difficulty": 12,
+          "is_crawled": [
+            true,
+            true
+          ],
+          "dates": [
+            "20261220",
+            "20261221"
+          ],
+          "serp_features_on_page": [
+            [
+              "org",
+              "rel",
+              "img",
+              "res"
+            ],
+            [
+              "org",
+              "rel",
+              "res"
+            ]
+          ],
+          "competitors": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "diff": {
+                "position": 1,
+                "visibility": 0.00458,
+                "share_of_voice": null,
+                "estimated_traffic": 0,
+                "estimated_traffic_cost": 0
+              },
+              "positions": [
+                {
+                  "date": "20261220",
+                  "position": 39,
+                  "visibility": 0.14652,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0,
+                  "estimated_traffic_cost": 0,
+                  "url": "https://kapileshworcargo.com.np/blog/courier-to-nepal",
+                  "serp_features": [
+                    "org"
+                  ]
+                },
+                {
+                  "date": "20261221",
+                  "position": 38,
+                  "visibility": 0.1511,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0,
+                  "estimated_traffic_cost": 0,
+                  "url": "https://kapileshworcargo.com.np/blog/courier-to-nepal",
+                  "serp_features": [
+                    "org"
+                  ]
+                }
+              ]
+            }
+          ],
+          "predictions": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "positions": [
+                {
+                  "date": "20270321",
+                  "type": "90d",
+                  "is_crawled": true,
+                  "position": 26,
+                  "visibility": 0.20604,
+                  "estimated_traffic": 0,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 12,
+                    "visibility": 0.05495,
+                    "estimated_traffic": 0,
+                    "estimated_traffic_cost": 0
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "180d",
+                  "is_crawled": true,
+                  "position": 26,
+                  "visibility": 0.20604,
+                  "estimated_traffic": 0,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 12,
+                    "visibility": 0.05495,
+                    "estimated_traffic": 0,
+                    "estimated_traffic_cost": 0
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "270d",
+                  "is_crawled": true,
+                  "position": 26,
+                  "visibility": 0.20604,
+                  "estimated_traffic": 0,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 12,
+                    "visibility": 0.05495,
+                    "estimated_traffic": 0,
+                    "estimated_traffic_cost": 0
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gkt_crawled": true,
+          "keyword": "cargo to nepal from uk",
+          "crc": 13461195062040967000,
+          "created_at": "20261220",
+          "tags": [],
+          "intents": [
+            "i"
+          ],
+          "cpc": 0,
+          "volume": 10,
+          "keyword_difficulty": 10,
+          "is_crawled": [
+            true,
+            true
+          ],
+          "dates": [
+            "20261220",
+            "20261221"
+          ],
+          "serp_features_on_page": [
+            [
+              "org",
+              "rel",
+              "vid",
+              "res",
+              "aio"
+            ],
+            [
+              "org",
+              "rel",
+              "vid",
+              "res",
+              "aio"
+            ]
+          ],
+          "competitors": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "diff": {
+                "position": 1,
+                "visibility": 0.00458,
+                "share_of_voice": null,
+                "estimated_traffic": 7e-05,
+                "estimated_traffic_cost": 0
+              },
+              "positions": [
+                {
+                  "date": "20261220",
+                  "position": 28,
+                  "visibility": 0.19689,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0.00287,
+                  "estimated_traffic_cost": 0,
+                  "url": "https://kapileshworcargo.com.np/lanes/uk-to-nepal",
+                  "serp_features": [
+                    "org"
+                  ]
+                },
+                {
+                  "date": "20261221",
+                  "position": 27,
+                  "visibility": 0.20147,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0.00293,
+                  "estimated_traffic_cost": 0,
+                  "url": "https://kapileshworcargo.com.np/lanes/uk-to-nepal",
+                  "serp_features": [
+                    "org"
+                  ]
+                }
+              ]
+            }
+          ],
+          "predictions": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "positions": [
+                {
+                  "date": "20270321",
+                  "type": "90d",
+                  "is_crawled": true,
+                  "position": 19,
+                  "visibility": 0.25183,
+                  "estimated_traffic": 0.00368,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 8,
+                    "visibility": 0.05037,
+                    "estimated_traffic": 0.00075,
+                    "estimated_traffic_cost": 0
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "180d",
+                  "is_crawled": true,
+                  "position": 19,
+                  "visibility": 0.25183,
+                  "estimated_traffic": 0.00368,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 8,
+                    "visibility": 0.05037,
+                    "estimated_traffic": 0.00075,
+                    "estimated_traffic_cost": 0
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "270d",
+                  "is_crawled": true,
+                  "position": 19,
+                  "visibility": 0.25183,
+                  "estimated_traffic": 0.00368,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 8,
+                    "visibility": 0.05037,
+                    "estimated_traffic": 0.00075,
+                    "estimated_traffic_cost": 0
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gkt_crawled": true,
+          "keyword": "freight tax nepal",
+          "crc": 12928574822257105000,
+          "created_at": "20261220",
+          "tags": [],
+          "intents": [
+            "i"
+          ],
+          "cpc": 0,
+          "volume": 0,
+          "keyword_difficulty": 14,
+          "is_crawled": [
+            true,
+            true
+          ],
+          "dates": [
+            "20261220",
+            "20261221"
+          ],
+          "serp_features_on_page": [
+            [
+              "org",
+              "rel",
+              "img",
+              "vid",
+              "res",
+              "aio"
+            ],
+            [
+              "org",
+              "rel",
+              "vid",
+              "res",
+              "aio"
+            ]
+          ],
+          "competitors": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "diff": {
+                "position": 1,
+                "visibility": 0.00458,
+                "share_of_voice": null,
+                "estimated_traffic": 0,
+                "estimated_traffic_cost": 0
+              },
+              "positions": [
+                {
+                  "date": "20261220",
+                  "position": 22,
+                  "visibility": 0.22436,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0,
+                  "estimated_traffic_cost": 0,
+                  "url": "https://kapileshworcargo.com.np/tools/duty-estimate",
+                  "serp_features": [
+                    "org"
+                  ]
+                },
+                {
+                  "date": "20261221",
+                  "position": 21,
+                  "visibility": 0.22894,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0,
+                  "estimated_traffic_cost": 0,
+                  "url": "https://kapileshworcargo.com.np/tools/duty-estimate",
+                  "serp_features": [
+                    "org"
+                  ]
+                }
+              ]
+            }
+          ],
+          "predictions": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "positions": [
+                {
+                  "date": "20270321",
+                  "type": "90d",
+                  "is_crawled": true,
+                  "position": 15,
+                  "visibility": 0.28617,
+                  "estimated_traffic": 0,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 6,
+                    "visibility": 0.05723,
+                    "estimated_traffic": 0,
+                    "estimated_traffic_cost": 0
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "180d",
+                  "is_crawled": true,
+                  "position": 15,
+                  "visibility": 0.28617,
+                  "estimated_traffic": 0,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 6,
+                    "visibility": 0.05723,
+                    "estimated_traffic": 0,
+                    "estimated_traffic_cost": 0
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "270d",
+                  "is_crawled": true,
+                  "position": 15,
+                  "visibility": 0.28617,
+                  "estimated_traffic": 0,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 6,
+                    "visibility": 0.05723,
+                    "estimated_traffic": 0,
+                    "estimated_traffic_cost": 0
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gkt_crawled": true,
+          "keyword": "international courier service in nepal",
+          "crc": 13349306425111812000,
+          "created_at": "20261220",
+          "tags": [],
+          "intents": [
+            "c"
+          ],
+          "cpc": 0,
+          "volume": 390,
+          "keyword_difficulty": 9,
+          "is_crawled": [
+            true,
+            true
+          ],
+          "dates": [
+            "20261220",
+            "20261221"
+          ],
+          "serp_features_on_page": [
+            [
+              "org",
+              "geo",
+              "rel",
+              "img",
+              "stl",
+              "res"
+            ],
+            [
+              "org",
+              "geo",
+              "rel",
+              "img",
+              "vid",
+              "res",
+              "aio"
+            ]
+          ],
+          "competitors": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "diff": {
+                "position": 1,
+                "visibility": 0.00458,
+                "share_of_voice": null,
+                "estimated_traffic": 0.0026,
+                "estimated_traffic_cost": 0
+              },
+              "positions": [
+                {
+                  "date": "20261220",
+                  "position": 32,
+                  "visibility": 0.17857,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0.1014,
+                  "estimated_traffic_cost": 0,
+                  "url": "https://kapileshworcargo.com.np/services/international-courier-service-nepal",
+                  "serp_features": [
+                    "org"
+                  ]
+                },
+                {
+                  "date": "20261221",
+                  "position": 31,
+                  "visibility": 0.18315,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0.104,
+                  "estimated_traffic_cost": 0,
+                  "url": "https://kapileshworcargo.com.np/services/international-courier-service-nepal",
+                  "serp_features": [
+                    "org"
+                  ]
+                }
+              ]
+            }
+          ],
+          "predictions": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "positions": [
+                {
+                  "date": "20270321",
+                  "type": "90d",
+                  "is_crawled": true,
+                  "position": 25,
+                  "visibility": 0.21062,
+                  "estimated_traffic": 0.1202,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 6,
+                    "visibility": 0.02747,
+                    "estimated_traffic": 0.0162,
+                    "estimated_traffic_cost": 0
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "180d",
+                  "is_crawled": true,
+                  "position": 25,
+                  "visibility": 0.21062,
+                  "estimated_traffic": 0.1202,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 6,
+                    "visibility": 0.02747,
+                    "estimated_traffic": 0.0162,
+                    "estimated_traffic_cost": 0
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "270d",
+                  "is_crawled": true,
+                  "position": 25,
+                  "visibility": 0.21062,
+                  "estimated_traffic": 0.1202,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 6,
+                    "visibility": 0.02747,
+                    "estimated_traffic": 0.0162,
+                    "estimated_traffic_cost": 0
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gkt_crawled": true,
+          "keyword": "sea freight to nepal",
+          "crc": 4340242589760488400,
+          "created_at": "20261220",
+          "tags": [],
+          "intents": [
+            "i"
+          ],
+          "cpc": 0,
+          "volume": 0,
+          "keyword_difficulty": 9,
+          "is_crawled": [
+            true,
+            true
+          ],
+          "dates": [
+            "20261220",
+            "20261221"
+          ],
+          "serp_features_on_page": [
+            [
+              "org",
+              "rel",
+              "img",
+              "vid",
+              "kng",
+              "res",
+              "aio"
+            ],
+            [
+              "org",
+              "rel",
+              "vid",
+              "res",
+              "aio"
+            ]
+          ],
+          "competitors": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "diff": {
+                "position": 1,
+                "visibility": 0.11447,
+                "share_of_voice": null,
+                "estimated_traffic": 0,
+                "estimated_traffic_cost": 0
+              },
+              "positions": [
+                {
+                  "date": "20261220",
+                  "position": 9,
+                  "visibility": 0.68681,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0,
+                  "estimated_traffic_cost": 0,
+                  "url": "https://kapileshworcargo.com.np/blog/cargo-to-nepal-how-to-ship-from-any-country",
+                  "serp_features": [
+                    "org"
+                  ]
+                },
+                {
+                  "date": "20261221",
+                  "position": 8,
+                  "visibility": 0.80128,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0,
+                  "estimated_traffic_cost": 0,
+                  "url": "https://kapileshworcargo.com.np/blog/cargo-to-nepal-how-to-ship-from-any-country",
+                  "serp_features": [
+                    "org"
+                  ]
+                }
+              ]
+            }
+          ],
+          "predictions": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "positions": [
+                {
+                  "date": "20270321",
+                  "type": "90d",
+                  "is_crawled": true,
+                  "position": 6,
+                  "visibility": 0.93864,
+                  "estimated_traffic": 0,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 2,
+                    "visibility": 0.13736,
+                    "estimated_traffic": 0,
+                    "estimated_traffic_cost": 0
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "180d",
+                  "is_crawled": true,
+                  "position": 6,
+                  "visibility": 0.93864,
+                  "estimated_traffic": 0,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 2,
+                    "visibility": 0.13736,
+                    "estimated_traffic": 0,
+                    "estimated_traffic_cost": 0
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "270d",
+                  "is_crawled": true,
+                  "position": 6,
+                  "visibility": 0.93864,
+                  "estimated_traffic": 0,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 2,
+                    "visibility": 0.13736,
+                    "estimated_traffic": 0,
+                    "estimated_traffic_cost": 0
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "gkt_crawled": true,
+          "keyword": "warehouse in nepal",
+          "crc": 14155170467832287000,
+          "created_at": "20261220",
+          "tags": [],
+          "intents": [
+            "c"
+          ],
+          "cpc": 0,
+          "volume": 210,
+          "keyword_difficulty": 11,
+          "is_crawled": [
+            true,
+            true
+          ],
+          "dates": [
+            "20261220",
+            "20261221"
+          ],
+          "serp_features_on_page": [
+            [
+              "org",
+              "geo",
+              "rel",
+              "img",
+              "vid",
+              "res"
+            ],
+            [
+              "org",
+              "geo",
+              "rel",
+              "img",
+              "vid",
+              "res"
+            ]
+          ],
+          "competitors": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "diff": {
+                "position": 1,
+                "visibility": 0.00229,
+                "share_of_voice": null,
+                "estimated_traffic": 0.0007,
+                "estimated_traffic_cost": 0
+              },
+              "positions": [
+                {
+                  "date": "20261220",
+                  "position": 68,
+                  "visibility": 0.07555,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0.0231,
+                  "estimated_traffic_cost": 0,
+                  "url": "https://kapileshworcargo.com.np/services/warehousing",
+                  "serp_features": [
+                    "org"
+                  ]
+                },
+                {
+                  "date": "20261221",
+                  "position": 67,
+                  "visibility": 0.07784,
+                  "share_of_voice": null,
+                  "estimated_traffic": 0.0238,
+                  "estimated_traffic_cost": 0,
+                  "url": "https://kapileshworcargo.com.np/services/warehousing",
+                  "serp_features": [
+                    "org"
+                  ]
+                }
+              ]
+            }
+          ],
+          "predictions": [
+            {
+              "mask": "*.kapileshworcargo.com.np/*",
+              "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+              "positions": [
+                {
+                  "date": "20270321",
+                  "type": "90d",
+                  "is_crawled": true,
+                  "position": 45,
+                  "visibility": 0.12821,
+                  "estimated_traffic": 0.0394,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 22,
+                    "visibility": 0.05037,
+                    "estimated_traffic": 0.0156,
+                    "estimated_traffic_cost": 0
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "180d",
+                  "is_crawled": true,
+                  "position": 45,
+                  "visibility": 0.12821,
+                  "estimated_traffic": 0.0394,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 22,
+                    "visibility": 0.05037,
+                    "estimated_traffic": 0.0156,
+                    "estimated_traffic_cost": 0
+                  }
+                },
+                {
+                  "date": "20270321",
+                  "type": "270d",
+                  "is_crawled": true,
+                  "position": 45,
+                  "visibility": 0.12821,
+                  "estimated_traffic": 0.0394,
+                  "estimated_traffic_cost": 0,
+                  "diff": {
+                    "position": 22,
+                    "visibility": 0.05037,
+                    "estimated_traffic": 0.0156,
+                    "estimated_traffic_cost": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "req": {
+    "namespace": "organic",
+    "method": "CompetitorsOverview",
+    "params": {
+      "report": "organic.overview",
+      "args": {
+        "database": "np",
+        "dateType": "daily",
+        "date": 1797638400,
+        "searchItem": "kapileshworcargo.com.np",
+        "searchType": "domain",
+        "display": {
+          "page": 1,
+          "pageSize": 5,
+          "order": {
+            "field": "competitionLvl",
+            "direction": "desc"
+          }
+        },
+        "youDomain": true
+      },
+      "apikey": "<redacted>"
+    }
+  },
+  "res": {
+    "jsonrpc": "2.0",
+    "id": 10,
+    "result": [
+      {
+        "adwordsPositions": 0,
+        "commonKeywords": 2,
+        "competitionLvl": 1,
+        "domain": "kapileshworcargo.com.np",
+        "organicPositions": 2,
+        "organicTraffic": 0,
+        "organicTrafficCost": 0,
+        "positions": 2,
+        "serpFeaturesPositions": 0,
+        "serpFeaturesTraffic": 0,
+        "serpFeaturesTrafficCost": 0,
+        "traffic": 0,
+        "trafficCost": 0
+      }
+    ]
+  }
+}

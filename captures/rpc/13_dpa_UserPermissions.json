@@ -1,0 +1,24 @@
+{
+  "req": {
+    "namespace": "dpa",
+    "method": "UserPermissions",
+    "params": {
+      "report": "domain.overview",
+      "args": {
+        "database": "np"
+      },
+      "apikey": "<redacted>"
+    }
+  },
+  "res": {
+    "jsonrpc": "2.0",
+    "id": 24,
+    "result": {
+      "isTrialAllowed": false,
+      "isPLAAllowed": false,
+      "isHistoryAllowed": false,
+      "exportLimit": 0,
+      "isTrialUser": true
+    }
+  }
+}

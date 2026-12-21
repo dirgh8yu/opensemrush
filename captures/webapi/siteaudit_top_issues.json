@@ -1,0 +1,29 @@
+{
+  "endpoint": "GET /siteaudit/api/campaigns/32433942/issues/top-impact?key=<redacted>",
+  "http": 200,
+  "response": {
+    "issues": [
+      {
+        "id": 111,
+        "count": 1,
+        "newCount": 1,
+        "isNew": false,
+        "severity": "error"
+      },
+      {
+        "id": 4,
+        "count": 5,
+        "newCount": 0,
+        "isNew": false,
+        "severity": "notice"
+      },
+      {
+        "id": 223,
+        "count": 7,
+        "newCount": 0,
+        "isNew": false,
+        "severity": "notice"
+      }
+    ]
+  }
+}

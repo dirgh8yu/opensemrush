@@ -1,0 +1,223 @@
+{
+  "endpoint": "GET /tracking/web-api/management/campaign/32433942_6017712/info",
+  "http": 200,
+  "response": {
+    "status": "ok",
+    "data": {
+      "dates": {
+        "min": "20261220",
+        "max": "20261221",
+        "created_at": "2026-12-20T00:38:50Z",
+        "harvested_at": "2026-12-20T19:22:09Z",
+        "hours_since_harvested": 9
+      },
+      "campaign_id": "32433942_6017712",
+      "project_id": "32433942",
+      "target_id": "6017712",
+      "user_id": "<redacted>",
+      "shared_count": 0,
+      "can_edit": true,
+      "is_owner": true,
+      "is_shared": false,
+      "owner_email": "<redacted>",
+      "campaign_settings": {
+        "title": "KCPL Nepal ranking",
+        "brand": "",
+        "brands": [],
+        "business_name": "Kapileshwor Cargo Pvt. Ltd.",
+        "tracking_url": "kapileshworcargo.com.np",
+        "tracking_url_type": "rootdomain",
+        "weekly_notification": true,
+        "keywords_count": 135,
+        "crawling_period": "custom",
+        "targeting": {
+          "location": "Nepal",
+          "country_code": "np",
+          "device": "desktop",
+          "language": "ne",
+          "search_engine": "www.google.com.np",
+          "engine": "google"
+        },
+        "available_volume_types": [
+          "national"
+        ]
+      },
+      "table_settings": [
+        {
+          "campaign_id": "32433942_6017712",
+          "table_name": "rankings_overview",
+          "serp_features": true,
+          "intent": true,
+          "cpc": true,
+          "volume": true,
+          "serp": true,
+          "sf_for_position": true,
+          "tags": true,
+          "topic": true,
+          "mentions": true,
+          "sources": true,
+          "compacted_rows": false,
+          "position_date_begin": true,
+          "smart_zoom": true,
+          "keyword_difficulty": true,
+          "prediction": null
+        }
+      ],
+      "user_settings": {
+        "prediction": true,
+        "share_of_voice": false,
+        "ai_visibility": true,
+        "date_begin": "last-6",
+        "date_end": "last",
+        "feature_requests": {},
+        "is_agency": false
+      },
+      "owner_settings": {
+        "prediction": true,
+        "share_of_voice": false,
+        "ai_visibility": true,
+        "date_begin": "last-6",
+        "date_end": "last",
+        "feature_requests": {},
+        "is_agency": false
+      },
+      "location": {
+        "id": 2524,
+        "name": "Nepal",
+        "formatted_name": "Nepal",
+        "reversed_name": "Nepal",
+        "canonical_name": "Nepal",
+        "parent_id": 0,
+        "country_code": "np",
+        "type": "country",
+        "languages": [
+          {
+            "id": 0,
+            "hl": "ne",
+            "name": "Nepali",
+            "is_default": true
+          }
+        ],
+        "weight": 3588
+      },
+      "targets": [
+        {
+          "campaign_id": "32433942_6017712",
+          "project_id": "32433942",
+          "target_id": "6017712",
+          "keywords_count": 135,
+          "tracking_url": "kapileshworcargo.com.np",
+          "tracking_url_type": "rootdomain",
+          "language": "Nepali",
+          "targeting": {
+            "location": "Nepal",
+            "country_code": "np",
+            "device": "desktop",
+            "language": "ne",
+            "search_engine": "www.google.com.np",
+            "engine": "google"
+          }
+        }
+      ],
+      "filters": {
+        "link_type_new": 0,
+        "depth": 100,
+        "competitors": null,
+        "volume_type": "national",
+        "report_presets": {
+          "tags": null,
+          "topics": null,
+          "targets": null
+        },
+        "ignore_list": []
+      },
+      "competitors": [
+        {
+          "id": "<redacted-hex>",
+          "url": "liccargo.com",
+          "type": "rootdomain",
+          "business_name": ""
+        },
+        {
+          "id": "<redacted-hex>",
+          "url": "nepalcanmove.com",
+          "type": "rootdomain",
+          "business_name": ""
+        },
+        {
+          "id": "<redacted-hex>",
+          "url": "namastecargonepal.com",
+          "type": "rootdomain",
+          "business_name": ""
+        },
+        {
+          "id": "<redacted-hex>",
+          "url": "cargonepal.com.np",
+          "type": "rootdomain",
+          "business_name": ""
+        }
+      ],
+      "hashes": {
+        "date": "20261221",
+        "get_campaign": {
+          "hash": "<redacted-hex>",
+          "random": 5204232
+        },
+        "add_keywords": {
+          "hash": "<redacted-hex>",
+          "random": 2817979
+        },
+        "delete_keywords": {
+          "hash": "<redacted-hex>",
+          "random": 3009074
+        },
+        "add_tags": {
+          "hash": "<redacted-hex>",
+          "random": 4587226
+        },
+        "delete_tags": {
+          "hash": "<redacted-hex>",
+          "random": 1282344
+        },
+        "add_competitors": {
+          "hash": "<redacted-hex>",
+          "random": 6275152
+        },
+        "delete_competitors": {
+          "hash": "<redacted-hex>",
+          "random": 4881479
+        }
+      },
+      "presets": {
+        "past_2_days": [
+          "20261220",
+          "20261221"
+        ],
+        "past_7_days": [
+          "20261215",
+          "20261221"
+        ],
+        "past_30_days": [
+          "20261122",
+          "20261221"
+        ],
+        "past_60_days": [
+          "20261023",
+          "20261221"
+        ],
+        "past_90_days": [
+          "20260923",
+          "20261221"
+        ],
+        "previous_month": [
+          "20261101",
+          "20261130"
+        ],
+        "all_time": [
+          "20261220",
+          "20261221"
+        ]
+      }
+    }
+  }
+}

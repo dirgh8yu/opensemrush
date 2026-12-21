@@ -1,0 +1,35 @@
+{
+  "req": {
+    "namespace": "organic",
+    "method": "Positions",
+    "params": {
+      "report": "organic.positions",
+      "args": {
+        "database": "np",
+        "dateType": "daily",
+        "date": 1797638400,
+        "searchItem": "kapileshworcargo.com.np",
+        "searchType": "domain",
+        "positionsType": "all",
+        "filter": {},
+        "display": {
+          "order": {
+            "field": "trafficPercent",
+            "direction": "desc"
+          },
+          "page": 1,
+          "pageSize": 100
+        }
+      },
+      "apikey": "<redacted>"
+    }
+  },
+  "res": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "error": {
+      "code": -32107,
+      "message": "Report limits exceeded"
+    }
+  }
+}

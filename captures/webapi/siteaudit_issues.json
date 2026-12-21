@@ -1,0 +1,192 @@
+{
+  "endpoint": "GET /siteaudit/api/campaigns/32433942/issues?key=<redacted>&limit=50&offset=0",
+  "http": 200,
+  "response": [
+    {
+      "total": 1,
+      "limit": 100,
+      "page": 0,
+      "data": [
+        {
+          "page_id": "6b287eb74cb35bb3fb4a4276",
+          "title": "फ्रेट सेवाएँ | Kapileshwor Cargo",
+          "num": 0,
+          "discovered": 1797815991413,
+          "info": 3892,
+          "source_url": "https://kapileshworcargo.com.np/hi/services"
+        }
+      ],
+      "issue_id": 111
+    },
+    {
+      "total": 7,
+      "limit": 100,
+      "page": 0,
+      "data": [
+        {
+          "page_id": "6b287eb74cb35bb3fb4a42b2",
+          "title": "KCPL के बारे में: काठमांडू की फ्रेट फॉरवर्डर और कस्टम्स एजेंट",
+          "num": 0,
+          "discovered": 1797814428078,
+          "info": {
+            "integrations": {
+              "contentAudit": false
+            },
+            "errors": [
+              {
+                "errorType": 2
+              }
+            ]
+          },
+          "source_url": "https://kapileshworcargo.com.np/hi/about"
+        },
+        {
+          "page_id": "6b287eb74cb35bb3fb4a42f5",
+          "title": "शंघाई FCL से नेपालगंज: कोलकाता होते हुए छह कंटेनर | KCPL",
+          "num": 0,
+          "discovered": 1797814428078,
+          "info": {
+            "integrations": {
+              "contentAudit": false
+            },
+            "errors": [
+              {
+                "errorType": 2
+              }
+            ]
+          },
+          "source_url": "https://kapileshworcargo.com.np/hi/guides/six-containers-to-nepalgunj"
+        },
+        {
+          "page_id": "6b287eb74cb35bb3fb4a43cb",
+          "title": "एयर फ्रेट | Kapileshwor Cargo",
+          "num": 0,
+          "discovered": 1797814428078,
+          "info": {
+            "integrations": {
+              "contentAudit": false
+            },
+            "errors": [
+              {
+                "errorType": 2
+              }
+            ]
+          },
+          "source_url": "https://kapileshworcargo.com.np/hi/services/air-freight"
+        },
+        {
+          "page_id": "6b287eb74cb35bb3fb4a42bd",
+          "title": "ओशन फ्रेट | Kapileshwor Cargo",
+          "num": 0,
+          "discovered": 1797814428078,
+          "info": {
+            "integrations": {
+              "contentAudit": false
+            },
+            "errors": [
+              {
+                "errorType": 2
+              }
+            ]
+          },
+          "source_url": "https://kapileshworcargo.com.np/hi/services/ocean-freight"
+        },
+        {
+          "page_id": "6b287eb74cb35bb3fb4a4334",
+          "title": "भंडारण और पैकेजिंग | Kapileshwor Cargo",
+          "num": 0,
+          "discovered": 1797814428078,
+          "info": {
+            "integrations": {
+              "contentAudit": false
+            },
+            "errors": [
+              {
+                "errorType": 2
+              }
+            ]
+          },
+          "source_url": "https://kapileshworcargo.com.np/hi/services/warehousing"
+        },
+        {
+          "page_id": "6b287eb74cb35bb3fb4a4355",
+          "title": "KCPL बारे: काठमाडौँको फ्रेट फर्वार्डर र भन्सार एजेन्ट",
+          "num": 0,
+          "discovered": 1797814428078,
+          "info": {
+            "integrations": {
+              "contentAudit": false
+            },
+            "errors": [
+              {
+                "errorType": 2
+              }
+            ]
+          },
+          "source_url": "https://kapileshworcargo.com.np/ne/about"
+        },
+        {
+          "page_id": "6b287eb74cb35bb3fb4a431a",
+          "title": "साङ्घाईबाट नेपालगन्ज: कोलकाता हुँदै छवटा कन्टेनर | KCPL",
+          "num": 0,
+          "discovered": 1797814428078,
+          "info": {
+            "integrations": {
+              "contentAudit": false
+            },
+            "errors": [
+              {
+                "errorType": 2
+              }
+            ]
+          },
+          "source_url": "https://kapileshworcargo.com.np/ne/guides/six-containers-to-nepalgunj"
+        }
+      ],
+      "issue_id": 223
+    },
+    {
+      "total": 5,
+      "limit": 100,
+      "page": 0,
+      "data": [
+        {
+          "page_id": "6b287eb74cb35bb3fb4a42cb",
+          "title": "KCPL में खोजें",
+          "num": 0,
+          "discovered": 1797743200365,
+          "source_url": "https://kapileshworcargo.com.np/hi/search"
+        },
+        {
+          "page_id": "6b287eb74cb35bb3fb4a427b",
+          "title": "KCPL मा खोज्नुहोस्",
+          "num": 0,
+          "discovered": 1797743200365,
+          "source_url": "https://kapileshworcargo.com.np/ne/search"
+        },
+        {
+          "page_id": "6b287eb74cb35bb3fb4a4299",
+          "title": "KCPL Customer Portal",
+          "num": 0,
+          "discovered": 1797727647899,
+          "source_url": "https://kapileshworcargo.com.np/portal"
+        },
+        {
+          "page_id": "6b287eb74cb35bb3fb4a431c",
+          "title": "Search KCPL | Kapileshwor Cargo",
+          "num": 0,
+          "discovered": 1797743200365,
+          "source_url": "https://kapileshworcargo.com.np/search"
+        },
+        {
+          "page_id": "6b287eb74cb35bb3fb4a43ab",
+          "title": "搜索 KCPL | Kapileshwor Cargo",
+          "num": 0,
+          "discovered": 1797743200365,
+          "source_url": "https://kapileshworcargo.com.np/zh/search"
+        }
+      ],
+      "issue_id": 4
+    }
+  ]
+}

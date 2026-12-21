@@ -1,0 +1,3859 @@
+{
+  "endpoint": "POST /kmtgw/v2/webapi",
+  "request": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "method": "ideas.GetKeywords",
+    "params": {
+      "mode": 0,
+      "currency": "USD",
+      "database": "us",
+      "filter": {
+        "phrase": [],
+        "competition_level": [],
+        "cpc": [],
+        "difficulty": [],
+        "results": [],
+        "serp_features": [
+          {
+            "inverted": false,
+            "value": []
+          }
+        ],
+        "volume": [],
+        "words_count": [],
+        "phrase_include_logic": 0
+      },
+      "groups": [],
+      "order": {
+        "direction": 1,
+        "field": "volume"
+      },
+      "groups_order": {
+        "direction": 1,
+        "field": "count"
+      },
+      "phrase": "freight forwarder",
+      "questions_only": false,
+      "page": {
+        "number": 1,
+        "size": 100
+      }
+    }
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "result": {
+      "keywords": [
+        {
+          "phrase": "freight forwarder forwarding",
+          "database": "us",
+          "volume": 14800,
+          "cpc": 5.66,
+          "competition_level": 0.27,
+          "difficulty": 41,
+          "intents": [
+            2
+          ],
+          "results": 141,
+          "serp_features": [
+            3,
+            6,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            36,
+            81,
+            66,
+            54,
+            66,
+            54,
+            29,
+            29,
+            44,
+            36,
+            44,
+            54
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-e-97-1126-12093266274685253085",
+          "serp_updated_at": 1795738082
+        },
+        {
+          "phrase": "freight forwarder",
+          "database": "us",
+          "volume": 12100,
+          "cpc": 5.66,
+          "competition_level": 0.27,
+          "difficulty": 41,
+          "intents": [
+            0
+          ],
+          "results": 154,
+          "serp_features": [
+            5,
+            7,
+            9,
+            13,
+            21,
+            28,
+            41,
+            50
+          ],
+          "trend": [
+            44,
+            81,
+            66,
+            54,
+            66,
+            54,
+            44,
+            29,
+            44,
+            44,
+            44,
+            44
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-1125-741952301727380492",
+          "serp_updated_at": 1795600757
+        },
+        {
+          "phrase": "freight forwarding",
+          "database": "us",
+          "volume": 4400,
+          "cpc": 5.31,
+          "competition_level": 0.18,
+          "difficulty": 31,
+          "intents": [
+            2
+          ],
+          "results": 136,
+          "serp_features": [
+            3,
+            5,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            29,
+            100,
+            66,
+            24,
+            29,
+            19,
+            24,
+            16,
+            16,
+            12,
+            10,
+            10
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-1121-14260567731688948694",
+          "serp_updated_at": 1795280092
+        },
+        {
+          "phrase": "freight forwarding companies",
+          "database": "us",
+          "volume": 3600,
+          "cpc": 6.14,
+          "competition_level": 0.16,
+          "difficulty": 49,
+          "intents": [
+            2
+          ],
+          "results": 99,
+          "serp_features": [
+            3,
+            5,
+            6,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            12,
+            12,
+            12,
+            12,
+            19,
+            24,
+            100,
+            24,
+            12,
+            16,
+            44,
+            8
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-d-97-1123-1919393226198970090",
+          "serp_updated_at": 1795469291
+        },
+        {
+          "phrase": "freight forwarding services",
+          "database": "us",
+          "volume": 3600,
+          "cpc": 5.02,
+          "competition_level": 0.08,
+          "difficulty": 52,
+          "intents": [
+            2
+          ],
+          "results": 148,
+          "serp_features": [
+            3,
+            5,
+            6,
+            7,
+            9,
+            13,
+            21,
+            28
+          ],
+          "trend": [
+            44,
+            24,
+            44,
+            19,
+            44,
+            29,
+            66,
+            36,
+            24,
+            36,
+            36,
+            10
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-d-97-1119-12338052455532857664",
+          "serp_updated_at": 1795072104
+        },
+        {
+          "phrase": "bertling logistics africa freight forwarding europe",
+          "database": "us",
+          "volume": 2400,
+          "cpc": 0,
+          "competition_level": 0,
+          "difficulty": 13,
+          "intents": [
+            1,
+            3
+          ],
+          "results": 129,
+          "serp_features": [
+            7,
+            13,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            100,
+            0,
+            0,
+            0,
+            36,
+            2
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-1116-760612205051979298",
+          "serp_updated_at": 1794836357
+        },
+        {
+          "phrase": "freight forwarders",
+          "database": "us",
+          "volume": 2400,
+          "cpc": 5.66,
+          "competition_level": 0.27,
+          "difficulty": 50,
+          "intents": [
+            2
+          ],
+          "results": 147,
+          "serp_features": [
+            3,
+            5,
+            6,
+            7,
+            9,
+            13,
+            21,
+            28,
+            41,
+            50
+          ],
+          "trend": [
+            23,
+            54,
+            54,
+            29,
+            81,
+            35,
+            23,
+            12,
+            10,
+            16,
+            7,
+            19
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-1126-2483368820519049877",
+          "serp_updated_at": 1795700270
+        },
+        {
+          "phrase": "freight forwarders turkey italy bulk cargo",
+          "database": "us",
+          "volume": 2400,
+          "cpc": 0,
+          "competition_level": 0,
+          "difficulty": 0,
+          "intents": [
+            0
+          ],
+          "results": 150,
+          "serp_features": [
+            7,
+            9,
+            28,
+            50
+          ],
+          "trend": [
+            7,
+            15,
+            15,
+            43,
+            54,
+            8,
+            19,
+            100,
+            7
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-1122-2412432269485796420",
+          "serp_updated_at": 1795377163
+        },
+        {
+          "phrase": "freight forwarding companies in uganda kampala list",
+          "database": "us",
+          "volume": 2400,
+          "cpc": 0,
+          "competition_level": 0,
+          "difficulty": 7,
+          "intents": [
+            2
+          ],
+          "results": 115,
+          "serp_features": [
+            3,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            2,
+            13,
+            19,
+            100,
+            10,
+            0,
+            0,
+            0,
+            0
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-d-97-1113-6368227888078068736",
+          "serp_updated_at": 1794578123
+        },
+        {
+          "phrase": "what is a freight forwarder",
+          "database": "us",
+          "volume": 2400,
+          "cpc": 1.63,
+          "competition_level": 0.1,
+          "difficulty": 37,
+          "intents": [
+            0
+          ],
+          "results": 129,
+          "serp_features": [
+            5,
+            9,
+            20,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            66,
+            36,
+            36,
+            66,
+            100,
+            52,
+            66,
+            66,
+            44,
+            66,
+            52,
+            52
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-1114-7856412901098868799",
+          "serp_updated_at": 1794654755
+        },
+        {
+          "phrase": "freight forwarding service",
+          "database": "us",
+          "volume": 1900,
+          "cpc": 5.26,
+          "competition_level": 0.12,
+          "difficulty": 46,
+          "intents": [
+            2
+          ],
+          "results": 150,
+          "serp_features": [
+            3,
+            5,
+            7,
+            9,
+            13,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            12,
+            29,
+            5,
+            12,
+            35,
+            29,
+            54,
+            35,
+            12,
+            16,
+            44,
+            10
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-e-97-1127-18054007695332535310",
+          "serp_updated_at": 1795801435
+        },
+        {
+          "phrase": "international freight forwarders canada middle east trade contact email",
+          "database": "us",
+          "volume": 1900,
+          "cpc": 0,
+          "competition_level": 0,
+          "difficulty": 29,
+          "intents": [
+            2
+          ],
+          "results": 10100000,
+          "serp_features": [
+            3,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            8,
+            29,
+            54,
+            100,
+            29,
+            5,
+            10,
+            65,
+            16
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-i-97-0914-7742041454263227846",
+          "serp_updated_at": 1789371412
+        },
+        {
+          "phrase": "international freight forwarding",
+          "database": "us",
+          "volume": 1900,
+          "cpc": 4.63,
+          "competition_level": 0.05,
+          "difficulty": 58,
+          "intents": [
+            2
+          ],
+          "results": 150,
+          "serp_features": [
+            3,
+            6,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            29,
+            29,
+            29,
+            29,
+            43,
+            29,
+            100,
+            36,
+            36,
+            43,
+            65,
+            20
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-1124-2569997374740244768",
+          "serp_updated_at": 1795535614
+        },
+        {
+          "phrase": "croatia collective agreement logistics freight forwarding 2026",
+          "database": "us",
+          "volume": 1600,
+          "cpc": 0,
+          "competition_level": 0,
+          "difficulty": 7,
+          "intents": [
+            0
+          ],
+          "results": 9310000,
+          "serp_features": [
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            10,
+            79,
+            54,
+            100,
+            66,
+            36,
+            36,
+            79,
+            13
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-0915-12599476766669573602",
+          "serp_updated_at": 1789503799
+        },
+        {
+          "phrase": "fedex freight forwarding",
+          "database": "us",
+          "volume": 1600,
+          "cpc": 5.15,
+          "competition_level": 0.15,
+          "difficulty": 53,
+          "intents": [
+            0
+          ],
+          "results": 107,
+          "serp_features": [
+            6,
+            21,
+            28
+          ],
+          "trend": [
+            44,
+            52,
+            44,
+            44,
+            44,
+            44,
+            44,
+            27,
+            27,
+            27,
+            36,
+            52
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-f-97-0918-8625106688909568055",
+          "serp_updated_at": 1789769951
+        },
+        {
+          "phrase": "freight forwarder from china to usa",
+          "database": "us",
+          "volume": 1600,
+          "cpc": 9.12,
+          "competition_level": 0.39,
+          "difficulty": 30,
+          "intents": [
+            0,
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            6,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            5,
+            5,
+            7,
+            10,
+            23,
+            54,
+            100,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-1012-16022284159485511779",
+          "serp_updated_at": 1791835594
+        },
+        {
+          "phrase": "freight forwarder portugal",
+          "database": "us",
+          "volume": 1600,
+          "cpc": 0,
+          "competition_level": 0.01,
+          "difficulty": 10,
+          "intents": [
+            2
+          ],
+          "results": 116,
+          "serp_features": [
+            3,
+            7,
+            21,
+            28
+          ],
+          "trend": [
+            1,
+            1,
+            1,
+            2,
+            13,
+            19,
+            100,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-1004-8478819593532203348",
+          "serp_updated_at": 1791164869
+        },
+        {
+          "phrase": "freight forwarding news",
+          "database": "us",
+          "volume": 1600,
+          "cpc": 2.35,
+          "competition_level": 0.4,
+          "difficulty": 46,
+          "intents": null,
+          "results": 132,
+          "serp_features": [
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            81,
+            43,
+            8,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-i-97-0920-1849165488942428198",
+          "serp_updated_at": 1789902891
+        },
+        {
+          "phrase": "international freight forwarder",
+          "database": "us",
+          "volume": 1600,
+          "cpc": 7.2,
+          "competition_level": 0.1,
+          "difficulty": 30,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            3,
+            5,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            55,
+            55,
+            44,
+            34,
+            34,
+            34,
+            44,
+            55,
+            100,
+            55,
+            44,
+            34
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-f-97-1023-17663274111760432806",
+          "serp_updated_at": 1792807094
+        },
+        {
+          "phrase": "cargo freight forwarder",
+          "database": "us",
+          "volume": 1300,
+          "cpc": 6.29,
+          "competition_level": 0.34,
+          "difficulty": 43,
+          "intents": [
+            0
+          ],
+          "results": 147,
+          "serp_features": [
+            3,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            0,
+            0,
+            0,
+            0,
+            100,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-i-97-0913-10888722003533478868",
+          "serp_updated_at": 1789305298
+        },
+        {
+          "phrase": "forward freight services",
+          "database": "us",
+          "volume": 1300,
+          "cpc": 0,
+          "competition_level": 0.1,
+          "difficulty": 47,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            3,
+            6,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            0,
+            1,
+            29,
+            19,
+            100,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-1008-590918457519202185",
+          "serp_updated_at": 1791444226
+        },
+        {
+          "phrase": "freight forwarder meaning",
+          "database": "us",
+          "volume": 1300,
+          "cpc": 0.96,
+          "competition_level": 0.09,
+          "difficulty": 5,
+          "intents": [
+            0
+          ],
+          "results": 119,
+          "serp_features": [
+            9,
+            20,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            68,
+            52,
+            52,
+            68,
+            68,
+            84,
+            84,
+            52,
+            37,
+            46,
+            46,
+            52
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-1006-15755482043983104719",
+          "serp_updated_at": 1791296523
+        },
+        {
+          "phrase": "freight forwarder new jersey",
+          "database": "us",
+          "volume": 1300,
+          "cpc": 5.97,
+          "competition_level": 0.36,
+          "difficulty": 13,
+          "intents": [
+            2
+          ],
+          "results": 119,
+          "serp_features": [
+            3,
+            7,
+            9,
+            21,
+            28
+          ],
+          "trend": [
+            1,
+            1,
+            1,
+            7,
+            2,
+            44,
+            100,
+            12,
+            8,
+            12,
+            12,
+            5
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-i-97-0922-10849943845867028176",
+          "serp_updated_at": 1790081900
+        },
+        {
+          "phrase": "freight forwarding company",
+          "database": "us",
+          "volume": 1300,
+          "cpc": 6.14,
+          "competition_level": 0.16,
+          "difficulty": 50,
+          "intents": [
+            2
+          ],
+          "results": 25300000,
+          "serp_features": [
+            3,
+            5,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            34,
+            44,
+            20,
+            13,
+            55,
+            65,
+            44,
+            82,
+            44,
+            100,
+            65,
+            20
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-e-97-1122-15960802870590154186",
+          "serp_updated_at": 1795390773
+        },
+        {
+          "phrase": "hungary freight forwarding manager minimum salary 2026",
+          "database": "us",
+          "volume": 1300,
+          "cpc": 0,
+          "competition_level": 0,
+          "difficulty": 6,
+          "intents": [
+            0
+          ],
+          "results": 4700000,
+          "serp_features": [
+            7,
+            9,
+            21,
+            50
+          ],
+          "trend": [
+            0,
+            100,
+            34,
+            7,
+            7,
+            34,
+            1
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-0919-13253524932763476557",
+          "serp_updated_at": 1789826130
+        },
+        {
+          "phrase": "what is freight forwarding",
+          "database": "us",
+          "volume": 1300,
+          "cpc": 1.29,
+          "competition_level": 0.13,
+          "difficulty": 41,
+          "intents": [
+            0
+          ],
+          "results": 129,
+          "serp_features": [
+            6,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            24,
+            66,
+            54,
+            54,
+            54,
+            54,
+            66,
+            4,
+            41,
+            41,
+            4,
+            36
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-1004-11143481902415197679",
+          "serp_updated_at": 1791101386
+        },
+        {
+          "phrase": "air freight forwarders",
+          "database": "us",
+          "volume": 1000,
+          "cpc": 6.83,
+          "competition_level": 0.04,
+          "difficulty": 43,
+          "intents": [
+            2
+          ],
+          "results": 136,
+          "serp_features": [
+            3,
+            7,
+            9,
+            21,
+            28
+          ],
+          "trend": [
+            45,
+            62,
+            100,
+            62,
+            55,
+            45,
+            81,
+            62,
+            62,
+            6,
+            6,
+            36
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-i-97-0920-10170992532602550954",
+          "serp_updated_at": 1789919200
+        },
+        {
+          "phrase": "forward air freight",
+          "database": "us",
+          "volume": 1000,
+          "cpc": 3.43,
+          "competition_level": 0.05,
+          "difficulty": 53,
+          "intents": [
+            1
+          ],
+          "results": 106,
+          "serp_features": [
+            3,
+            6,
+            7,
+            9,
+            21
+          ],
+          "trend": [
+            67,
+            55,
+            67,
+            55,
+            76,
+            100,
+            100,
+            100,
+            76,
+            76,
+            100,
+            100
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-0915-10307499395393323809",
+          "serp_updated_at": 1789502625
+        },
+        {
+          "phrase": "forwarding freight",
+          "database": "us",
+          "volume": 1000,
+          "cpc": 4.98,
+          "competition_level": 0.25,
+          "difficulty": 52,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            3,
+            5,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            46,
+            52,
+            37,
+            46,
+            37,
+            100,
+            37,
+            84,
+            84,
+            31,
+            84,
+            25
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-1017-2667772676925337400",
+          "serp_updated_at": 1792277582
+        },
+        {
+          "phrase": "freight forward",
+          "database": "us",
+          "volume": 1000,
+          "cpc": 5.31,
+          "competition_level": 0.18,
+          "difficulty": 43,
+          "intents": [
+            3
+          ],
+          "results": 144,
+          "serp_features": [
+            3,
+            5,
+            7,
+            9,
+            13,
+            21,
+            28,
+            41,
+            50
+          ],
+          "trend": [
+            24,
+            44,
+            34,
+            34,
+            34,
+            30,
+            34,
+            44,
+            34,
+            30,
+            30,
+            20
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-d-97-1116-11483205024242149692",
+          "serp_updated_at": 1794809921
+        },
+        {
+          "phrase": "freight forwarder charges",
+          "database": "us",
+          "volume": 1000,
+          "cpc": 3.05,
+          "competition_level": 0.34,
+          "difficulty": 8,
+          "intents": [
+            0
+          ],
+          "results": 110,
+          "serp_features": [
+            6,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            0,
+            0,
+            0,
+            4,
+            0,
+            44,
+            100,
+            1,
+            1,
+            1,
+            10,
+            4
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-f-97-1002-15276362872455800258",
+          "serp_updated_at": 1790979057
+        },
+        {
+          "phrase": "freight forwarder companies",
+          "database": "us",
+          "volume": 1000,
+          "cpc": 6.48,
+          "competition_level": 0.19,
+          "difficulty": 40,
+          "intents": [
+            2
+          ],
+          "results": 133,
+          "serp_features": [
+            3,
+            6,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            84,
+            68,
+            84,
+            52,
+            52,
+            25,
+            100,
+            25,
+            20,
+            25,
+            84,
+            20
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-e-97-0915-2849283319103458884",
+          "serp_updated_at": 1789514141
+        },
+        {
+          "phrase": "freight forwarder fees",
+          "database": "us",
+          "volume": 1000,
+          "cpc": 0,
+          "competition_level": 0.02,
+          "difficulty": 10,
+          "intents": [
+            0
+          ],
+          "results": 95,
+          "serp_features": [
+            6,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            2,
+            1,
+            1,
+            7,
+            0,
+            44,
+            100,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-1004-9305201222033932846",
+          "serp_updated_at": 1791101931
+        },
+        {
+          "phrase": "freight forwarder india",
+          "database": "us",
+          "volume": 1000,
+          "cpc": 3.5,
+          "competition_level": 0.25,
+          "difficulty": 13,
+          "intents": [
+            0
+          ],
+          "results": null,
+          "serp_features": [
+            3,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            1,
+            0,
+            1,
+            7,
+            3,
+            5,
+            100,
+            1,
+            12,
+            12,
+            12,
+            10
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-d-97-1017-993062923740763922",
+          "serp_updated_at": 1792209952
+        },
+        {
+          "phrase": "sealogis freight forwarding pappers",
+          "database": "us",
+          "volume": 1000,
+          "cpc": 0,
+          "competition_level": 0,
+          "difficulty": 17,
+          "intents": [
+            0,
+            3
+          ],
+          "results": 73,
+          "serp_features": [
+            7,
+            50
+          ],
+          "trend": [
+            100,
+            9
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-f-97-1114-973202515721999458",
+          "serp_updated_at": 1794686096
+        },
+        {
+          "phrase": "air freight forwarder",
+          "database": "us",
+          "volume": 880,
+          "cpc": 7.38,
+          "competition_level": 0.11,
+          "difficulty": 41,
+          "intents": [
+            2
+          ],
+          "results": 139,
+          "serp_features": [
+            3,
+            5,
+            6,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            20,
+            13,
+            37,
+            37,
+            100,
+            68,
+            84,
+            52,
+            52,
+            37,
+            52,
+            37
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-i-97-0925-14990533505484362963",
+          "serp_updated_at": 1790324535
+        },
+        {
+          "phrase": "china freight forwarder",
+          "database": "us",
+          "volume": 880,
+          "cpc": 6.62,
+          "competition_level": 0.51,
+          "difficulty": 42,
+          "intents": [
+            2
+          ],
+          "results": 138,
+          "serp_features": [
+            3,
+            5,
+            6,
+            7,
+            13,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            16,
+            11,
+            13,
+            11,
+            100,
+            82,
+            44,
+            34,
+            16,
+            16,
+            16,
+            8
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-d-97-1109-607171523890897781",
+          "serp_updated_at": 1794214740
+        },
+        {
+          "phrase": "freight forwarder australia",
+          "database": "us",
+          "volume": 880,
+          "cpc": 5.16,
+          "competition_level": 0.3,
+          "difficulty": 20,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            3,
+            6,
+            7,
+            9,
+            21,
+            28,
+            43,
+            50
+          ],
+          "trend": [
+            5,
+            5,
+            5,
+            5,
+            29,
+            20,
+            100,
+            22,
+            13,
+            3,
+            22,
+            2
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-1018-4825998300871545910",
+          "serp_updated_at": 1792343796
+        },
+        {
+          "phrase": "freight forwarder philippines",
+          "database": "us",
+          "volume": 880,
+          "cpc": 2.32,
+          "competition_level": 0.16,
+          "difficulty": 10,
+          "intents": [
+            2
+          ],
+          "results": 136,
+          "serp_features": [
+            3,
+            6,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            7,
+            10,
+            8,
+            20,
+            52,
+            80,
+            100,
+            3,
+            3,
+            3,
+            3,
+            13
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-0914-6536153372443907417",
+          "serp_updated_at": 1789363829
+        },
+        {
+          "phrase": "freight forwarders near me",
+          "database": "us",
+          "volume": 880,
+          "cpc": 6.69,
+          "competition_level": 0.64,
+          "difficulty": 35,
+          "intents": [
+            3
+          ],
+          "results": 6200000,
+          "serp_features": [
+            3,
+            7,
+            9,
+            21,
+            28
+          ],
+          "trend": [
+            37,
+            37,
+            46,
+            37,
+            37,
+            46,
+            46,
+            46,
+            31,
+            46,
+            31,
+            37
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-e-97-0913-15340727932634264959",
+          "serp_updated_at": 1789330257
+        },
+        {
+          "phrase": "freight forwarding los angeles",
+          "database": "us",
+          "volume": 880,
+          "cpc": 7.62,
+          "competition_level": 0.71,
+          "difficulty": 16,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            3,
+            6,
+            7,
+            9,
+            21,
+            28
+          ],
+          "trend": [
+            2,
+            2,
+            1,
+            7,
+            52,
+            27,
+            100,
+            24,
+            27,
+            27,
+            27,
+            3
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-1012-15943848968246004106",
+          "serp_updated_at": 1791819585
+        },
+        {
+          "phrase": "freight forwarding software",
+          "database": "us",
+          "volume": 880,
+          "cpc": 12.87,
+          "competition_level": 0.23,
+          "difficulty": 44,
+          "intents": [
+            0
+          ],
+          "results": 90,
+          "serp_features": [
+            6,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            88,
+            100,
+            100,
+            59,
+            72,
+            88,
+            72,
+            72,
+            72,
+            88,
+            72,
+            59
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-e-97-0914-797288064561331989",
+          "serp_updated_at": 1789386388
+        },
+        {
+          "phrase": "how to choose a freight forwarder",
+          "database": "us",
+          "volume": 880,
+          "cpc": 0,
+          "competition_level": 0.33,
+          "difficulty": 12,
+          "intents": [
+            0
+          ],
+          "results": null,
+          "serp_features": [
+            6,
+            7,
+            9,
+            20,
+            21,
+            28,
+            43,
+            50
+          ],
+          "trend": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            100,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-1016-13544916500260334375",
+          "serp_updated_at": 1792205769
+        },
+        {
+          "phrase": "international freight forwarders",
+          "database": "us",
+          "volume": 880,
+          "cpc": 5.39,
+          "competition_level": 0.04,
+          "difficulty": 47,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            1,
+            5,
+            6,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            18,
+            16,
+            7,
+            18,
+            13,
+            16,
+            18,
+            7,
+            24,
+            13,
+            7,
+            5
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-f-97-1020-6040669406255793204",
+          "serp_updated_at": 1792518139
+        },
+        {
+          "phrase": "air freight forwarding",
+          "database": "us",
+          "volume": 720,
+          "cpc": 9.05,
+          "competition_level": 0.12,
+          "difficulty": 30,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            3,
+            5,
+            6,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            72,
+            59,
+            72,
+            72,
+            59,
+            100,
+            100,
+            100,
+            100,
+            14,
+            11,
+            11
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-1019-17771275504591070322",
+          "serp_updated_at": 1792383204
+        },
+        {
+          "phrase": "freight and forwarding services",
+          "database": "us",
+          "volume": 720,
+          "cpc": 5.08,
+          "competition_level": 0.27,
+          "difficulty": 38,
+          "intents": [
+            2
+          ],
+          "results": 153,
+          "serp_features": [
+            3,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            100,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-1024-17759961689200772496",
+          "serp_updated_at": 1792873313
+        },
+        {
+          "phrase": "freight forwarder melbourne",
+          "database": "us",
+          "volume": 720,
+          "cpc": 0,
+          "competition_level": 0.24,
+          "difficulty": 15,
+          "intents": [
+            2
+          ],
+          "results": 109,
+          "serp_features": [
+            3,
+            7,
+            9,
+            21,
+            28
+          ],
+          "trend": [
+            5,
+            5,
+            7,
+            7,
+            36,
+            20,
+            100,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-1002-625306299399674671",
+          "serp_updated_at": 1790996877
+        },
+        {
+          "phrase": "freight forwarder mexico",
+          "database": "us",
+          "volume": 720,
+          "cpc": 4.77,
+          "competition_level": 0.17,
+          "difficulty": 12,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            3,
+            7,
+            9,
+            21,
+            28
+          ],
+          "trend": [
+            11,
+            4,
+            65,
+            100,
+            34,
+            5,
+            5,
+            5,
+            5,
+            5,
+            4,
+            3
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-1023-11324434290630161300",
+          "serp_updated_at": 1792744391
+        },
+        {
+          "phrase": "freight forwarding companies in texas",
+          "database": "us",
+          "volume": 720,
+          "cpc": 6.93,
+          "competition_level": 0.33,
+          "difficulty": 22,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            3,
+            7,
+            9,
+            21,
+            28
+          ],
+          "trend": [
+            0,
+            0,
+            100,
+            4,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-1019-1175288357409965788",
+          "serp_updated_at": 1792436048
+        },
+        {
+          "phrase": "global freight forwarding",
+          "database": "us",
+          "volume": 720,
+          "cpc": 2.01,
+          "competition_level": 0.33,
+          "difficulty": 49,
+          "intents": [
+            2
+          ],
+          "results": 136,
+          "serp_features": [
+            3,
+            6,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            20,
+            41,
+            24,
+            8,
+            16,
+            10,
+            79,
+            100,
+            79,
+            66,
+            8,
+            5
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-0918-11779043180205130319",
+          "serp_updated_at": 1789743163
+        },
+        {
+          "phrase": "hungary freight forwarding manager minimum salary",
+          "database": "us",
+          "volume": 720,
+          "cpc": 0,
+          "competition_level": 0,
+          "difficulty": 5,
+          "intents": [
+            0
+          ],
+          "results": 116,
+          "serp_features": [
+            7,
+            21,
+            50
+          ],
+          "trend": [
+            100,
+            54,
+            0
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-1012-5604134771894186809",
+          "serp_updated_at": 1791841246
+        },
+        {
+          "phrase": "international freight forwarding service",
+          "database": "us",
+          "volume": 720,
+          "cpc": 0,
+          "competition_level": 0,
+          "difficulty": 53,
+          "intents": [
+            2
+          ],
+          "results": 137,
+          "serp_features": [
+            3,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            4,
+            4,
+            4,
+            4,
+            20,
+            24,
+            27,
+            66,
+            27,
+            27,
+            100,
+            10
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-e-97-1005-13077028302303566502",
+          "serp_updated_at": 1791210558
+        },
+        {
+          "phrase": "nvocc freight forwarding uganda mombasa ocean freight",
+          "database": "us",
+          "volume": 720,
+          "cpc": 0,
+          "competition_level": 0,
+          "difficulty": 3,
+          "intents": [
+            0
+          ],
+          "results": 4270,
+          "serp_features": [
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            3,
+            0,
+            20,
+            100,
+            30,
+            13,
+            54,
+            10
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-d-97-1015-10730426623928738071",
+          "serp_updated_at": 1792097906
+        },
+        {
+          "phrase": "sea freight - china freight forwarder",
+          "database": "us",
+          "volume": 720,
+          "cpc": 0,
+          "competition_level": 0,
+          "difficulty": 27,
+          "intents": [
+            0
+          ],
+          "results": 96,
+          "serp_features": [
+            6,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            81,
+            44,
+            100,
+            81,
+            4,
+            1,
+            3,
+            1
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-0916-18029970992669043701",
+          "serp_updated_at": 1789598323
+        },
+        {
+          "phrase": "agility logistics uganda freight forwarding",
+          "database": "us",
+          "volume": 590,
+          "cpc": 0,
+          "competition_level": 0,
+          "difficulty": 11,
+          "intents": [
+            0
+          ],
+          "results": 74,
+          "serp_features": [
+            1,
+            28,
+            50
+          ],
+          "trend": [
+            1,
+            13,
+            100,
+            8,
+            1,
+            1,
+            65,
+            7
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-f-97-1029-15435067566688666012",
+          "serp_updated_at": 1793284837
+        },
+        {
+          "phrase": "aloha freight forwarders",
+          "database": "us",
+          "volume": 590,
+          "cpc": 2.85,
+          "competition_level": 0.19,
+          "difficulty": 29,
+          "intents": [
+            1
+          ],
+          "results": 120,
+          "serp_features": [
+            5,
+            6,
+            7,
+            13,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            72,
+            2,
+            72,
+            100,
+            72,
+            17,
+            72,
+            88,
+            72,
+            72,
+            2,
+            72
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-1123-18013942450024284923",
+          "serp_updated_at": 1795482398
+        },
+        {
+          "phrase": "cargo freight forwarders",
+          "database": "us",
+          "volume": 590,
+          "cpc": 5.08,
+          "competition_level": 0.27,
+          "difficulty": 53,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            3,
+            7,
+            9,
+            13,
+            21,
+            28
+          ],
+          "trend": [
+            3,
+            8,
+            7,
+            1,
+            1,
+            8,
+            2,
+            12,
+            12,
+            5,
+            7,
+            10
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-1019-13513048691602376134",
+          "serp_updated_at": 1792438675
+        },
+        {
+          "phrase": "freight forward service",
+          "database": "us",
+          "volume": 590,
+          "cpc": 6.15,
+          "competition_level": 0.06,
+          "difficulty": 47,
+          "intents": null,
+          "results": null,
+          "serp_features": [
+            3,
+            6,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            2,
+            3,
+            54,
+            3,
+            8,
+            15,
+            7,
+            7,
+            7,
+            3,
+            4,
+            3
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-d-97-1016-2826800653572624239",
+          "serp_updated_at": 1792173480
+        },
+        {
+          "phrase": "freight forwarder sydney",
+          "database": "us",
+          "volume": 590,
+          "cpc": 0,
+          "competition_level": 0,
+          "difficulty": 13,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            3,
+            7,
+            9,
+            21,
+            28
+          ],
+          "trend": [
+            7,
+            7,
+            7,
+            5,
+            54,
+            36,
+            100,
+            4,
+            24,
+            54,
+            4,
+            4
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-1020-1758793138727379353",
+          "serp_updated_at": 1792516051
+        },
+        {
+          "phrase": "freight forwarder tampa",
+          "database": "us",
+          "volume": 590,
+          "cpc": 4.94,
+          "competition_level": 0.36,
+          "difficulty": 20,
+          "intents": [
+            2
+          ],
+          "results": 103,
+          "serp_features": [
+            3,
+            6,
+            7,
+            9,
+            21,
+            28
+          ],
+          "trend": [
+            31,
+            25,
+            31,
+            25,
+            100,
+            52,
+            68,
+            5,
+            5,
+            5,
+            52,
+            20
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-0924-10283828365806610328",
+          "serp_updated_at": 1790255765
+        },
+        {
+          "phrase": "freight forwarder uk",
+          "database": "us",
+          "volume": 590,
+          "cpc": 2.99,
+          "competition_level": 0.29,
+          "difficulty": 34,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            3,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            11,
+            13,
+            7,
+            7,
+            16,
+            34,
+            100,
+            8,
+            24,
+            11,
+            3,
+            1
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-1018-215354219222750775",
+          "serp_updated_at": 1792361095
+        },
+        {
+          "phrase": "freight forwarder vs broker",
+          "database": "us",
+          "volume": 590,
+          "cpc": 2.31,
+          "competition_level": 0.15,
+          "difficulty": 15,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            100,
+            67,
+            81,
+            54,
+            54,
+            54,
+            54,
+            54,
+            54,
+            54,
+            44,
+            54
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-d-97-1017-13875401347358832635",
+          "serp_updated_at": 1792272089
+        },
+        {
+          "phrase": "freight forwarders brisbane",
+          "database": "us",
+          "volume": 590,
+          "cpc": 0,
+          "competition_level": 0.13,
+          "difficulty": 20,
+          "intents": [
+            2
+          ],
+          "results": 90,
+          "serp_features": [
+            3,
+            6,
+            9,
+            21,
+            28
+          ],
+          "trend": [
+            0,
+            0,
+            0,
+            1,
+            29,
+            16,
+            100,
+            2,
+            2,
+            2,
+            22,
+            2
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-f-97-0918-5537868194427606543",
+          "serp_updated_at": 1789736871
+        },
+        {
+          "phrase": "freight forwarders in texas",
+          "database": "us",
+          "volume": 590,
+          "cpc": 6.93,
+          "competition_level": 0.33,
+          "difficulty": 16,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            3,
+            7,
+            9,
+            21,
+            28
+          ],
+          "trend": [
+            4,
+            8,
+            100,
+            79,
+            54,
+            3,
+            5,
+            5,
+            5,
+            7,
+            4,
+            5
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-1013-4891850417077524170",
+          "serp_updated_at": 1791929680
+        },
+        {
+          "phrase": "freight forwarding agent in china",
+          "database": "us",
+          "volume": 590,
+          "cpc": 6.62,
+          "competition_level": 0.51,
+          "difficulty": 33,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            3,
+            7,
+            9,
+            14,
+            15,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            10,
+            10,
+            13,
+            8,
+            100,
+            79,
+            20,
+            0,
+            0,
+            16,
+            1,
+            13
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-1023-10820833744060695364",
+          "serp_updated_at": 1792735006
+        },
+        {
+          "phrase": "freight forwarding uk",
+          "database": "us",
+          "volume": 590,
+          "cpc": 3.41,
+          "competition_level": 0.19,
+          "difficulty": 16,
+          "intents": [
+            0
+          ],
+          "results": 109,
+          "serp_features": [
+            3,
+            7,
+            9,
+            13,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            2,
+            2,
+            1,
+            2,
+            5,
+            4,
+            100,
+            3,
+            1,
+            8,
+            10,
+            1
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-0914-17312177605507174194",
+          "serp_updated_at": 1789387804
+        },
+        {
+          "phrase": "global freight forwarding services",
+          "database": "us",
+          "volume": 590,
+          "cpc": 6.51,
+          "competition_level": 0.01,
+          "difficulty": 40,
+          "intents": [
+            0
+          ],
+          "results": 134,
+          "serp_features": [
+            3,
+            6,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            29,
+            10,
+            0,
+            0,
+            0,
+            10,
+            1,
+            53,
+            100,
+            53,
+            1,
+            1
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-0922-3256786932339434463",
+          "serp_updated_at": 1790102262
+        },
+        {
+          "phrase": "hellmann worldwide logistics africa freight forwarding",
+          "database": "us",
+          "volume": 590,
+          "cpc": 0,
+          "competition_level": 0,
+          "difficulty": 4,
+          "intents": [
+            0
+          ],
+          "results": 41,
+          "serp_features": [
+            13,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            100,
+            13
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-d-97-1115-15085024520268253543",
+          "serp_updated_at": 1794719572
+        },
+        {
+          "phrase": "korea freight forwarder",
+          "database": "us",
+          "volume": 590,
+          "cpc": 2.73,
+          "competition_level": 0.51,
+          "difficulty": 7,
+          "intents": [
+            0
+          ],
+          "results": 115,
+          "serp_features": [
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            0,
+            0,
+            66,
+            100,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-f-97-0925-14492755080345590957",
+          "serp_updated_at": 1790384804
+        },
+        {
+          "phrase": "ocean freight forwarder",
+          "database": "us",
+          "volume": 590,
+          "cpc": 8.5,
+          "competition_level": 0.14,
+          "difficulty": 30,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            3,
+            5,
+            6,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            72,
+            59,
+            39,
+            72,
+            72,
+            72,
+            72,
+            48,
+            100,
+            72,
+            72,
+            39
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-f-97-1018-6569205994960359825",
+          "serp_updated_at": 1792363536
+        },
+        {
+          "phrase": "ocean freight forwarding",
+          "database": "us",
+          "volume": 590,
+          "cpc": 0,
+          "competition_level": 0.05,
+          "difficulty": 34,
+          "intents": [
+            0
+          ],
+          "results": 137,
+          "serp_features": [
+            3,
+            5,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            81,
+            44,
+            81,
+            81,
+            81,
+            54,
+            67,
+            15,
+            12,
+            44,
+            36,
+            12
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-e-97-1003-16962804930222977556",
+          "serp_updated_at": 1791056378
+        },
+        {
+          "phrase": "ocean freight forwarding companies",
+          "database": "us",
+          "volume": 590,
+          "cpc": 8.66,
+          "competition_level": 0.31,
+          "difficulty": 41,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            1,
+            6,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            45,
+            36,
+            36,
+            20,
+            76,
+            76,
+            36,
+            55,
+            100,
+            8,
+            8,
+            13
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-e-97-1014-10131612280050168569",
+          "serp_updated_at": 1792020012
+        },
+        {
+          "phrase": "scan global logistics africa freight forwarding",
+          "database": "us",
+          "volume": 590,
+          "cpc": 0,
+          "competition_level": 0,
+          "difficulty": 16,
+          "intents": [
+            1,
+            3
+          ],
+          "results": 145,
+          "serp_features": [
+            3,
+            7,
+            28,
+            50
+          ],
+          "trend": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            100,
+            13
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-d-97-1115-5748058883933953265",
+          "serp_updated_at": 1794787740
+        },
+        {
+          "phrase": "top freight forwarders",
+          "database": "us",
+          "volume": 590,
+          "cpc": 4.97,
+          "competition_level": 0.21,
+          "difficulty": 16,
+          "intents": [
+            0,
+            2
+          ],
+          "results": 107,
+          "serp_features": [
+            5,
+            6,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            59,
+            100,
+            100,
+            59,
+            59,
+            48,
+            59,
+            14,
+            48,
+            59,
+            32,
+            26
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-0929-7110325627630591661",
+          "serp_updated_at": 1790670716
+        },
+        {
+          "phrase": "american freight forwarders jobs",
+          "database": "us",
+          "volume": 480,
+          "cpc": 0,
+          "competition_level": 0,
+          "difficulty": 10,
+          "intents": [
+            2
+          ],
+          "results": 18700000,
+          "serp_features": [
+            18,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            2,
+            3,
+            10,
+            45,
+            5,
+            36,
+            67,
+            100,
+            3
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-f-97-1115-2628972262780243817",
+          "serp_updated_at": 1794782760
+        },
+        {
+          "phrase": "approved freight forwarders",
+          "database": "us",
+          "volume": 480,
+          "cpc": 2.76,
+          "competition_level": 0.1,
+          "difficulty": 44,
+          "intents": [
+            1
+          ],
+          "results": 78,
+          "serp_features": [
+            1,
+            6,
+            7,
+            13,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            66,
+            66,
+            54,
+            66,
+            81,
+            66,
+            81,
+            66,
+            66,
+            66,
+            66,
+            66
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-f-97-1118-5483535296058230883",
+          "serp_updated_at": 1795026817
+        },
+        {
+          "phrase": "forward air freight tracking",
+          "database": "us",
+          "volume": 480,
+          "cpc": 0,
+          "competition_level": 0.01,
+          "difficulty": 11,
+          "intents": [
+            1
+          ],
+          "results": 74,
+          "serp_features": [
+            7,
+            9,
+            21,
+            50
+          ],
+          "trend": [
+            54,
+            54,
+            66,
+            54,
+            54,
+            44,
+            66,
+            81,
+            100,
+            100,
+            66,
+            66
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-d-97-1119-6768058199551415993",
+          "serp_updated_at": 1795120188
+        },
+        {
+          "phrase": "forwarding freight services",
+          "database": "us",
+          "volume": 480,
+          "cpc": 9.02,
+          "competition_level": 0.25,
+          "difficulty": 34,
+          "intents": [
+            2
+          ],
+          "results": 133,
+          "serp_features": [
+            3,
+            5,
+            7,
+            9,
+            15,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            0,
+            1,
+            0,
+            1,
+            20,
+            100,
+            3,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-1018-13798442766200582808",
+          "serp_updated_at": 1792299500
+        },
+        {
+          "phrase": "freight forwarder china",
+          "database": "us",
+          "volume": 480,
+          "cpc": 6.62,
+          "competition_level": 0.51,
+          "difficulty": 33,
+          "intents": [
+            2
+          ],
+          "results": 134,
+          "serp_features": [
+            3,
+            7,
+            9,
+            15,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            26,
+            11,
+            17,
+            21,
+            72,
+            100,
+            72,
+            88,
+            21,
+            11,
+            9,
+            17
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-1102-8117426370526775508",
+          "serp_updated_at": 1793673814
+        },
+        {
+          "phrase": "freight forwarder in mexico",
+          "database": "us",
+          "volume": 480,
+          "cpc": 5.67,
+          "competition_level": 0.35,
+          "difficulty": 11,
+          "intents": [
+            2
+          ],
+          "results": 133,
+          "serp_features": [
+            3,
+            7,
+            9,
+            21,
+            28
+          ],
+          "trend": [
+            8,
+            8,
+            54,
+            100,
+            36,
+            10,
+            7,
+            10,
+            10,
+            13,
+            5,
+            2
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-f-97-0922-11681887107817644014",
+          "serp_updated_at": 1790118193
+        },
+        {
+          "phrase": "freight forwarder near me",
+          "database": "us",
+          "volume": 480,
+          "cpc": 5.77,
+          "competition_level": 0.7,
+          "difficulty": 16,
+          "intents": [
+            3
+          ],
+          "results": 5430000,
+          "serp_features": [
+            3,
+            6,
+            7,
+            9,
+            21,
+            28
+          ],
+          "trend": [
+            30,
+            45,
+            30,
+            20,
+            20,
+            13,
+            62,
+            62,
+            45,
+            36,
+            36,
+            30
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-e-97-0927-13120554266569316807",
+          "serp_updated_at": 1790555987
+        },
+        {
+          "phrase": "freight forwarder spain",
+          "database": "us",
+          "volume": 480,
+          "cpc": 3.17,
+          "competition_level": 0.11,
+          "difficulty": 29,
+          "intents": [
+            2
+          ],
+          "results": 136,
+          "serp_features": [
+            3,
+            7,
+            9,
+            13,
+            21,
+            28
+          ],
+          "trend": [
+            0,
+            0,
+            0,
+            0,
+            20,
+            100,
+            79,
+            8,
+            1,
+            4,
+            4,
+            4
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-d-97-1103-12658643593557616735",
+          "serp_updated_at": 1793738474
+        },
+        {
+          "phrase": "freight forwarders uk",
+          "database": "us",
+          "volume": 480,
+          "cpc": 2.99,
+          "competition_level": 0.29,
+          "difficulty": 26,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            3,
+            6,
+            7,
+            9,
+            21,
+            28
+          ],
+          "trend": [
+            2,
+            1,
+            1,
+            2,
+            16,
+            3,
+            100,
+            34,
+            3,
+            30,
+            34,
+            8
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-f-97-1012-11472726243391641230",
+          "serp_updated_at": 1791846620
+        },
+        {
+          "phrase": "freight forwarding meaning",
+          "database": "us",
+          "volume": 480,
+          "cpc": 1.05,
+          "competition_level": 0.08,
+          "difficulty": 45,
+          "intents": [
+            0
+          ],
+          "results": null,
+          "serp_features": [
+            6,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            3,
+            2,
+            7,
+            8,
+            44,
+            3,
+            5,
+            27,
+            13,
+            27,
+            100,
+            5
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-f-97-1018-1169566380830381275",
+          "serp_updated_at": 1792349258
+        },
+        {
+          "phrase": "international freight forwarding companies",
+          "database": "us",
+          "volume": 480,
+          "cpc": 6.46,
+          "competition_level": 0.05,
+          "difficulty": 47,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            3,
+            6,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            67,
+            81,
+            67,
+            54,
+            44,
+            54,
+            67,
+            67,
+            54,
+            54,
+            36,
+            36
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-1018-17544537007898667178",
+          "serp_updated_at": 1792371159
+        },
+        {
+          "phrase": "international freight forwarding services",
+          "database": "us",
+          "volume": 480,
+          "cpc": 6.84,
+          "competition_level": 0.09,
+          "difficulty": 26,
+          "intents": [
+            0
+          ],
+          "results": 152,
+          "serp_features": [
+            6,
+            7,
+            9,
+            13,
+            28,
+            50
+          ],
+          "trend": [
+            30,
+            36,
+            36,
+            30,
+            36,
+            55,
+            36,
+            45,
+            55,
+            55,
+            36,
+            30
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-1122-17007727264611650320",
+          "serp_updated_at": 1795394186
+        },
+        {
+          "phrase": "logistics and freight forwarding",
+          "database": "us",
+          "volume": 480,
+          "cpc": 4.33,
+          "competition_level": 0.27,
+          "difficulty": 32,
+          "intents": [
+            2
+          ],
+          "results": 142,
+          "serp_features": [
+            3,
+            7,
+            9,
+            21,
+            28,
+            43,
+            50
+          ],
+          "trend": [
+            16,
+            13,
+            13,
+            16,
+            100,
+            62,
+            55,
+            6,
+            45,
+            24,
+            62,
+            20
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-0929-15082570356762170065",
+          "serp_updated_at": 1790724208
+        },
+        {
+          "phrase": "ntc logistics global east africa freight forwarding",
+          "database": "us",
+          "volume": 480,
+          "cpc": 0,
+          "competition_level": 0,
+          "difficulty": 2,
+          "intents": [
+            0
+          ],
+          "results": 111,
+          "serp_features": [
+            9,
+            13,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            100,
+            0
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-1116-17764583681352296614",
+          "serp_updated_at": 1794845005
+        },
+        {
+          "phrase": "pentagon freight forwarder",
+          "database": "us",
+          "volume": 480,
+          "cpc": 5.56,
+          "competition_level": 0.03,
+          "difficulty": 19,
+          "intents": [
+            1
+          ],
+          "results": null,
+          "serp_features": [
+            3,
+            7,
+            9,
+            28
+          ],
+          "trend": [
+            81,
+            81,
+            81,
+            81,
+            100,
+            100,
+            81,
+            100,
+            81,
+            81,
+            100,
+            81
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-d-97-1025-6908340193802314155",
+          "serp_updated_at": 1792976143
+        },
+        {
+          "phrase": "standard forwarding freight",
+          "database": "us",
+          "volume": 480,
+          "cpc": 3.68,
+          "competition_level": 0.04,
+          "difficulty": 31,
+          "intents": [
+            0,
+            1
+          ],
+          "results": null,
+          "serp_features": [
+            6,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            13,
+            100,
+            54,
+            10,
+            7,
+            8,
+            8,
+            7,
+            4,
+            4,
+            4,
+            7
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-f-97-1010-15457644891335153595",
+          "serp_updated_at": 1791608350
+        },
+        {
+          "phrase": "wine freight forwarders",
+          "database": "us",
+          "volume": 480,
+          "cpc": 0,
+          "competition_level": 0.36,
+          "difficulty": 15,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            3,
+            6,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            0,
+            0,
+            0,
+            1,
+            36,
+            16,
+            100,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-1006-10227714134996608459",
+          "serp_updated_at": 1791330291
+        },
+        {
+          "phrase": "best ai freight quoting software south africa freight forwarder",
+          "database": "us",
+          "volume": 390,
+          "cpc": 0,
+          "competition_level": 0,
+          "difficulty": 8,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            6,
+            7,
+            9,
+            20,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            100,
+            43,
+            2
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-f-97-1012-9449283586052789130",
+          "serp_updated_at": 1791853885
+        },
+        {
+          "phrase": "freight forwarder adelaide",
+          "database": "us",
+          "volume": 390,
+          "cpc": 0,
+          "competition_level": 0.33,
+          "difficulty": 4,
+          "intents": [
+            2
+          ],
+          "results": 109,
+          "serp_features": [
+            3,
+            9,
+            21,
+            28,
+            43
+          ],
+          "trend": [
+            0,
+            0,
+            0,
+            1,
+            54,
+            30,
+            100,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-f-97-0924-2720123002306795616",
+          "serp_updated_at": 1790261330
+        },
+        {
+          "phrase": "freight forwarder brisbane",
+          "database": "us",
+          "volume": 390,
+          "cpc": 0,
+          "competition_level": 0.13,
+          "difficulty": 12,
+          "intents": [
+            2
+          ],
+          "results": 97,
+          "serp_features": [
+            3,
+            9,
+            21,
+            28
+          ],
+          "trend": [
+            1,
+            0,
+            0,
+            1,
+            54,
+            30,
+            100,
+            4,
+            4,
+            4,
+            41,
+            4
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-0921-9313278139086553565",
+          "serp_updated_at": 1790034890
+        },
+        {
+          "phrase": "freight forwarder china to usa",
+          "database": "us",
+          "volume": 390,
+          "cpc": 10.31,
+          "competition_level": 0.2,
+          "difficulty": 30,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            6,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            66,
+            44,
+            44,
+            35,
+            44,
+            54,
+            100,
+            100,
+            81,
+            54,
+            54,
+            18
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-h-97-1009-9786013072009613652",
+          "serp_updated_at": 1791591257
+        },
+        {
+          "phrase": "freight forwarder los angeles",
+          "database": "us",
+          "volume": 390,
+          "cpc": 7.62,
+          "competition_level": 0.71,
+          "difficulty": 14,
+          "intents": [
+            2
+          ],
+          "results": null,
+          "serp_features": [
+            3,
+            7,
+            9,
+            21,
+            28
+          ],
+          "trend": [
+            66,
+            66,
+            66,
+            44,
+            54,
+            54,
+            81,
+            54,
+            66,
+            54,
+            35,
+            35
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-d-97-1018-4512105650040634008",
+          "serp_updated_at": 1792363910
+        },
+        {
+          "phrase": "freight forwarder miami",
+          "database": "us",
+          "volume": 390,
+          "cpc": 7.16,
+          "competition_level": 0.52,
+          "difficulty": 6,
+          "intents": [
+            2
+          ],
+          "results": 132,
+          "serp_features": [
+            3,
+            7,
+            9,
+            21,
+            28
+          ],
+          "trend": [
+            54,
+            66,
+            100,
+            54,
+            66,
+            54,
+            54,
+            44,
+            66,
+            66,
+            44,
+            36
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-f-97-1001-13635944921892331661",
+          "serp_updated_at": 1790877682
+        },
+        {
+          "phrase": "freight forwarder perth",
+          "database": "us",
+          "volume": 390,
+          "cpc": 0,
+          "competition_level": 0,
+          "difficulty": 11,
+          "intents": [
+            2
+          ],
+          "results": 33800,
+          "serp_features": [
+            3,
+            21
+          ],
+          "trend": [
+            0,
+            0,
+            0,
+            1,
+            54,
+            30,
+            100,
+            4,
+            0,
+            4,
+            4,
+            4
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-f-97-0925-17061476815942085838",
+          "serp_updated_at": 1790328253
+        },
+        {
+          "phrase": "freight forwarder software",
+          "database": "us",
+          "volume": 390,
+          "cpc": 12.87,
+          "competition_level": 0.23,
+          "difficulty": 19,
+          "intents": null,
+          "results": 82,
+          "serp_features": [
+            6,
+            7,
+            9,
+            15,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            54,
+            66,
+            81,
+            81,
+            54,
+            66,
+            66,
+            66,
+            54,
+            54,
+            66,
+            44
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-g-97-0918-15282029240867913256",
+          "serp_updated_at": 1789753503
+        },
+        {
+          "phrase": "freight forwarder united states",
+          "database": "us",
+          "volume": 390,
+          "cpc": 7.84,
+          "competition_level": 0.55,
+          "difficulty": 31,
+          "intents": [
+            2
+          ],
+          "results": 130,
+          "serp_features": [
+            3,
+            7,
+            9,
+            21,
+            28,
+            50
+          ],
+          "trend": [
+            36,
+            30,
+            20,
+            13,
+            20,
+            20,
+            16,
+            13,
+            16,
+            10,
+            16,
+            10
+          ],
+          "snapshot_date": "20261128",
+          "update_status": 0,
+          "status_updated_at": 0,
+          "serp_id": "b-f-97-1013-13018161701002171803",
+          "serp_updated_at": 1791938994
+        }
+      ]
+    }
+  }
+}

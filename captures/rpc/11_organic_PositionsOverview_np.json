@@ -1,0 +1,142 @@
+{
+  "req": {
+    "namespace": "organic",
+    "method": "PositionsOverview",
+    "params": {
+      "report": "organic.overview",
+      "args": {
+        "database": "np",
+        "dateType": "daily",
+        "date": 1797638400,
+        "searchItem": "kapileshworcargo.com.np",
+        "searchType": "domain",
+        "positionsType": "all",
+        "display": {
+          "order": {
+            "field": "trafficPercent",
+            "direction": "desc"
+          },
+          "page": 1,
+          "pageSize": 100
+        }
+      },
+      "apikey": "<redacted>"
+    }
+  },
+  "res": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "result": [
+      {
+        "changeOfTraffic": 0,
+        "changeOfTrafficSigned": 0,
+        "clickPotential": -1,
+        "clickPotentialPercent": -1,
+        "comp": 0.08,
+        "cpc": 0.18,
+        "crawledTime": 1796332833,
+        "intents": [
+          1
+        ],
+        "keywordDifficulty": 17,
+        "keywordSERPFeatures": [
+          5,
+          9,
+          13,
+          21,
+          36,
+          52
+        ],
+        "phrase": "cargo to nepal",
+        "position": 43,
+        "positionDifference": 0,
+        "positionIsSERPFeature": false,
+        "positionOnSERP": 51,
+        "positionSERPFeatures": [],
+        "previousPosition": 43,
+        "results": 55500000,
+        "serpFeatureIndex": 0,
+        "serpFeatures": [
+          5
+        ],
+        "serpId": "b-h-97-1203-4774119380196323300",
+        "traffic": 0,
+        "trafficCost": 0,
+        "trafficCostPercent": 0,
+        "trafficPercent": 0,
+        "trends": [
+          100,
+          82,
+          82,
+          55,
+          55,
+          55,
+          67,
+          55,
+          55,
+          44,
+          55,
+          44
+        ],
+        "url": "https://kapileshworcargo.com.np/quote",
+        "urlHash": "1230734171430150573",
+        "volume": 590
+      },
+      {
+        "changeOfTraffic": 0,
+        "changeOfTrafficSigned": 0,
+        "clickPotential": -1,
+        "clickPotentialPercent": -1,
+        "comp": 0.33,
+        "cpc": 0,
+        "crawledTime": 1796497109,
+        "intents": [
+          2
+        ],
+        "keywordDifficulty": 17,
+        "keywordSERPFeatures": [
+          1,
+          6,
+          9,
+          21,
+          36,
+          52
+        ],
+        "phrase": "exim code",
+        "position": 24,
+        "positionDifference": 0,
+        "positionIsSERPFeature": false,
+        "positionOnSERP": 29,
+        "positionSERPFeatures": [],
+        "previousPosition": 24,
+        "results": 107,
+        "serpFeatureIndex": 0,
+        "serpFeatures": [
+          1
+        ],
+        "serpId": "b-d-97-1205-10907656834204899657",
+        "traffic": 0,
+        "trafficCost": 0,
+        "trafficCostPercent": 0,
+        "trafficPercent": 0,
+        "trends": [
+          37,
+          37,
+          37,
+          37,
+          37,
+          45,
+          45,
+          55,
+          100,
+          55,
+          45,
+          37
+        ],
+        "url": "https://kapileshworcargo.com.np/blog/exim-code-for-nepal-traders",
+        "urlHash": "7559058960479356592",
+        "volume": 720
+      }
+    ]
+  }
+}

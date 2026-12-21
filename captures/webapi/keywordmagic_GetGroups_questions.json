@@ -1,0 +1,302 @@
+{
+  "endpoint": "POST /kmtgw/v2/webapi",
+  "request": {
+    "id": 2,
+    "jsonrpc": "2.0",
+    "method": "ideas.GetGroups",
+    "params": {
+      "mode": 0,
+      "currency": "USD",
+      "database": "us",
+      "filter": {
+        "phrase": [],
+        "competition_level": [],
+        "cpc": [],
+        "difficulty": [],
+        "results": [],
+        "serp_features": [
+          {
+            "inverted": false,
+            "value": []
+          }
+        ],
+        "volume": [],
+        "words_count": [],
+        "phrase_include_logic": 0
+      },
+      "groups": [],
+      "order": {
+        "direction": 1,
+        "field": "volume"
+      },
+      "groups_order": {
+        "direction": 1,
+        "field": "count"
+      },
+      "phrase": "freight forwarder",
+      "questions_only": true,
+      "groups_page": {
+        "number": 1,
+        "size": 50
+      }
+    }
+  },
+  "response": {
+    "jsonrpc": "2.0",
+    "id": 2,
+    "result": {
+      "groups": [
+        {
+          "name": "service",
+          "keywords_count": 83,
+          "keywords_volume": 470
+        },
+        {
+          "name": "company",
+          "keywords_count": 82,
+          "keywords_volume": 780
+        },
+        {
+          "name": "shipping",
+          "keywords_count": 67,
+          "keywords_volume": 500
+        },
+        {
+          "name": "can",
+          "keywords_count": 64,
+          "keywords_volume": 300
+        },
+        {
+          "name": "business",
+          "keywords_count": 52,
+          "keywords_volume": 270
+        },
+        {
+          "name": "need",
+          "keywords_count": 44,
+          "keywords_volume": 140
+        },
+        {
+          "name": "become",
+          "keywords_count": 43,
+          "keywords_volume": 370
+        },
+        {
+          "name": "use",
+          "keywords_count": 40,
+          "keywords_volume": 140
+        },
+        {
+          "name": "international",
+          "keywords_count": 39,
+          "keywords_volume": 210
+        },
+        {
+          "name": "start",
+          "keywords_count": 39,
+          "keywords_volume": 130
+        },
+        {
+          "name": "custom",
+          "keywords_count": 38,
+          "keywords_volume": 150
+        },
+        {
+          "name": "logistics",
+          "keywords_count": 35,
+          "keywords_volume": 220
+        },
+        {
+          "name": "work",
+          "keywords_count": 34,
+          "keywords_volume": 320
+        },
+        {
+          "name": "get",
+          "keywords_count": 32,
+          "keywords_volume": 180
+        },
+        {
+          "name": "find",
+          "keywords_count": 31,
+          "keywords_volume": 170
+        },
+        {
+          "name": "best",
+          "keywords_count": 29,
+          "keywords_volume": 180
+        },
+        {
+          "name": "z",
+          "keywords_count": 29,
+          "keywords_volume": 40
+        },
+        {
+          "name": "handle",
+          "keywords_count": 28,
+          "keywords_volume": 180
+        },
+        {
+          "name": "air",
+          "keywords_count": 25,
+          "keywords_volume": 160
+        },
+        {
+          "name": "choose",
+          "keywords_count": 25,
+          "keywords_volume": 980
+        },
+        {
+          "name": "much",
+          "keywords_count": 25,
+          "keywords_volume": 440
+        },
+        {
+          "name": "offer",
+          "keywords_count": 24,
+          "keywords_volume": 230
+        },
+        {
+          "name": "china",
+          "keywords_count": 23,
+          "keywords_volume": 200
+        },
+        {
+          "name": "provider",
+          "keywords_count": 23,
+          "keywords_volume": 90
+        },
+        {
+          "name": "make",
+          "keywords_count": 22,
+          "keywords_volume": 120
+        },
+        {
+          "name": "difference",
+          "keywords_count": 20,
+          "keywords_volume": 110
+        },
+        {
+          "name": "shipment",
+          "keywords_count": 20,
+          "keywords_volume": 60
+        },
+        {
+          "name": "truck",
+          "keywords_count": 20,
+          "keywords_volume": 30
+        },
+        {
+          "name": "broken",
+          "keywords_count": 19,
+          "keywords_volume": 190
+        },
+        {
+          "name": "cargo",
+          "keywords_count": 19,
+          "keywords_volume": 100
+        },
+        {
+          "name": "meaning",
+          "keywords_count": 19,
+          "keywords_volume": 150
+        },
+        {
+          "name": "amazon",
+          "keywords_count": 18,
+          "keywords_volume": 60
+        },
+        {
+          "name": "license",
+          "keywords_count": 17,
+          "keywords_volume": 80
+        },
+        {
+          "name": "consolidation",
+          "keywords_count": 16,
+          "keywords_volume": 80
+        },
+        {
+          "name": "digital",
+          "keywords_count": 15,
+          "keywords_volume": 60
+        },
+        {
+          "name": "reliable",
+          "keywords_count": 15,
+          "keywords_volume": 80
+        },
+        {
+          "name": "software",
+          "keywords_count": 15,
+          "keywords_volume": 20
+        },
+        {
+          "name": "supply",
+          "keywords_count": 15,
+          "keywords_volume": 0
+        },
+        {
+          "name": "chain",
+          "keywords_count": 13,
+          "keywords_volume": 10
+        },
+        {
+          "name": "definition",
+          "keywords_count": 13,
+          "keywords_volume": 40
+        },
+        {
+          "name": "insurance",
+          "keywords_count": 13,
+          "keywords_volume": 30
+        },
+        {
+          "name": "list",
+          "keywords_count": 13,
+          "keywords_volume": 20
+        },
+        {
+          "name": "response",
+          "keywords_count": 13,
+          "keywords_volume": 40
+        },
+        {
+          "name": "top",
+          "keywords_count": 13,
+          "keywords_volume": 50
+        },
+        {
+          "name": "cost",
+          "keywords_count": 12,
+          "keywords_volume": 210
+        },
+        {
+          "name": "delivery",
+          "keywords_count": 12,
+          "keywords_volume": 80
+        },
+        {
+          "name": "export",
+          "keywords_count": 12,
+          "keywords_volume": 130
+        },
+        {
+          "name": "agent",
+          "keywords_count": 11,
+          "keywords_volume": 70
+        },
+        {
+          "name": "alaska",
+          "keywords_count": 11,
+          "keywords_volume": 160
+        },
+        {
+          "name": "document",
+          "keywords_count": 11,
+          "keywords_volume": 30
+        }
+      ]
+    }
+  }
+}

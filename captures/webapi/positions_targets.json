@@ -1,0 +1,32 @@
+{
+  "endpoint": "GET /positions/api/32433942/targets?key=<redacted>",
+  "http": 200,
+  "response": {
+    "project_id": "32433942",
+    "targets": [
+      {
+        "id": "32433942_6017712",
+        "url": "kapileshworcargo.com.np",
+        "type": "rootdomain",
+        "engine": "google",
+        "location": {
+          "name": "Nepal",
+          "location_id": 2524,
+          "type": "country",
+          "language_id": 2273296641,
+          "code": "np",
+          "hl": "ne"
+        },
+        "isGathering": false,
+        "language": "Nepali",
+        "device": "desktop",
+        "keywords_count": 135,
+        "scheduled_crawl_hour": -1,
+        "scheduled_crawl_hour_timezone": 0
+      }
+    ],
+    "limits": {
+      "targets": 1
+    }
+  }
+}

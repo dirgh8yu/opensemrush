@@ -1,0 +1,69 @@
+{
+  "endpoint": "GET /tracking/web-api/reports/overview_trend?type=organic&campaign_id=32433942_6017712&...",
+  "http": 200,
+  "response": {
+    "status": "ok",
+    "data": {
+      "total": 2,
+      "campaign_gkt_crawled": true,
+      "is_crawled_predictions": true,
+      "dates": [
+        "20261220",
+        "20261221"
+      ],
+      "competitors": [
+        {
+          "competitor": "*.kapileshworcargo.com.np/*",
+          "metrics": [
+            {
+              "date": "20261220",
+              "average_position": 35.16667,
+              "absolute_visibility": 0.1071,
+              "visibility": 2.45192,
+              "traffic": 0.1769,
+              "traffic_cost": 0.0114,
+              "share_of_voice": null
+            },
+            {
+              "date": "20261221",
+              "average_position": 32.66667,
+              "absolute_visibility": 0.118,
+              "visibility": 2.70147,
+              "traffic": 0.18307,
+              "traffic_cost": 0.01178,
+              "share_of_voice": null
+            }
+          ]
+        }
+      ],
+      "predictions": [
+        {
+          "competitor": "*.kapileshworcargo.com.np/*",
+          "metrics": [
+            {
+              "date": "20270321",
+              "average_position": 23.08333,
+              "absolute_visibility": 0.1475,
+              "visibility": 3.37683,
+              "traffic": 0.23477,
+              "traffic_cost": 0.01632,
+              "share_of_voice": null,
+              "type": "90d",
+              "diff": {
+                "average_position": 9.58333,
+                "visibility": 0.67537,
+                "traffic": 0.0517,
+                "traffic_cost": 0.00455
+              },
+              "potential": {
+                "average_position": "high",
+                "visibility": "high",
+                "traffic": "high"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
